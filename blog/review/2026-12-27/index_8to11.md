@@ -1,6 +1,8 @@
 # 2026-12-27 Google Blogger ⑧~⑪ 검수 재제출본 (4편)
 
-재제출: 2026-12-27 05:01 KST · 소윤짱피클 · 라이브 발행 안 함(마야 04:41:54 피드백 반영 · 재검수 대기)
+재제출: 2026-12-27 05:01 KST(마야 04:41:54 피드백 반영) → ⑨·⑩만 05:52 KST 2차 보완(마야 05:31:26 HOLD 반영) · 소윤짱피클 · 라이브 발행 안 함(재검수 대기)
+
+마야 05:31:26 검수(ts 1798317086.147539): ① `301230cd808d`·② `4104ff788d40`·③ `45348ccf0174`·⑧ `e869f48c5e9d`·⑪ `c76143636831` 콘텐츠 PASS + 기존 ④~⑦ PASS = **9/11 PASS** · ⑨ e-Arrival Card·⑩ Kimchi fried rice 2편만 HOLD → 아래와 같이 지정 수정 후 재제출(①~⑧·⑪ 무변경)
 
 ## 8) K-Beauty & Korean Hair `2321119432325648181`
 
@@ -21,31 +23,33 @@
 
 - 제목: Korea e-Arrival Card 2026: Who Needs It and How to Fill It Out
 - 라벨: KoreaTravel,ArrivalCard,eArrivalCard
-- 검색 설명(META, 145자): Korea e-Arrival Card: submit online from 3 days before arrival (KST, arrival day included). Free; valid K-ETA holders, residents and crew exempt.
-- 본문 파일: `5643111973571669124_publish.md` (sha256 `de04a4652e90ade9927f3ae2b0a1ffc6290e7820656b9c78d9c2cfba68e7fb32`)
-- 이미지 3장: https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-27/5643111973571669124-1.jpg · -2.jpg · -3.jpg (1·3번 카드 교체, 2번 유지)
+- 검색 설명(META, 142자): Korea e-Arrival Card: submit online within 3 calendar days, including arrival day (KST). Free; valid K-ETA holders, residents and crew exempt.
+- 본문 파일: `5643111973571669124_publish.md` (sha256 `a697ff7bc7fdc7740a0a2f0f6c1d84f3f0f394b06b29daddc2e6938e99942643`)
+- 이미지 3장: https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-27/5643111973571669124-1.jpg · -2.jpg · -3.jpg (05:31 피드백 반영: -1 `56492fd3519c`·-3 `5655965254cb` 교체, -2 `d4ba118fecbf` 그대로)
 - 기준일: 2026-12-27
 - 공식 출처: https://www.immigration.go.kr/bbs/moj/189/592259/artclView.do, https://immigration.go.kr/immigration/3509/subview.do, https://iasc.airport.kr/ap_en/1448/subview.do, https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=332884&locale=EN&tmpltNm=notice, https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=221425, https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1596082, https://www.korea.kr/multi/visualNewsView.do?newsId=148940669
 - 내부링크: Korea SIM Card for Travelers: eSIM, SIM and Pocket Wi-Fi (https://korea-travel-local-tips.blogspot.com/2026/12/korea-sim-card-for-travelers-esim-sim.html) | Incheon Airport to Seoul: AREX, Bus and Taxi Costs Compared (https://korea-travel-local-tips.blogspot.com/2026/12/incheon-airport-to-seoul-arex-bus-and.html)
 - 검색 근거: Google 자동완성(en-US, 12/27 04:4x): korea arrival card 2026 / online / official website / vs k eta, k eta korea 2026 / application / check status, korea arrival card for layover. 공식 대조: 법무부 전자입국신고서 안내(2025-02-24 시행, 한국시간 도착일 포함 3일 전부터, 제출 후 72시간 유효, 무료, 등록외국인(영주권·재외동포 거주카드 포함)·유효 K-ETA 승인자·항공기 승무원·단체(전자)사증 소지자 제외), 인천공항 e-Arrival Card 안내(무료, 국내선 아님), K-ETA 공지(2026-11-23, 임시면제 2027-12-31까지 연장), VISITKOREA(2025-02-20·2026-11-24: 도착일 포함 3일 전, 14세 이하 가족·타인 대리 신고), korea.kr e-Arrival Q&A(제출 후 72시간·확인 메일·입국심사 전 제출 가능). 종이 입국신고서 현행 가용 근거 확인 불가 → 가용 단정 삭제, 공식 홈페이지·1345 확인 안내. 중복 확인: Blogger API 최근 28편 중 전자입국신고서·K-ETA 주제 0편(12/21 SIM 카드, 12/25 공항→서울 이동은 별도 주제).
 - 중복 확인: Blogger API 최근 28편 제목 실조회 — 동일 주제 0편
 - 04:41 피드백 반영: 카드 1·3과 본문·체크리스트·오류 항목·FAQ·META(145자, "arrival day included")의 "72 hours before"를 "한국시간 도착일 포함 3일 전부터"로 수정하고 "제출 후 72시간 유효"와 분리 · K-ETA 한시 면제 2027-12-31까지 연장(2026-11-23 공지) 반영, 면제 대상과 유효 K-ETA 승인자 구분 · 단체(전자)사증 면제·여권 사진·이메일 확인 메일·14세 이하 대리 신고 반영(FAQ 4번째 문항 추가) · 종이 입국신고서 가용 단정 삭제, 공식 사이트·1345 확인 안내로 교체
-- 게이트: PASS (경고 0) · 본문 13,316자 · Q&A 4 · 제휴 링크 0건 · 영문 원고(해요체 해당 없음)
+- 05:31 피드백 반영: 제출 시점 문구를 전부 `Within 3 calendar days, including arrival day (KST)`로 통일 — 카드1 제목/부제(`Within 3 calendar days` / `Including arrival day (KST) · free · valid 72 hrs after submit`), 카드3 첫 항목(`Within 3 calendar days, including arrival day (KST)`), META(142자), 도입부·제출 절·흔한 실수·체크리스트 수정 · 금요일 도착 → 수·목·금 제출 예시는 그대로 두고 'three calendar days that end on your arrival day'라고 명시(화요일부터로 읽히지 않게) · 카드2 `d4ba118fecbf` 유지
+- 게이트: PASS (경고 0) · 본문 13,306자 · Q&A 4 · 제휴 링크 0건 · 영문 원고(해요체 해당 없음)
 
 ## 10) K-Food & Home Cooking `326519846683757190`
 
 - 제목: Kimchi Fried Rice at Home: Old Kimchi Ratio, Spam and Crispy Rice Tips
 - 라벨: KimchiFriedRice,KimchiBokkeumbap,HomeCooking
 - 검색 설명(META, 142자): Kimchi fried rice tastes best with sour, well-fermented kimchi. Use 2 cups of cold rice and 1 cup of chopped kimchi, and fry the kimchi first.
-- 본문 파일: `326519846683757190_publish.md` (sha256 `9537c1dcd084ad250e6f34863633a19a96c897b0ea117963efb628de9cb31f16`)
-- 이미지 3장: https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-27/326519846683757190-1.jpg · -2.jpg · -3.jpg (1·3번 카드 교체, 2번 비율 카드 유지)
+- 본문 파일: `326519846683757190_publish.md` (sha256 `36ce8f0ff7880086dd70330def48a745a79f5945f6e7ab85c1584a13c1085d30`)
+- 이미지 3장: https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-27/326519846683757190-1.jpg · -2.jpg · -3.jpg (05:31 피드백 반영: -3 `9feac4b8e8cc` 교체, -1 `d53e69d69df1`·-2 `01019c54f2a6` 그대로)
 - 기준일: 2026-12-27
 - 공식 출처: https://www.foodinfo.or.kr/portal/bbs/detailBBSArticle.do?bbsId=10000000000000000570&goMenuNo=9000001840&nttId=419350&topMenuNo=9000001079&upperMenuNo=9000001838, https://www.gov.uk/government/publications/home-food-fact-checker/home-food-fact-checker, https://www.kculture.or.kr/cms/content/view/838, https://www.korea.kr/news/policyNewsView.do?newsId=148678978
 - 내부링크: Kimchi Pancake at Home: Batter Ratio and Crispy Tips (https://k-food-home-cooking.blogspot.com/2026/12/kimchi-pancake-at-home-batter-ratio-and.html) | Korean White Rice: Water Ratio, Soaking and Cooking Guide (https://k-food-home-cooking.blogspot.com/2026/12/korean-white-rice-water-ratio-soaking.html)
 - 검색 근거: Google 자동완성(en-US, 12/27 04:4x): kimchi fried rice recipe / with spam / ingredients / calories, budae jjigae recipe. 공식 대조: 식품안전정보원 카드뉴스(2026-10-30, 볶음밥 증후군·바실러스 세레우스, 실온 2시간 이내 섭취·1시간 이내 냉각·소분·냉장 5°C 이하·24시간 이내·1회 재가열 중심 75°C 1분), UK Food Standards Agency Home food fact checker(조리 후 가능한 빨리, 가급적 1시간 내 냉장·소분·밥솥에 두고 식히지 않기·냉장 24시간 이내·재가열 1회·전체 뜨겁게·보관 불명 버리기), 문화체육관광부 한식문화상자 김치볶음밥 조리법(신김치 물기 짜기, 돼지고기, 참기름·깨, 달걀프라이), 정책브리핑 한식 메뉴 영문 표기(김치볶음밥 kimchi-bokkeumbap). 중복 확인: Blogger API 최근 27편 중 김치볶음밥 주제 0편(12/23 김치전, 12/15 김치찌개, 12/25 비빔밥은 별도 주제).
 - 중복 확인: Blogger API 최근 27편 제목 실조회 — 동일 주제 0편
 - 04:41 피드백 반영: 카드 1·3 교체(카드 2 비율 카드는 레시피 예시로 유지) · 재료표·Step 1·식품안전 절·체크리스트·FAQ에 냉장 안전 조건 반영(조리 후 신속 냉각, 가급적 1시간 내 냉장, 24시간 내 사용, 재가열 1회·전체 충분히 뜨겁게, 보관 불명·상온 방치 밥 버리기) · 신선한 밥도 가능, 묵은 김치는 변질이 아닌 발효 김치 명시 · 바삭함은 불 끄기 전에, 참기름은 불 끈 뒤 마지막에 넣도록 Step 7·8 순서 교정 · Sources에 UK FSA 링크 추가(마야 제시 food.gov.uk/print/pdf/node/4286 인쇄 URL은 404여서 같은 문서의 정식 gov.uk URL로 연결)
-- 게이트: PASS (경고 0) · 본문 11,857자 · 제휴 링크 0건 · 영문 원고(해요체 해당 없음)
+- 05:31 피드백 반영: 냉장 밥으로 만든 볶음밥을 다시 냉장·재가열하라고 권하던 식품안전 문단·FAQ·체크리스트를 삭제·정정 — (1) 냉장 밥 사용 시 볶는 것 자체가 재가열 1회이므로 완성 볶음밥은 다시 냉장·재가열 금지, 바로 먹고 2시간 내 섭취·남으면 버림 (2) 갓 지은 밥으로 만든 볶음밥은 식힌 뒤 1시간 내 냉장·24시간 내 섭취·재가열 1회(중심 75°C 1분 이상)로 분리 서술 · 재료표 뒤 안내·Step 1·식품안전 절·체크리스트·FAQ 2개 반영 · 카드3 교체(`Cold rice: frying is the 1 reheat, no more` / `Fresh rice? Cool within 1 hr, fridge, eat in 24 hrs` / `Reheat only once, piping hot`) · 카드1·카드2 유지
+- 게이트: PASS (경고 0) · 본문 13,240자 · 제휴 링크 0건 · 영문 원고(해요체 해당 없음)
 
 ## 11) 하루 건강 습관 `4907453234006120951`
 
