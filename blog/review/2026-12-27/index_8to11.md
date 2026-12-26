@@ -52,7 +52,7 @@
 - 제목: 치실 사용법, 하루 몇 번 언제 해야 할까?
 - 라벨: 치실,치실사용법,구강건강
 - 검색 설명(META, 85자): 치실은 하루 한 번, 치아 사이에 C자로 감싸며 위아래로 닦아요. 양치 전후 순서는 상관없고, 새로 시작해 잇몸이 피는 일은 보통 일주일이면 가라앉아요.
-- 본문 파일: `4907453234006120951_publish.md` (sha256 `bede8573104a8937a608a1498ea7cbb0be87839d011579d01220c4bcc3a2ea2e`)
+- 본문 파일: `4907453234006120951_publish.md` (sha256 `c761436368316488db98285d3109d4ba0769755630b65a70c37e52a16d1ac674`)
 - 이미지 3장: https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-27/4907453234006120951-1.jpg · -2.jpg · -3.jpg (마야 04:41 이미지 3장 통과, 변동 없음)
 - 기준일: 2026-12-27
 - 공식 출처: https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=6884, https://health.kdca.go.kr/healthinfo/biz/health/ntcnInfo/healthSourc/thtimtCntnts/thtimtCntntsView.do?thtimt_cntnts_sn=69, https://www.ada.org/resources/ada-library/oral-health-topics/floss, https://www.mouthhealthy.org/all-topics-a-z/flossing, https://www.mouthhealthy.org/all-topics-a-z/bleeding-gums, https://adanews.ada.org/huddles/choosing-an-interdental-cleaning-method/, https://www.nidcr.nih.gov/health-info/oral-hygiene
@@ -60,4 +60,4 @@
 - 검색 근거: Google 자동완성(ko, 12/27 04:4x): 치실 사용법 / 어금니 / 손잡이 치실 사용법 / 올바른 치실 사용법 / Y형 치실 사용법 / 교정 치실 사용법, 치실 양치 순서 / 추천. 공식 대조: 질병관리청 국가건강정보포털 구강병 예방 및 관리방법(2026-10-01 갱신, 치실 30~40cm·양손 중지·2~3cm 간격·C자·치아 사이 벌어지지 않음·한 번 사용 후 버리기), 같은 포털 입냄새(치실 사용법 단계), ADA Dental Floss/Interdental Cleaners(하루 한 번·양치 전후 무관·치간칫솔은 치아 사이에 맞는 여러 크기·물치실은 연구 근거 제한적·일회용 치실 재사용 금지), MouthHealthy Flossing(물치실은 치간 세정 대안·맞닿는 치아 두 개부터 치실·10~11세 자가 사용·치과 상담), MouthHealthy Bleeding Gums(새 치실 출혈은 약 1주 안에·심하거나 잦으면 치과·혈액희석제는 출혈이 안 멈추면 의사 연락), ADA Huddles(치간칫솔 억지 삽입 금지·작은 크기부터), NIDCR Oral Hygiene(하루 한 번). 중복 확인: Blogger API 최근 26편 중 치실·치간 청결 주제 0편(12/12 양치 시점은 별도 주제).
 - 중복 확인: Blogger API 최근 26편 제목 실조회 — 동일 주제 0편
 - 04:41 피드백 반영: 치간칫솔 억지 삽입 금지·맞는 크기(작은 크기부터, 치과 상담) · 물치실도 치간 세정 대안(치과 상담 후 선택) · 일회용 치실 재사용 금지(손잡이형 치실을 물로 헹궈 재사용한다는 기존 문장 삭제) · 아이는 맞닿는 치아 두 개부터 치실 시작(10~11세 자가 사용) · 출혈은 약 1주 지속 또는 심하면 더 빨리 치과 상담, 멈추지 않는 출혈은 즉시 진료 · Sources에 MouthHealthy Bleeding Gums·ADA Huddles 추가 · 이미지 변동 없음
-- 게이트: PASS (경고 0) · 본문 5,382자 · 제휴 링크 0건 · `—`/`·` 0 · 합니다체 0
+- 게이트: PASS (경고 0) · 본문 5,380자 · 제휴 링크 0건 · `—`/`·` 0 · 합니다체 0
