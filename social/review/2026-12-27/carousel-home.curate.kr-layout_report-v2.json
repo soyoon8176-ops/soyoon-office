@@ -1,0 +1,292 @@
+[
+  {
+    "file": "home.curate.kr-1.jpg",
+    "account": "home.curate.kr",
+    "card": 1,
+    "page": "01/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "냉동실, 그냥 넣으면 끝일까요?",
+        "bbox": [
+          60,
+          84,
+          812,
+          149
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "넣는 방식만 바꿔도 찾기 쉬워져요",
+        "bbox": [
+          60,
+          163,
+          480,
+          192
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "01/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 채원",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "home.curate.kr-2.jpg",
+    "account": "home.curate.kr",
+    "card": 2,
+    "page": "02/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "1. 먹을 만큼씩 나눠 얼려요",
+        "bbox": [
+          60,
+          84,
+          683,
+          137
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "한 덩어리로 얼리면 꺼낼 때마다 전부 해동하게 돼요",
+        "bbox": [
+          60,
+          151,
+          697,
+          180
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "02/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 채원",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "home.curate.kr-3.jpg",
+    "account": "home.curate.kr",
+    "card": 3,
+    "page": "03/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "2. 지퍼백은 세워서 넣어요",
+        "bbox": [
+          60,
+          84,
+          670,
+          137
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "세워 두면 아래쪽이 묻히지 않고 맨 앞이 한눈에 보여요",
+        "bbox": [
+          60,
+          151,
+          732,
+          180
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "03/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 채원",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "home.curate.kr-4.jpg",
+    "account": "home.curate.kr",
+    "card": 4,
+    "page": "04/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "3. 이름과 날짜를 적어요",
+        "bbox": [
+          60,
+          84,
+          618,
+          137
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "라벨에 내용과 넣은 날을 적고, 오래된 것부터 꺼내 써요",
+        "bbox": [
+          60,
+          151,
+          741,
+          184
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "04/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 채원",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "home.curate.kr-5.jpg",
+    "account": "home.curate.kr",
+    "card": 5,
+    "page": "05/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "오늘 확인할 것",
+        "bbox": [
+          60,
+          84,
+          398,
+          138
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "먹을 만큼 소분해 해동하고 반복 해동·재냉동은",
+        "bbox": [
+          60,
+          152,
+          644,
+          181
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "가급적 피하세요. 냉동실은 -18℃ 이하 유지하세요",
+        "bbox": [
+          60,
+          187,
+          682,
+          216
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "제품에 재냉동 금지 표시가 있으면 그 안내를 따르세요",
+        "bbox": [
+          60,
+          222,
+          725,
+          251
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "냉장실 해동과 상온 방치는 달라요",
+        "bbox": [
+          60,
+          257,
+          480,
+          286
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "05/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 채원",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  }
+]

@@ -1,0 +1,71 @@
+{
+  "note": "검수 제출용 지문 미리보기 2건(실제 queue/ 파일 아님, pickle-publish-queue 미적재)",
+  "previews": [
+    {
+      "id": "2026-12-27T1130-ig-home.curate.kr",
+      "platform": "instagram",
+      "account": "home.curate.kr",
+      "handle": "home.curate.kr",
+      "publish_at": "2026-12-27T11:30:00+09:00",
+      "caption": "AI 캐릭터 채원이 전하는 냉동실 수납 기준이에요. 실제 경험담이 아닌 AI 캐릭터의 정보형 안내입니다.\n냉동실은 그냥 넣으면 끝이 아니라, 꺼내기 쉽게 넣어야 덜 버리게 돼요.\n먹을 만큼씩 나눠 얼리고, 지퍼백은 세워서 넣고, 라벨에 내용과 날짜를 적어 보세요.\n먹을 만큼 소분해 해동하고 반복 해동·재냉동은 가급적 피하세요. 냉동실은 -18℃ 이하로 유지하세요.\n냉장실에서 해동한 것과 상온에 방치하는 것은 달라요. 제품에 재냉동 금지 표시가 있으면 그 안내를 따르세요.\n여러분은 냉동실에 넣을 때 무엇부터 적으세요?\n#냉동실정리 #냉동실수납 #지퍼백정리 #주방수납 #홈큐레이트",
+      "body_text": "AI 캐릭터 채원이 전하는 냉동실 수납 기준이에요. 실제 경험담이 아닌 AI 캐릭터의 정보형 안내입니다.\n냉동실은 그냥 넣으면 끝이 아니라, 꺼내기 쉽게 넣어야 덜 버리게 돼요.\n먹을 만큼씩 나눠 얼리고, 지퍼백은 세워서 넣고, 라벨에 내용과 날짜를 적어 보세요.\n먹을 만큼 소분해 해동하고 반복 해동·재냉동은 가급적 피하세요. 냉동실은 -18℃ 이하로 유지하세요.\n냉장실에서 해동한 것과 상온에 방치하는 것은 달라요. 제품에 재냉동 금지 표시가 있으면 그 안내를 따르세요.\n여러분은 냉동실에 넣을 때 무엇부터 적으세요?\n#냉동실정리 #냉동실수납 #지퍼백정리 #주방수납 #홈큐레이트",
+      "images": [
+        "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-27/ig-review-1227-home.curate.kr-c1.jpg",
+        "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-27/ig-review-1227-home.curate.kr-c2.jpg",
+        "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-27/ig-review-1227-home.curate.kr-c3.jpg",
+        "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-27/ig-review-1227-home.curate.kr-c4.jpg",
+        "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-27/ig-review-1227-home.curate.kr-c5-v2.jpg"
+      ],
+      "hashtags": [
+        "#냉동실정리",
+        "#냉동실수납",
+        "#지퍼백정리",
+        "#주방수납",
+        "#홈큐레이트"
+      ],
+      "tags": [
+        "냉동실정리",
+        "냉동실수납",
+        "지퍼백정리",
+        "주방수납",
+        "홈큐레이트"
+      ],
+      "author": "소윤짱",
+      "status": "queued",
+      "attempts": 0,
+      "is_ai": true,
+      "note": "[PREVIEW ONLY · not queued] 마야 07:20:37 판정 반영 v2 (5번·캡션 수정, 1~4 유지). 후보 슬롯 11:30 기준 지문 — 슬롯 확정 시 publish_at 반영 재계산.",
+      "approval": {
+        "by": "소윤짱",
+        "at": "2026-12-27T07:45:00+09:00",
+        "fingerprint": "d7003adc343b96fca11d",
+        "account": "home.curate.kr",
+        "platform": "instagram",
+        "team": ""
+      },
+      "updated_at": "2026-12-27T07:45:00+09:00"
+    },
+    {
+      "id": "2026-12-27T1250-x-soyoon-01",
+      "platform": "x",
+      "account": "soyoon_x",
+      "publish_at": "2026-12-27T12:50:00+09:00",
+      "body_text": "냉동실은 그냥 넣으면 끝이 아니에요.\n\n먹을 만큼 나눠 얼리고 지퍼백은 세워서, 라벨에 날짜 적어요.\n\n먹을 만큼 소분해 해동하고 반복 해동·재냉동은 가급적 피하세요. 냉동실은 -18℃ 이하로 유지하세요.\n\n제품에 재냉동 금지 표시가 있으면 그 안내를 따르고, 냉장실 해동과 상온 방치는 달라요.",
+      "images": [],
+      "tags": [],
+      "author": "소윤짱",
+      "status": "queued",
+      "attempts": 0,
+      "note": "[PREVIEW ONLY · not queued] 마야 07:20:37 판정 반영 v2. 후보 슬롯 12:50 기준 지문 — 슬롯 확정 시 publish_at 반영 재계산.",
+      "approval": {
+        "by": "소윤짱",
+        "at": "2026-12-27T07:45:00+09:00",
+        "fingerprint": "ebdb19dfb99db337c5ab",
+        "account": "soyoon_x",
+        "platform": "x",
+        "team": ""
+      },
+      "updated_at": "2026-12-27T07:45:00+09:00"
+    }
+  ]
+}
