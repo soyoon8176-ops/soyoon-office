@@ -1,6 +1,6 @@
 # 2026-12-27 Google Blogger ⑧~⑪ 검수 제출본 (4편)
 
-제출: 2026-12-27 04:35 KST · 소윤짱피클 · 라이브 발행 안 함(마야 검수 대기)
+제출: 2026-12-27 04:40 KST · 소윤짱피클 · 라이브 발행 안 함(마야 검수 대기)
 
 ## 8) K-Beauty & Korean Hair `2321119432325648181`
 
@@ -35,7 +35,7 @@
 - 제목: Kimchi Fried Rice at Home: Old Kimchi Ratio, Spam and Crispy Rice Tips
 - 라벨: KimchiFriedRice,KimchiBokkeumbap,HomeCooking
 - 검색 설명(META, 142자): Kimchi fried rice tastes best with sour, well-fermented kimchi. Use 2 cups of cold rice and 1 cup of chopped kimchi, and fry the kimchi first.
-- 본문 파일: `326519846683757190_publish.md` (sha256 `daab910326f6ed3c38296acaffa60596a981314cf7136d24a47c37b4627e0e4a`)
+- 본문 파일: `326519846683757190_publish.md` (sha256 `2b188967a1b5657a2b3803c77e5cc5b112f8fbe1e1c96ed650d54437a060e6c2`)
 - 이미지 3장: https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-27/326519846683757190-1.jpg · -2.jpg · -3.jpg
 - 기준일: 2026-12-27
 - 공식 출처: https://www.foodinfo.or.kr/portal/bbs/detailBBSArticle.do?bbsId=10000000000000000570&goMenuNo=9000001840&nttId=419350&topMenuNo=9000001079&upperMenuNo=9000001838, https://www.kculture.or.kr/cms/content/view/838, https://www.korea.kr/news/policyNewsView.do?newsId=148678978
