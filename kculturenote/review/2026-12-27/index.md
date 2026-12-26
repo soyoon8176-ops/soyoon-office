@@ -1,10 +1,15 @@
-# 2026-12-27 kculturenote(스마트 리빙노트) 네이버 첫 실물 2편 — 마야 재검수 요청 (v2, 07:03 피드백 반영)
+# 2026-12-27 kculturenote(스마트 리빙노트) 네이버 첫 실물 2편 — 마야 재검수 요청 (v3, 07:16 지시 반영)
 
 - 작성: 소윤짱피클 (소윤짱버드 kculturenote 0/5 대체 제작)
 - 상태: **검수 대기(review_pending) — queue/naver 미적재·queued 0건·라이브 발행 없음**
 - 계정: `account: soyoon` / `blog_id: kculturenote` / 블로그명 `스마트 리빙노트` / 제휴·광고 링크 0건
 - 예정 슬롯: 1편 `10:30` / 2편 `12:30` (KST) — 마야 PASS 후 나머지 3편(15:00·17:30·19:30) 순차 제출
-- v1 제출: 커밋 `66fa301` → 마야 07:04:42 지적(ts 1798322682.777079) 반영본 = 이 문서(v2)
+- 제출 이력: v1 커밋 `66fa301`(07:04:42 지적 ts 1798322682.777079) → v2 커밋 `9c2e504`(07:16:21 지시 ts 1798323143.471569) → **v3 = 이 문서**
+
+## v3 수정 내역 (마야 07:16 재검수 지시 2건)
+- **공휴일 10:30**: `설과 추석 연휴는 일요일과 겹칠 때만` → `설과 추석 연휴는 주말과 겹치는 경우 일요일에 해당해요`·`다른 공휴일과 겹치는 경우 등 세부 조건은 관공서의 공휴일에 관한 규정 제3조에서 확인해요`로 정정(규정 제3조 제3호 포함). 삭제했던 추석 9월 13일과 17일 연차 예시 복원(`주 5일제에 연차를 쓸 수 있다면` 전제 문장). 이미지 5장 무변경.
+- **건강보험 12:30**: 2번 카드 부제 앞에 `보수월액 300만원 예시:` 추가(215,700원·107,850원이 예시임을 명시). 본문·나머지 이미지 무변경.
+- 기록 필드 보완: JSON에 `title_options`(대안 2개·각 선택 이유)·`title_reason` 추가.
 
 ## v2 수정 내역 (마야 07:04 지적 1:1 반영)
 - **공휴일 10:30**
@@ -26,12 +31,12 @@
 
 ## 1) 10:30 — 2027년 공휴일 72일, 설 연휴 나흘과 대체공휴일 7일 세 가지
 
-- 제목 37자 · 본문 1568자 · 표 2 · Q&A 3 · 태그 5 · `<img>` 0 · 링크 12 · 제휴 링크 0
+- 제목 37자 · 본문 1587자 · 표 2 · Q&A 3 · 태그 5 · `<img>` 0 · 링크 12 · 제휴 링크 0
 - 카테고리: 생활경제·정책 · 목적: 검색형
-- 승인 지문(variant_fingerprint): `cbc8ac695acbddf79010`
-- 검수 JSON: `2026-12-27T1030-naver-kculturenote-01.json` — sha256 `9e4aa225c1570dcb91bac04ef297c3e7d516349dcc78a704a091dc8ba61c4ffa`
-- 본문 평문: `2026-12-27T1030-naver-kculturenote-01.txt` — sha256 `788e1c631658db31663945a75d2841b0d7e1c1878fd7f5c96a0cc22441a0e92d`
-- body_html sha256: `8cfe99264fd02149295e8bcd5e72a6a1aa8869fd2dc17d8f3805298ea8fc5d7c`
+- 승인 지문(variant_fingerprint): `cf911e0a35835340e071`
+- 검수 JSON: `2026-12-27T1030-naver-kculturenote-01.json` — sha256 `0c9352f028e44e1e624ac268d3a50675ae3a012d419c907cd73b358ce4b830cc`
+- 본문 평문: `2026-12-27T1030-naver-kculturenote-01.txt` — sha256 `4281b593c08055c511034001913a7b3d7e969e9477eb8796732f6638283e19db`
+- body_html sha256: `ae06091e41e04ff15a93dad7ea1587b64e1c704b01a31a0281da86dbf472a32e`
 - 이미지 5장:
   - naver-2026-12-27-1030-01-thumb.jpg — 342,860B — sha256 `b5b05c14277e76f528db491b829f46901c020b146b79dc7e171460836663f28a` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-27/naver-2026-12-27-1030-01-thumb.jpg
   - naver-2026-12-27-1030-02-seollal.jpg — 436,090B — sha256 `356ff75c5c2e0b185ee73588b278e137c9572c93dc58901f4c565b22ddc81655` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-27/naver-2026-12-27-1030-02-seollal.jpg
@@ -43,23 +48,25 @@
 
 - 제목 37자 · 본문 1575자 · 표 1 · Q&A 3 · 태그 5 · `<img>` 0 · 링크 9 · 제휴 링크 0
 - 카테고리: 생활경제·정책 · 목적: 검색형
-- 승인 지문(variant_fingerprint): `355af8acdf69ebcf005e`
-- 검수 JSON: `2026-12-27T1230-naver-kculturenote-02.json` — sha256 `286696f8ba2ce7e3a1644314b67c968773bd2059c0e587baf419f80dd764aed2`
+- 승인 지문(variant_fingerprint): `37b9de777c032a55f122`
+- 검수 JSON: `2026-12-27T1230-naver-kculturenote-02.json` — sha256 `63b532475f7974cbd94ecb413f5b12952e789ef7dd83cd9acd3ad8597bb75c2c`
 - 본문 평문: `2026-12-27T1230-naver-kculturenote-02.txt` — sha256 `451e8c024ddccada05fa4625ce2ac16f94c0cbd2dcac8cfe64f1a72e8c8f5662`
 - body_html sha256: `125cc377ec9c0a6d7bc68ce9dd2ac4d4020f987aa953e300491d859b959facda`
 - 이미지 5장:
   - naver-2026-12-27-1230-01-thumb.jpg — 287,414B — sha256 `6e12e4316a66aefd91a5b48ba9d38b264f1fef4aeaab89e5aa97fe1cd8670bf1` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-27/naver-2026-12-27-1230-01-thumb.jpg
-  - naver-2026-12-27-1230-02-payslip.jpg — 319,802B — sha256 `24618405753da50eb1f3e3abe6783e9094f578e634cd39dab9acd0f5f10d81c0` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-27/naver-2026-12-27-1230-02-payslip.jpg
+  - naver-2026-12-27-1230-02-payslip.jpg — 332,860B — sha256 `517ca8dd33ffd0b4a3af67e7f4731109db967197fa61eed00e85b851f8c14912` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-27/naver-2026-12-27-1230-02-payslip.jpg
   - naver-2026-12-27-1230-03-home.jpg — 329,813B — sha256 `dc89d69484743c04be2c4443ac606b0e602609b395859d2b58dd91ef7833460d` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-27/naver-2026-12-27-1230-03-home.jpg
   - naver-2026-12-27-1230-04-clinic.jpg — 295,189B — sha256 `e703776e9fb10278a4e3dc79c41da06bf6178328737020dcd2cb988a2b9041be` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-27/naver-2026-12-27-1230-04-clinic.jpg
   - naver-2026-12-27-1230-05-summary.jpg — 102,255B — sha256 `95acfa224f7204ad7f4de942e37cb20fabdafb00ddd0cf4eee749aea848429b2` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-27/naver-2026-12-27-1230-05-summary.jpg
 
 ## 제목 후보 2개와 선택 이유
 
-1) `2027년 공휴일 72일, 설 연휴 나흘과 대체공휴일 7일 세 가지` / `2027년 공휴일 72일, 3일 이상 연휴 열 번 확인할 세 가지`
-   - 선택: `2027년 공휴일 72일, 설 연휴 나흘과 대체공휴일 7일 세 가지` (37자) — 선택안: 공휴일 수(72일)와 최대 연휴(설 나흘)·대체공휴일(7일)을 제목 안에 숫자로 동시에 넣어 검색어 '2027년 공휴일'·'2027년 공휴일 대체공휴일' 의도를 모두 받고 가운데점 없이 읽히도록 정리. 대안: '3일 이상 연휴 열 번'을 앞세워 연차 계획 검색(2027년 공휴일 달력)을 겨냥한 안.
-2) `2027년 건강보험료율 7.19% 동결, 내 보험료 확인할 세 가지` / `2027년 건강보험료율 7.19% 동결, 직장 지역 확인할 세 가지`
-   - 선택: `2027년 건강보험료율 7.19% 동결, 내 보험료 확인할 세 가지` (37자) — 선택안: '2027년 건강보험료율'과 '7.19% 동결' 숫자를 앞세워 검색어를 그대로 받고, 뒤에 '내 보험료' 궁금증을 붙였다. 대안: '직장 지역'으로 대상별 확인 항목을 드러낸 안.
+1-1) [선택] `2027년 공휴일 72일, 설 연휴 나흘과 대체공휴일 7일 세 가지` (37자) — 선택. 검색어 '2027년 공휴일'과 '대체공휴일'을 그대로 담고 72일, 나흘, 7일 숫자 세 개로 검색 의도를 한 번에 받는다. 가운데점 없이 읽힌다.
+1-2) [대안] `2027년 공휴일 72일, 3일 이상 연휴 열 번 확인할 세 가지` (36자) — 대안. '3일 이상 연휴 열 번'을 앞세워 연차와 휴가 계획 검색(2027년 공휴일 달력)을 겨냥한다.
+   - 기록 필드: JSON `title_options`(option·text·chars·selected·reason) + `title_reason`
+2-1) [선택] `2027년 건강보험료율 7.19% 동결, 내 보험료 확인할 세 가지` (37자) — 선택. 핵심 키워드 '2027년 건강보험료율'과 '7.19% 동결'을 앞에 두고 '내 보험료'로 개인 궁금증을 붙였다.
+2-2) [대안] `2027년 건강보험료율 7.19% 동결, 직장 지역 확인할 세 가지` (37자) — 대안. 직장가입자와 지역가입자를 제목에 드러내 요율 검색과 대상별 확인 검색을 함께 겨냥한다.
+   - 기록 필드: JSON `title_options`(option·text·chars·selected·reason) + `title_reason`
 
 ## 근거 구분 (공식 근거 / 검색수요·경쟁)
 
