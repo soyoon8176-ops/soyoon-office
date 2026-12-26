@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "title": "2026-12-27 IG carousel @home.curate.kr 냉동실 수납 (채원) 5장 — 공통기준 2-2-6",
+    "created_at": "2026-12-27T07:30:00+09:00",
+    "account": "home.curate.kr",
+    "type": "정보형 (제휴 0)",
+    "canvas": [
+      1080,
+      1350
+    ]
+  },
+  "final": [
+    {
+      "file": "home.curate.kr-1.jpg",
+      "bytes": 422634,
+      "sha256": "188901735ef3d410133138c4e50df6b35816e0ab09dea0e5fa188808212d19ce",
+      "size": "1080x1350"
+    },
+    {
+      "file": "home.curate.kr-2.jpg",
+      "bytes": 468637,
+      "sha256": "0349767b92017caa91393bf7255b4b950b174905687d7ab17b0595c833dc0398",
+      "size": "1080x1350"
+    },
+    {
+      "file": "home.curate.kr-3.jpg",
+      "bytes": 461243,
+      "sha256": "bce8cbadaea7d01c0faace76303ed171a2f9ba2ef3561dd1ffd1ec5570dc9367",
+      "size": "1080x1350"
+    },
+    {
+      "file": "home.curate.kr-4.jpg",
+      "bytes": 434014,
+      "sha256": "e9e35a7059bdb53a69cc923a0e00bdad4208fdd713b6df119366fd183d94e326",
+      "size": "1080x1350"
+    },
+    {
+      "file": "home.curate.kr-5.jpg",
+      "bytes": 431029,
+      "sha256": "ec44e72956c40563b12f64a1b226e8f3ef345d16c870d9384017d6c0206a42e0",
+      "size": "1080x1350"
+    }
+  ],
+  "contact": {
+    "file": "home.curate.kr-contact.jpg",
+    "bytes": 247584,
+    "sha256": "a2629b43a4f8eb6ce3f4434998cba67df34afeed6851e0ce4e53392dde504352",
+    "size": "1800x450"
+  },
+  "clean_source": [
+    {
+      "file": "home.curate.kr-clean-1.jpg",
+      "bytes": 383358,
+      "sha256": "bb21f58f55b9e9c6f19fbbc634877e178b5794d521a65fc5bb47e57da7836b7e",
+      "size": "1080x1350",
+      "source_png": "src/c1.png",
+      "prompt_version": "v1"
+    },
+    {
+      "file": "home.curate.kr-clean-2.jpg",
+      "bytes": 429925,
+      "sha256": "cec01fa8a89db18cbe7c08f4895db8c4efe0df3f384e26b0bb4260dddfb310ca",
+      "size": "1080x1350",
+      "source_png": "src/c2.png",
+      "prompt_version": "v1"
+    },
+    {
+      "file": "home.curate.kr-clean-3.jpg",
+      "bytes": 421975,
+      "sha256": "6dce7404655715ed5f30d302eabff0ad2502e7261804bf57df05986fae36824e",
+      "size": "1080x1350",
+      "source_png": "src/c3b.png",
+      "prompt_version": "v2 문구·라벨 제거 재생성"
+    },
+    {
+      "file": "home.curate.kr-clean-4.jpg",
+      "bytes": 394018,
+      "sha256": "d5bc66fc41985ef8c8304b30cb53a9f6e2bd5fad4f9e1629ff4cc5de71dd0306",
+      "size": "1080x1350",
+      "source_png": "src/c4b.png",
+      "prompt_version": "v2 문구·라벨 제거 재생성"
+    },
+    {
+      "file": "home.curate.kr-clean-5.jpg",
+      "bytes": 390285,
+      "sha256": "2e1e732508b8003a3ef09732017dc07db34e5d2fa407db83ddf423f73a45ed9e",
+      "size": "1080x1350",
+      "source_png": "src/c5.png",
+      "prompt_version": "v1"
+    }
+  ],
+  "editing_sources": {
+    "overlay_config.json": "048169d5a376dc9e42c1b0810ef1af90614640a27026bb5051facdb645769a02",
+    "layout_report.json": "ab062c58187ff6e13af048271f7ad6e6112be5ac3b0a17f89c3dca578cb8c798",
+    "render_overlays.py": "339524264b50d500f33dae6a153442a482c5a40358d80fc308c7c6db2acae9f9"
+  },
+  "caption": {
+    "file": "captions.md",
+    "bytes": 1773,
+    "sha256": "0f227dd13eead23843ffa8a68f8bb125e4eeba711c531f8a1988d141f5bc66d5"
+  },
+  "drafts": {
+    "file": "drafts-2026-12-27.md",
+    "bytes": 5451,
+    "sha256": "5a0e2744ceab891680abca3252f8627efc9b1039e973c7c448f6272ac50cb155"
+  },
+  "char_ref": {
+    "face": "ref-face.jpg (2026-12-26 clean-1, 채원)",
+    "kitchen": "ref-kitchen.jpg (2026-12-26 clean-4)"
+  },
+  "notes": "실사풍 편집 사진 5장 모두 서로 다른 장면(확대·크롭 반복 0). 클린 원본 위에 2-2-6 오버레이(사방 60px·상하 80px·우상단 x>840 y<180 비움)만 합성. 5장 전부 'AI 캐릭터 채원' 좌하단, '01/05'~'05/05' 우하단."
+}

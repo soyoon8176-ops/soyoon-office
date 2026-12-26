@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "title": "2026-12-27 IG carousel (home.curate.kr 냉동실 수납 5장, 채원) — 공통기준 2-2-6",
+    "canvas": [1080, 1350],
+    "note": "2026-12-27 신규 촬영 클린 원본 5장(서로 다른 장면 5/5)에 제목·설명·AI 라벨·페이지 번호 2-2-6 오버레이. 제휴 링크 0건(정보형)."
+  },
+  "safe": {
+    "x0": 60,
+    "x1": 1020,
+    "y0": 80,
+    "y1": 1270,
+    "ig_free_zone": {"x_gt": 840, "y_lt": 180}
+  },
+  "style": {
+    "font_path": "fonts/NotoSansKR-VF.ttf",
+    "navy": "#14213D",
+    "white": "#FAFAF8",
+    "text_alpha": 240,
+    "title_weight": "Bold",
+    "sub_weight": "Medium",
+    "cover_title_size": 60,
+    "title_size": 56,
+    "sub_size": 30,
+    "title_line_gap": 6,
+    "title_sub_gap": 14,
+    "sub_line_gap": 6,
+    "light_text_shadow": {"offset_y": 2, "blur": 5, "alpha": 0.3},
+    "pill": {
+      "font_size": 22,
+      "weight": "SemiBold",
+      "height": 38,
+      "pad_x": 15,
+      "radius": 19,
+      "fill_rgba": [255, 255, 255, 219],
+      "text_hex": "#14213D",
+      "shadow": {"offset_y": 2, "blur": 5, "alpha": 0.18}
+    }
+  },
+  "cards": [
+    {
+      "account": "home.curate.kr",
+      "card": 1,
+      "page": "01/05",
+      "ai_label": "AI 캐릭터 채원",
+      "src": "clean/home.curate.kr-clean-1.jpg",
+      "out": "out/home.curate.kr-1.jpg",
+      "theme": "dark_on_light",
+      "align": "left",
+      "text_x": 60,
+      "title_size": 60,
+      "title_y": 84,
+      "title_lines": ["냉동실, 그냥 넣으면 끝일까요?"],
+      "sub_lines": ["넣는 방식만 바꿔도 찾기 쉬워져요"],
+      "veil": {"alpha": 0.34, "x_full_until": 540, "x_fade_end": 840, "y_fade_end": 300},
+      "placement_note": "상단 좌측 빈 크림색 벽면(머리 시작 y≈446 위)."
+    },
+    {
+      "account": "home.curate.kr",
+      "card": 2,
+      "page": "02/05",
+      "ai_label": "AI 캐릭터 채원",
+      "src": "clean/home.curate.kr-clean-2.jpg",
+      "out": "out/home.curate.kr-2.jpg",
+      "theme": "dark_on_light",
+      "align": "left",
+      "text_x": 60,
+      "title_y": 84,
+      "title_lines": ["1. 먹을 만큼씩 나눠 얼려요"],
+      "sub_lines": ["한 덩어리로 얼리면 꺼낼 때마다 전부 해동하게 돼요"],
+      "veil": {"alpha": 0.30, "x_full_until": 540, "x_fade_end": 840, "y_fade_end": 280},
+      "placement_note": "상단 크림색 벽면(머리 시작 y≈331 위), 만두·지퍼백 보존."
+    },
+    {
+      "account": "home.curate.kr",
+      "card": 3,
+      "page": "03/05",
+      "ai_label": "AI 캐릭터 채원",
+      "src": "clean/home.curate.kr-clean-3.jpg",
+      "out": "out/home.curate.kr-3.jpg",
+      "theme": "dark_on_light",
+      "align": "left",
+      "text_x": 60,
+      "title_y": 84,
+      "title_lines": ["2. 지퍼백은 세워서 넣어요"],
+      "sub_lines": ["세워 두면 아래쪽이 묻히지 않고 맨 앞이 한눈에 보여요"],
+      "veil": {"alpha": 0.30, "x_full_until": 540, "x_fade_end": 840, "y_fade_end": 280},
+      "placement_note": "상단 빈 벽·냉장고 상단 면(머리 시작 y≈422 위), 서랍 속 지퍼백 보존."
+    },
+    {
+      "account": "home.curate.kr",
+      "card": 4,
+      "page": "04/05",
+      "ai_label": "AI 캐릭터 채원",
+      "src": "clean/home.curate.kr-clean-4.jpg",
+      "out": "out/home.curate.kr-4.jpg",
+      "theme": "dark_on_light",
+      "align": "left",
+      "text_x": 60,
+      "title_y": 84,
+      "title_lines": ["3. 이름과 날짜를 적어요"],
+      "sub_lines": ["라벨에 내용과 넣은 날을 적고, 오래된 것부터 꺼내 써요"],
+      "veil": {"alpha": 0.28, "x_full_until": 540, "x_fade_end": 840, "y_fade_end": 280},
+      "placement_note": "상단 크림색 벽면(머리 시작 y≈443 위), 펜·지퍼백 보존."
+    },
+    {
+      "account": "home.curate.kr",
+      "card": 5,
+      "page": "05/05",
+      "ai_label": "AI 캐릭터 채원",
+      "src": "clean/home.curate.kr-clean-5.jpg",
+      "out": "out/home.curate.kr-5.jpg",
+      "theme": "dark_on_light",
+      "align": "left",
+      "text_x": 60,
+      "title_y": 84,
+      "title_lines": ["오늘 확인할 것"],
+      "sub_lines": ["해동한 식품은 다시 얼리지 말고, 냉동실은 -18℃ 이하로", "유지하세요. 저장해 두세요"],
+      "veil": {"alpha": 0.34, "x_full_until": 540, "x_fade_end": 840, "y_fade_end": 300},
+      "placement_note": "상단 좌측 빈 벽면(머리 시작 y≈362 위)."
+    }
+  ]
+}
