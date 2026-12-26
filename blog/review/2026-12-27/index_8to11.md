@@ -21,7 +21,7 @@
 
 - 제목: Korea e-Arrival Card 2026: Who Needs It and How to Fill It Out
 - 라벨: KoreaTravel,ArrivalCard,eArrivalCard
-- 검색 설명(META, 152자): Most visitors to Korea submit an e-Arrival Card online from 3 days before arrival (KST). It is free; valid K-ETA holders, residents and crew are exempt.
+- 검색 설명(META, 145자): Korea e-Arrival Card: submit online from 3 days before arrival (KST, arrival day included). Free; valid K-ETA holders, residents and crew exempt.
 - 본문 파일: `5643111973571669124_publish.md` (sha256 `de04a4652e90ade9927f3ae2b0a1ffc6290e7820656b9c78d9c2cfba68e7fb32`)
 - 이미지 3장: https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-27/5643111973571669124-1.jpg · -2.jpg · -3.jpg (1·3번 카드 교체, 2번 유지)
 - 기준일: 2026-12-27
@@ -29,7 +29,7 @@
 - 내부링크: Korea SIM Card for Travelers: eSIM, SIM and Pocket Wi-Fi (https://korea-travel-local-tips.blogspot.com/2026/12/korea-sim-card-for-travelers-esim-sim.html) | Incheon Airport to Seoul: AREX, Bus and Taxi Costs Compared (https://korea-travel-local-tips.blogspot.com/2026/12/incheon-airport-to-seoul-arex-bus-and.html)
 - 검색 근거: Google 자동완성(en-US, 12/27 04:4x): korea arrival card 2026 / online / official website / vs k eta, k eta korea 2026 / application / check status, korea arrival card for layover. 공식 대조: 법무부 전자입국신고서 안내(2025-02-24 시행, 한국시간 도착일 포함 3일 전부터, 제출 후 72시간 유효, 무료, 등록외국인(영주권·재외동포 거주카드 포함)·유효 K-ETA 승인자·항공기 승무원·단체(전자)사증 소지자 제외), 인천공항 e-Arrival Card 안내(무료, 국내선 아님), K-ETA 공지(2026-11-23, 임시면제 2027-12-31까지 연장), VISITKOREA(2025-02-20·2026-11-24: 도착일 포함 3일 전, 14세 이하 가족·타인 대리 신고), korea.kr e-Arrival Q&A(제출 후 72시간·확인 메일·입국심사 전 제출 가능). 종이 입국신고서 현행 가용 근거 확인 불가 → 가용 단정 삭제, 공식 홈페이지·1345 확인 안내. 중복 확인: Blogger API 최근 28편 중 전자입국신고서·K-ETA 주제 0편(12/21 SIM 카드, 12/25 공항→서울 이동은 별도 주제).
 - 중복 확인: Blogger API 최근 28편 제목 실조회 — 동일 주제 0편
-- 04:41 피드백 반영: 카드 1·3과 본문·체크리스트·오류 항목·FAQ·META의 "72 hours before"를 "한국시간 도착일 포함 3일 전부터"로 수정하고 "제출 후 72시간 유효"와 분리 · K-ETA 한시 면제 2027-12-31까지 연장(2026-11-23 공지) 반영, 면제 대상과 유효 K-ETA 승인자 구분 · 단체(전자)사증 면제·여권 사진·이메일 확인 메일·14세 이하 대리 신고 반영(FAQ 4번째 문항 추가) · 종이 입국신고서 가용 단정 삭제, 공식 사이트·1345 확인 안내로 교체
+- 04:41 피드백 반영: 카드 1·3과 본문·체크리스트·오류 항목·FAQ·META(145자, "arrival day included")의 "72 hours before"를 "한국시간 도착일 포함 3일 전부터"로 수정하고 "제출 후 72시간 유효"와 분리 · K-ETA 한시 면제 2027-12-31까지 연장(2026-11-23 공지) 반영, 면제 대상과 유효 K-ETA 승인자 구분 · 단체(전자)사증 면제·여권 사진·이메일 확인 메일·14세 이하 대리 신고 반영(FAQ 4번째 문항 추가) · 종이 입국신고서 가용 단정 삭제, 공식 사이트·1345 확인 안내로 교체
 - 게이트: PASS (경고 0) · 본문 13,316자 · Q&A 4 · 제휴 링크 0건 · 영문 원고(해요체 해당 없음)
 
 ## 10) K-Food & Home Cooking `326519846683757190`
