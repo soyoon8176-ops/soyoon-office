@@ -1,0 +1,27 @@
+{
+  "label": "검색형 정보글(공식 출처, 실시간 인기 PASS 아님)",
+  "note": "검수 제출용 미리보기 v3 1건(@soyoon8176 12:40만 수정) · status=review_pending · 큐 미적재. home 12:30(52e49d941ebe23317e8b)은 내용 PASS·계정 보호 대기(미적재), salon 13:10 PASS·queued(9a17fe0), trip 13:20 PASS·queued(fa55122).",
+  "updated_at": "2026-12-27T09:19:11+09:00",
+  "previews": [
+    {
+      "id": "2026-12-27T1240-threads-soyoon8176",
+      "platform": "threads",
+      "account": "soyoon8176",
+      "handle": "soyoon8176",
+      "publish_at": "2026-12-27T12:40:00+09:00",
+      "body_text": "겨울에 몸이 떨리고 오한이 날 수 있어요. 질병관리청은 추위에 오래 노출돼 체온이 정상보다 크게 떨어지는 저체온증을 겨울철 대표 응급질환으로 안내해요. 오한이 저체온증 신호일 수 있어요. 중심체온이 35℃ 미만이면 즉시 119에 연락하세요. 말이 어눌해지면 즉시 119에 연락하세요. 의식이 흐려질 때도 바로 119에 연락하세요. 술과 카페인 음료는 피하세요. 따뜻한 물이나 단맛 음료는 의식이 완전히 있고 삼킬 수 있을 때만 주고, 의식이 저하되면 입으로 아무것도 주지 마세요. 옷을 겹쳐 입고 모자·목도리로 머리와 목을 보온하며, 젖은 옷은 바로 갈아입으세요. 겨울 외출, 모자와 목도리 챙기고 계세요? 출처 질병관리청 https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=2049",
+      "images": [],
+      "hashtags": [],
+      "tags": [],
+      "author": "소윤짱",
+      "status": "review_pending",
+      "attempts": 0,
+      "is_ai": false,
+      "note": "[검색형 정보글(공식 출처, 실시간 인기 PASS 아님) · PREVIEW v3 · review_pending · 큐 미적재] 마야 09:17:24 판정(ts 1798330644.922929) 반영: 따뜻한 물·단맛 음료는 의식이 완전히 있고 삼킬 수 있을 때만 주고, 의식 저하 시 입으로 아무것도 주지 않기 + 말이 어눌해지면 즉시 119·의식이 흐려질 때도 바로 119로 각각 응급 조건 표현. 이전 v2 지문 b149ef4ee20b34302ea1 폐기. 공공누리 4유형 → 독립 재작성·링크만 인용. 슬롯 12:40·11:10 예약 대비 90분 · 12:40 슬롯 충돌 0 · 정보형(제휴 0) · 중복 0.",
+      "updated_at": "2026-12-27T09:19:11+09:00",
+      "fingerprint": "1dd33ec2b338e0ea42c6",
+      "body_sha256": "e1e9b7d9cc44ab2845f11cbd9e5f10c3bda12f2ef2eb9d7b5fd7dc1d2f2a6643",
+      "body_chars": 466
+    }
+  ]
+}
