@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-27T0900-threads-home.curate.kr-ALT-URL-CANDIDATE",
+  "platform": "threads",
+  "account": "home.curate.kr",
+  "handle": "home.curate.kr",
+  "publish_at": "2026-12-27T09:00:00+09:00",
+  "body_text": "겨울철 난방기기를 켜기 전에, 집 안 누전차단기 위치부터 확인해 두세요. 행정안전부 안전한TV는 한 달에 한 번 이상 누전차단기의 시험버튼을 눌러 딸깍 소리와 함께 차단기가 내려가는지 확인하라고 안내해요. 점검 전에는 차단기로 전원이 끊길 가전이 무엇인지 미리 확인해 두고요. 작동하지 않으면 직접 분해하지 말고 전기 전문가에게 점검과 교체를 요청하세요. 정상이라면 손잡이를 올려 두면 돼요. 우리 집 누전차단기, 이번 달에 눌러 보셨나요? 출처 행정안전부 안전한TV https://www.safetv.go.kr/base/video/view?idx=341",
+  "images": [],
+  "hashtags": [],
+  "tags": [],
+  "author": "소윤짱",
+  "status": "review_pending",
+  "attempts": 0,
+  "is_ai": false,
+  "note": "[PREVIEW · review_pending · 큐 미적재 · 원본 09:00 보호 유지] 마야 09:42:47 지시(ts 1798332167.235469) 반영: 09:00 원문(`17d4574cee53e6403262`)에서 출처 URL·표기만 교체 — 한국전기안전공사 elctySafeKhow.do(OG 태그 0개) → 행정안전부 안전한TV 「가정에서의 전기안전요령」 https://www.safetv.go.kr/base/video/view?idx=341 (HTTP 200 · 리다이렉트 0 · og:title/og:description/og:image 확인 · 페이지 내 누전차단기 월 1회 이상 시험버튼 점검·차단기 내려가면 정상 문구 확인). 사실관계·안전 문구·나머지 본문은 원문 그대로(변경 0). 09:00 원본 파일·승인은 수정·재시도하지 않음. 새 지문은 마야 PASS 전 큐 적재 금지. 12:30 home(`52e49d941ebe23317e8b`, nfa.go.kr)은 내용 PASS·별건·보류 유지.",
+  "updated_at": "2026-12-27T09:51:45+09:00",
+  "fingerprint": "6cfe405c6e55556b67ed",
+  "body_sha256": "4f1a4911765c204f2c8725e1c164fc08afacf56a64ba0d32a289700f1a133e25",
+  "body_chars": 310
+}
