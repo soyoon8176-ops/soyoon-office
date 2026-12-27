@@ -1,0 +1,352 @@
+[
+  {
+    "file": "soyoon8176-1.jpg",
+    "account": "soyoon8176",
+    "card": 1,
+    "page": "01/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "겨울 고구마,",
+        "bbox": [
+          60,
+          84,
+          357,
+          146
+        ]
+      },
+      {
+        "kind": "title",
+        "text": "냉장고에 넣지 마세요",
+        "bbox": [
+          60,
+          152,
+          563,
+          206
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "12~15℃ 서늘한 곳에 신문지로 싸서 보관해요",
+        "bbox": [
+          60,
+          220,
+          630,
+          249
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "01/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 유나",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "soyoon8176-2.jpg",
+    "account": "soyoon8176",
+    "card": 2,
+    "page": "02/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "1. 12~15℃ 서늘한 곳에",
+        "bbox": [
+          60,
+          84,
+          631,
+          137
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "9℃ 이하에 오래 두면 냉해로 썩어요",
+        "bbox": [
+          60,
+          151,
+          506,
+          180
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "난방이 덜 닿는 빈방이나 방 윗목에",
+        "bbox": [
+          60,
+          186,
+          487,
+          214
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "두꺼운 널빤지를 깔고 상자를 올려요",
+        "bbox": [
+          60,
+          220,
+          508,
+          249
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "02/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 유나",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "soyoon8176-3.jpg",
+    "account": "soyoon8176",
+    "card": 3,
+    "page": "03/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "2. 신문지에 하나씩 싸서",
+        "bbox": [
+          60,
+          84,
+          618,
+          137
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "겹치지 않게 하나씩 싸요",
+        "bbox": [
+          60,
+          151,
+          361,
+          180
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "단단한 상자에 담아 통풍이 되게",
+        "bbox": [
+          60,
+          186,
+          452,
+          215
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "상자 사이에 간격을 둬요",
+        "bbox": [
+          60,
+          221,
+          361,
+          250
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "03/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 유나",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "soyoon8176-4.jpg",
+    "account": "soyoon8176",
+    "card": 4,
+    "page": "04/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "3. 습도는 85~90%로",
+        "bbox": [
+          60,
+          84,
+          564,
+          136
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "상자 위에 천을 덮어 습도를 맞춰요",
+        "bbox": [
+          60,
+          150,
+          487,
+          178
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "너무 건조하면 껍질이 굳고 부패해요",
+        "bbox": [
+          60,
+          184,
+          508,
+          213
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "표면이 젖을 정도로 습해도 안 돼요",
+        "bbox": [
+          60,
+          219,
+          487,
+          248
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "04/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 유나",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "soyoon8176-5.jpg",
+    "account": "soyoon8176",
+    "card": 5,
+    "page": "05/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "4. 보관 전 꼭 확인하세요",
+        "bbox": [
+          60,
+          84,
+          631,
+          137
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "상처 나거나 눌린 고구마는 따로 골라 먼저 먹어요",
+        "bbox": [
+          60,
+          151,
+          669,
+          180
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "15℃ 이상 높아지면 싹이 트기 시작해요",
+        "bbox": [
+          60,
+          186,
+          551,
+          215
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "12~15℃와 습도 85~90%를 확인해요",
+        "bbox": [
+          60,
+          221,
+          533,
+          250
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "05/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 유나",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  }
+]

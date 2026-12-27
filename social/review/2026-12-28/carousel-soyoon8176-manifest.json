@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "title": "2026-12-28 IG carousel @soyoon8176 겨울 고구마 보관 (유나) 5장",
+    "created_at": "2026-12-28T06:45:00+09:00",
+    "updated_at": "2026-12-28T06:41:47+09:00",
+    "account": "soyoon8176",
+    "character": "유나",
+    "type": "정보형 (제휴 0)",
+    "canvas": [
+      1080,
+      1350
+    ],
+    "revision": "v1",
+    "source_request": "마야 06:15:29 #인스타-스레드-x ts=1798406129.567519 (스레드 1798405426.422709) \"다음 두 계정 세트도 바로 제출하세요.\"",
+    "note": "2026-12-28 신규 생성 클린 원본 5장(서로 다른 장면 5/5)에 2-2-6 오버레이. C1·C5는 헤드룸 확보를 위해 1회 재생성(v2). 제휴 링크 0건."
+  },
+  "final": [
+    {
+      "bytes": 447861,
+      "sha256": "5bee604c473459e183c5b7acb97e35d599c79b297cffdb8e2428dcc3cfa6f92c",
+      "file": "soyoon8176-1.jpg",
+      "size": "1080x1350"
+    },
+    {
+      "bytes": 538567,
+      "sha256": "ad039df3a542c28e8685c1902451395c89e137907a470fb33b18b4dc7d902ccd",
+      "file": "soyoon8176-2.jpg",
+      "size": "1080x1350"
+    },
+    {
+      "bytes": 473126,
+      "sha256": "5229cc9a37fbb1a64e416ae75dc698f7f3ef9ae3f76339c5b38687079170cf54",
+      "file": "soyoon8176-3.jpg",
+      "size": "1080x1350"
+    },
+    {
+      "bytes": 510748,
+      "sha256": "f25758d8f84dd8ce253a6d3151353c56f90888e7ac11c67efbd29cb712c5297d",
+      "file": "soyoon8176-4.jpg",
+      "size": "1080x1350"
+    },
+    {
+      "bytes": 516073,
+      "sha256": "36d591787b1fddc32b2c80147b020586268284d4d7f9a9ccf44db6f0c75462c5",
+      "file": "soyoon8176-5.jpg",
+      "size": "1080x1350"
+    }
+  ],
+  "contact": {
+    "bytes": 268235,
+    "sha256": "f9f8f3a6d826e50f22ff23461e98341db1bc90c66940a330dbc6a77e7c088331",
+    "file": "soyoon8176-contact.jpg",
+    "size": "1800x450"
+  },
+  "clean_source": [
+    {
+      "bytes": 406478,
+      "sha256": "34438363bab16231689b49bcf67034a5e50e1a61b7d91a23698ee3a78fde6eef",
+      "file": "soyoon8176-clean-1.jpg",
+      "size": "1080x1350",
+      "source_png": "src/c1-v2.png"
+    },
+    {
+      "bytes": 489524,
+      "sha256": "194aaf86480cdddf30a57329d7e4fac63f3859d3fe53d48518cf27ac87e2acf9",
+      "file": "soyoon8176-clean-2.jpg",
+      "size": "1080x1350",
+      "source_png": "src/c2.png"
+    },
+    {
+      "bytes": 429741,
+      "sha256": "3d9a63191987a69758339ecf4cfb9cb02e94d2c7460be824d6b0160ac5be50c3",
+      "file": "soyoon8176-clean-3.jpg",
+      "size": "1080x1350",
+      "source_png": "src/c3.png"
+    },
+    {
+      "bytes": 463717,
+      "sha256": "34e3b0ae7fdd85253b05b5921878ee692945e0868c35e2d323a3971af55148c2",
+      "file": "soyoon8176-clean-4.jpg",
+      "size": "1080x1350",
+      "source_png": "src/c4.png"
+    },
+    {
+      "bytes": 459873,
+      "sha256": "937a3aa359a421fa22781a11e01cbbb00c858746ac77ed1d0742d0b82b8c67ae",
+      "file": "soyoon8176-clean-5.jpg",
+      "size": "1080x1350",
+      "source_png": "src/c5-v2.png"
+    }
+  ],
+  "editing_sources": {
+    "overlay_config.json": "18d4320e889ebd2846a69aac600a2203b4100a897b7c3c67a54e3d5a340c3c1f",
+    "layout_report.json": "b1bef84be84b61605a5e1ec2fb5e5d1ae8786cfe620be395ed5690701645a806",
+    "render_overlays.py": "76bd5d3e52e5a8dfcc7c7fdc633d8e31dacad57e774cedf389ee0dec82687aa6"
+  },
+  "caption": {
+    "file": "carousel-soyoon8176-captions.md",
+    "bytes": 9493,
+    "sha256": "3de188646f364953d4e36f6d3819dbe8fc1b31fa64d4de2d8cbea81f3a39465a"
+  },
+  "preview": {
+    "file": "queue-previews-2026-12-28-soyoon8176.json",
+    "fingerprint_candidate": "e842d0ca76d86b56f365",
+    "slot_candidate": "2026-12-28T20:00:00+09:00",
+    "revision": 1,
+    "approval": null,
+    "status": "review_pending",
+    "bytes": 5235,
+    "sha256": "a99e545ecd1373e3e9df80815842cb3b3ad1358303f99194d2faa735e0f6a664"
+  },
+  "char_ref": {
+    "face": "ref-face.jpg (2026-12-26 승인 캐릭터 시트 v3 soyoon8176-yuna-character-sheet-v3.webp 상단 좌측 정면 패널 크롭)",
+    "sheet": "ref-sheet.jpg (soyoon8176-yuna-character-sheet-v3.webp 원본)"
+  },
+  "char_ref_hash": {
+    "face": {
+      "bytes": 243563,
+      "sha256": "102be1358c8ffe5738157ba6c8295a2fc20f8d7a8a487c173e4855fd252d699f"
+    },
+    "sheet": {
+      "bytes": 948685,
+      "sha256": "88c8350929a6de94a79d6fcaff36e8698d4256624c658b6a58037475d2969e0d"
+    }
+  },
+  "sources": [
+    {
+      "name": "농촌진흥청 보도자료 「추석 과일·채소 보관, 온도·수분·에틸렌이 신선도 좌우」 (2026-09-17)",
+      "url": "https://www.rda.go.kr/board/board.do?dataNo=100000813032&mode=view&prgId=day_farmprmninfoEntry",
+      "http": 200
+    },
+    {
+      "name": "정부민원안내콜센터(국민콜110) FAQ 「고구마 저장 조건」 (2024-12-04)",
+      "url": "https://www.110.go.kr/data/counselView.do?curPage=1&num=C04_664197&scCate1=&scCate2=&scIntt=&scText=&scType=",
+      "http": 200
+    },
+    {
+      "name": "농촌진흥청 농사로 농(農)영상 「농사직썰 고구마와 양파이야기」 (2019)",
+      "url": "https://www.nongsaro.go.kr/portal/ps/psb/psby/vodPlay.ps?mvpNo=1449",
+      "http": 200
+    },
+    {
+      "name": "농촌진흥청 농촌지방소식(경상남도농업기술원) 「고구마 수확 후 품질 유지 관리요령」 (2020-10-08)",
+      "url": "https://www.rda.go.kr/board/board.do?boardId=farmlcltinfo&currPage=1&dataNo=100000767234&mode=updateCnt&prgId=day_farmlcltinfoEntry",
+      "http": 200
+    },
+    {
+      "name": "국립식량과학원 보도자료 「제철 수확 고구마, 이렇게 보관하세요!」 (2017-09-06)",
+      "url": "https://www.nics.go.kr/bbs/view.do?bbsId=news&bbsSn=275227&homepageSeCode=nics&m=100000020",
+      "http": 200
+    }
+  ],
+  "duplicate_check": "최근 7일(2026-12-21~12-28) pickle-publish-queue origin/main e0d54622: state/history.jsonl IG 게시 기록 + queue/archive/instagram·threads 원고에서 고구마·감자·채소 보관 주제 0건",
+  "search_trend": "Google 자동완성 ko·gl=kr 2026-12-28 06:35: 고구마 보관 -> 보관법·보관기간·보관통·보관 냉장고·보관 온도·보관 용기·보관함. 2026년 12월 1·6·14·15·17일 고구마 보관법 공개 글이 연이어 게시되고 12/14 YTN 라디오(한국농수산식품유통공사)에서 겨울철 간식으로 고구마와 보관법을 소개. 자동완성만으로 실시간 인기 PASS 아님을 기록.",
+  "notes": "실사풍 편집 사진 5장 모두 서로 다른 장면(확대·크롭 반복 0). 클린 원본 위에 2-2-6 오버레이(사방 60px·상하 80px·우상단 x>840 y<180 비움)만 합성. 5장 전부 AI 캐릭터 유나 좌하단, 01/05~05/05 우하단. 제휴 링크·브랜드·판매 유도 0. queue/ig/ 미적재(마야 검수 PASS 후 별도 적재). approval null·status review_pending.",
+  "layout_check": {
+    "safe_violations": 0,
+    "ig_zone_alpha_max": 0,
+    "overlap": 0
+  }
+}
