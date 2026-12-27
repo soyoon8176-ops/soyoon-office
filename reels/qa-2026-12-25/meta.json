@@ -1,0 +1,625 @@
+{
+  "id": "qa-2026-12-25-youtube-3-existing-mp4",
+  "date": "2026-12-28",
+  "created_at_kst": "2026-12-28T04:40:00+09:00",
+  "created_by": "소윤짱 피클 (handoff 🎬-12-25-유튜브-3편-기존-mp4-프레임-음성-증빙-제출 · scheduled_action 📡-슬랙-마야-지시-실시간-감시)",
+  "request": {
+    "by": "마야(hyungwook1213-dot)",
+    "channel": "C0CT7HK0GS3 #블로그-유튜브",
+    "thread_ts": "1798156376.534689",
+    "ts": "1798399493.521479",
+    "at_kst": "2026-12-28 04:24:53",
+    "summary": "누적 YouTube 12/25 3편(채원 세탁망·유나 패딩·다인 무료취소)은 12/25 실제 음성/발음/립싱크 최종 재생 확인만 남음. 새 생성 금지, 기존 SHA 984ea434…·8d113a0e…·c533a391… 정확 최종 MP4 사용, MP4 낱장 및 음성 구간별 대조/실제 재생 증빙 제공."
+  },
+  "no_regeneration": true,
+  "queue_state_unchanged": "queue/youtube/ 2026-12-25 3건 모두 status=held 그대로. 승인·예약·적재·발행·queue 수정 없음(마야 직접 최종 검수 몫).",
+  "source_repo": "hyungwook3/pickle-publish-queue (main, read-only)",
+  "source_paths": {
+    "video_dir_a": "queue/images/2026-12-24/",
+    "video_dir_b": "queue/video_incoming/",
+    "note": "두 경로의 3개 MP4는 바이트 동일(git blob 동일) — 아래 각 항목의 blob_sha 참고."
+  },
+  "tooling": {
+    "ffprobe": "ffprobe/ffmpeg n9.0.2 (local, cost 0)",
+    "stt": "로컬 STT 미설치 — whisper / faster_whisper / vosk / speech_recognition / torch 없음. 실제 청취·발음·립싱크 판정은 미확인.",
+    "silencedetect_params": "-35dB:d=0.30 (호흡·컷 휴지), -45dB:d=1.0 (긴 묵음)",
+    "rms_envelope": "16kHz mono PCM, 0.1s hop RMS(dBFS)"
+  },
+  "youtube_public_check": {
+    "method": "anonymous public RSS https://www.youtube.com/feeds/videos.xml?channel_id=UCnoS0I9yCj320dVj8J0dt3w (HTTP 200, 로그인 없음)",
+    "checked_at_kst": "2026-12-28 04:35",
+    "latest_public_upload": "2026-12-24T09:03:08Z (2026-12-24 18:03 KST) dR9Gr2UgfUI 머리 묶으면 얼굴이 커 보인다면, 남길 곳은 딱 세 곳 #Shorts",
+    "entries_checked": 15,
+    "result": "12/25 3편 제목(세탁망/패딩/무료취소) 공개 피드 15건에 없음 → 공개 게시 0건으로 보임",
+    "unverified": "비공개·예약 업로드 목록은 YouTube 로그인 필요(클라우드 로그인 금지)로 미확인 — PC 발행 전 유튜브 스튜디오에서 기존 예약·비공개 대조 필요"
+  },
+  "videos": [
+    {
+      "persona": "채원",
+      "queue_id": "2026-12-25T1900-youtube-01-pickle",
+      "title": "세탁망에 꽉 채워 넣고 계세요? 넣는 양·지퍼 닫는 법 #Shorts",
+      "file": "2026-12-24-chaewon-laundry-direct-final.mp4",
+      "sha256": "984ea434b5a839295453a2e8564655a3c042f73170a7b2833ef07cd43fad09eb",
+      "size_bytes": 29238867,
+      "md5": "edca52312e4e649ef3c9975eeccf15cf",
+      "audio_md5": "9aa2a9bbb941c23e91cf3602bae61175",
+      "git_blob": "8227a978f51319ddb5a89529549c73addbe83fbf",
+      "fingerprint": "bca7390397da3390bb2f",
+      "video_bitrate": 6312582,
+      "audio_bitrate": 163543,
+      "format_bitrate": 6479527,
+      "mean_db": -18.9,
+      "max_db": -1.4,
+      "lufs": -15.5,
+      "lra": 3.8,
+      "tp": -1.3,
+      "silence35": [
+        {
+          "start": 10.618521,
+          "end": 11.745604,
+          "duration": 1.127083
+        }
+      ],
+      "silence45": [],
+      "sheet": "qa-2026-12-25-chaewon.jpg",
+      "sheet_tiles": 17,
+      "visual_check": "17타일(훅 1.0/1.5/2.0s + 자막 카드 13개 중간 + END 35.5s). AI 배지 'AI 캐릭터 채원' 전 타일 좌상단 고정 확인. 자막 13구간 모두 하단 안전영역 안, 얼굴·세탁망 제품부 미가림. 얼굴·의상·배경 17타일 일관. 입 모양 열림/닫힘 변화 확인(정지 프레임 기준, 립싱크 일치는 재생 필요). 손: 세탁망 쥔 손 정상, 카드10(25.98s)·카드11(28.57s)·카드13(33.75s) 손 움직임이 약간 흐리나 손가락 결손·왜곡 없음.",
+      "source_path_image": "queue/images/2026-12-24/2026-12-24-chaewon-laundry-direct-final.mp4",
+      "source_path_incoming": "queue/video_incoming/2026-12-24-chaewon-laundry-direct-final.mp4",
+      "queue_json": "queue/youtube/2026-12-25T1900-youtube-01-pickle.json",
+      "queue_status": "held",
+      "ffprobe": {
+        "container_duration_s": 36.1,
+        "video": {
+          "codec": "h264",
+          "profile": "High",
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "pix_fmt": "yuv420p",
+          "nb_frames": 1082,
+          "duration_s": 36.066667
+        },
+        "audio": {
+          "codec": "aac",
+          "profile": "LC",
+          "sample_rate": 48000,
+          "channels": 2,
+          "channel_layout": "stereo",
+          "nb_frames": 1693,
+          "duration_s": 36.1
+        }
+      },
+      "rms_envelope": {
+        "percentiles": {
+          "5": -44.7,
+          "10": -42.5,
+          "25": -35.7,
+          "50": -22.3,
+          "75": -17.0,
+          "90": -14.7
+        }
+      },
+      "rms_min_db": -54.1,
+      "voiced_segments_minus35db": [
+        [
+          0.2,
+          2.0
+        ],
+        [
+          2.4,
+          7.3
+        ],
+        [
+          7.8,
+          10.6
+        ],
+        [
+          12.0,
+          16.1
+        ],
+        [
+          17.2,
+          20.3
+        ],
+        [
+          20.9,
+          23.0
+        ],
+        [
+          24.4,
+          31.4
+        ],
+        [
+          32.2,
+          34.9
+        ]
+      ],
+      "subtitle_cards": [
+        {
+          "n": 1,
+          "start": 0.15,
+          "end": 2.11,
+          "mean_db": -20.2,
+          "max_db": -11.6,
+          "text": "세탁망에 꽉 채워 / 넣고 계세요?"
+        },
+        {
+          "n": 2,
+          "start": 2.11,
+          "end": 2.93,
+          "mean_db": -26.3,
+          "max_db": -13.3,
+          "text": "채원이에요."
+        },
+        {
+          "n": 3,
+          "start": 2.93,
+          "end": 4.89,
+          "mean_db": -23.4,
+          "max_db": -14.3,
+          "text": "망이 크다고 많이 넣으면,"
+        },
+        {
+          "n": 4,
+          "start": 4.89,
+          "end": 7.34,
+          "mean_db": -21.0,
+          "max_db": -15.1,
+          "text": "안에서 옷이 움직일 / 공간이 없어요."
+        },
+        {
+          "n": 5,
+          "start": 7.34,
+          "end": 10.45,
+          "mean_db": -25.0,
+          "max_db": -13.7,
+          "text": "물이 도는 자리가 있어야 / 때가 빠지거든요."
+        },
+        {
+          "n": 6,
+          "start": 12.15,
+          "end": 14.77,
+          "mean_db": -21.1,
+          "max_db": -11.7,
+          "text": "넣는 양은 제품 안내를 / 확인하고,"
+        },
+        {
+          "n": 7,
+          "start": 14.77,
+          "end": 16.59,
+          "mean_db": -26.9,
+          "max_db": -14.2,
+          "text": "여유 있게 담아 주세요."
+        },
+        {
+          "n": 8,
+          "start": 16.59,
+          "end": 20.41,
+          "mean_db": -22.2,
+          "max_db": -12.0,
+          "text": "속옷과 얇은 옷, 무거운 옷은 / 나눠 넣는 게 좋아요."
+        },
+        {
+          "n": 9,
+          "start": 20.41,
+          "end": 22.83,
+          "mean_db": -24.0,
+          "max_db": -10.7,
+          "text": "망의 지퍼는 꼭 닫아 주세요."
+        },
+        {
+          "n": 10,
+          "start": 24.18,
+          "end": 27.17,
+          "mean_db": -24.1,
+          "max_db": -13.7,
+          "text": "보호 커버가 있으면 / 안으로 넣는 방식이에요."
+        },
+        {
+          "n": 11,
+          "start": 27.17,
+          "end": 29.5,
+          "mean_db": -21.2,
+          "max_db": -12.7,
+          "text": "크기보다 양을 먼저 / 줄여 보세요."
+        },
+        {
+          "n": 12,
+          "start": 29.5,
+          "end": 32.16,
+          "mean_db": -30.7,
+          "max_db": -12.8,
+          "text": "세탁망, 여러 벌 쓰세요? / 한 벌씩 쓰세요?"
+        },
+        {
+          "n": 13,
+          "start": 32.16,
+          "end": 34.81,
+          "mean_db": -23.2,
+          "max_db": -14.7,
+          "text": "댓글에 자주 세탁하는 / 옷을 남겨 주세요."
+        }
+      ],
+      "subtitle_card_count": 13,
+      "contact_sheet_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/reels/qa-2026-12-25/qa-2026-12-25-chaewon.jpg"
+    },
+    {
+      "persona": "유나",
+      "queue_id": "2026-12-25T1930-youtube-02-pickle",
+      "title": "패딩 세탁, 표시부터 확인하세요 — 세탁·건조·충전재 관리 #Shorts",
+      "file": "2026-12-24-yuna-padding-direct-final.mp4",
+      "sha256": "8d113a0eaa9b5a2be11cd2df018e8d26165f6748bc6b7c3e4a9ae9e8e3ac3b71",
+      "size_bytes": 24066028,
+      "md5": "4ed5386e7c8a1926801f35075068f958",
+      "audio_md5": "9233c6d2495794c3de902901b5943e53",
+      "git_blob": "248030999e610e9f12d10c014120227957d5b4fb",
+      "fingerprint": "de03f768dcb950a3bbf7",
+      "video_bitrate": 5164186,
+      "audio_bitrate": 164550,
+      "format_bitrate": 5333191,
+      "mean_db": -18.3,
+      "max_db": -1.4,
+      "lufs": -14.6,
+      "lra": 4.3,
+      "tp": -1.4,
+      "silence35": [],
+      "silence45": [],
+      "sheet": "qa-2026-12-25-yuna.jpg",
+      "sheet_tiles": 16,
+      "visual_check": "16타일(훅 1.0/1.5/2.0s + 자막 카드 12개 중간 + END 35.5s). AI 배지 'AI 캐릭터 유나' 전 타일 좌상단 확인. 자막 12구간 하단 안전영역 안, 얼굴·패딩 미가림. 얼굴·헤어 일관. 클립1~2는 베이지 후드, 클립3(24.18s~)은 흰 패딩 재킷으로 컷 전환(기존 3클립 이어붙임 구조 그대로, 얼굴 동일). 입 모양 변화 확인. 손: 카드01~04 라벨·패딩 쥔 손 정상, 카드12(33.81s) 양손 검지 가리키기 정상.",
+      "source_path_image": "queue/images/2026-12-24/2026-12-24-yuna-padding-direct-final.mp4",
+      "source_path_incoming": "queue/video_incoming/2026-12-24-yuna-padding-direct-final.mp4",
+      "queue_json": "queue/youtube/2026-12-25T1930-youtube-02-pickle.json",
+      "queue_status": "held",
+      "ffprobe": {
+        "container_duration_s": 36.1,
+        "video": {
+          "codec": "h264",
+          "profile": "High",
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "pix_fmt": "yuv420p",
+          "nb_frames": 1082,
+          "duration_s": 36.066667
+        },
+        "audio": {
+          "codec": "aac",
+          "profile": "LC",
+          "sample_rate": 48000,
+          "channels": 2,
+          "channel_layout": "stereo",
+          "nb_frames": 1693,
+          "duration_s": 36.1
+        }
+      },
+      "rms_envelope": {
+        "percentiles": {
+          "5": -41.3,
+          "10": -37.7,
+          "25": -33.1,
+          "50": -21.3,
+          "75": -16.9,
+          "90": -13.6
+        }
+      },
+      "rms_min_db": -44.6,
+      "voiced_segments_minus35db": [
+        [
+          0.1,
+          2.7
+        ],
+        [
+          3.1,
+          5.9
+        ],
+        [
+          6.3,
+          10.7
+        ],
+        [
+          12.1,
+          22.5
+        ],
+        [
+          24.1,
+          27.6
+        ],
+        [
+          28.0,
+          32.0
+        ],
+        [
+          32.6,
+          34.7
+        ],
+        [
+          35.2,
+          35.6
+        ]
+      ],
+      "subtitle_cards": [
+        {
+          "n": 1,
+          "start": 0.15,
+          "end": 3.05,
+          "mean_db": -22.1,
+          "max_db": -11.7,
+          "text": "패딩, 그냥 세탁기에 / 넣어도 될까요?"
+        },
+        {
+          "n": 2,
+          "start": 3.05,
+          "end": 3.88,
+          "mean_db": -22.5,
+          "max_db": -11.7,
+          "text": "유나예요."
+        },
+        {
+          "n": 3,
+          "start": 3.88,
+          "end": 6.15,
+          "mean_db": -24.9,
+          "max_db": -12.4,
+          "text": "먼저 안쪽 표시부터 보세요."
+        },
+        {
+          "n": 4,
+          "start": 6.15,
+          "end": 10.5,
+          "mean_db": -22.3,
+          "max_db": -10.6,
+          "text": "물세탁이 되는지, 드라이만 / 되는지 제품마다 달라요."
+        },
+        {
+          "n": 5,
+          "start": 12.15,
+          "end": 14.84,
+          "mean_db": -21.5,
+          "max_db": -11.5,
+          "text": "표시를 봤다면 지퍼와 단추를 / 잠그고,"
+        },
+        {
+          "n": 6,
+          "start": 14.84,
+          "end": 16.46,
+          "mean_db": -21.7,
+          "max_db": -11.8,
+          "text": "주머니를 비워 주세요."
+        },
+        {
+          "n": 7,
+          "start": 16.46,
+          "end": 18.97,
+          "mean_db": -21.7,
+          "max_db": -10.0,
+          "text": "세제도 표시 기준을 / 넘기지 마세요."
+        },
+        {
+          "n": 8,
+          "start": 18.97,
+          "end": 22.38,
+          "mean_db": -20.5,
+          "max_db": -12.7,
+          "text": "건조도 의류 표시 기준을 / 먼저 보고 말려 주세요."
+        },
+        {
+          "n": 9,
+          "start": 24.18,
+          "end": 27.6,
+          "mean_db": -20.4,
+          "max_db": -11.4,
+          "text": "충전재는 완전히 마른 뒤에 / 가볍게 풀어 주세요."
+        },
+        {
+          "n": 10,
+          "start": 27.6,
+          "end": 30.16,
+          "mean_db": -24.4,
+          "max_db": -11.6,
+          "text": "헷갈리면 세탁소에 먼저 / 물어보세요."
+        },
+        {
+          "n": 11,
+          "start": 30.16,
+          "end": 32.37,
+          "mean_db": -23.2,
+          "max_db": -10.8,
+          "text": "집에서 세탁하세요, 맡기세요?"
+        },
+        {
+          "n": 12,
+          "start": 32.37,
+          "end": 34.76,
+          "mean_db": -23.4,
+          "max_db": -13.3,
+          "text": "댓글에 패딩세탁이라고 / 남겨 주세요."
+        }
+      ],
+      "subtitle_card_count": 12,
+      "contact_sheet_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/reels/qa-2026-12-25/qa-2026-12-25-yuna.jpg"
+    },
+    {
+      "persona": "다인",
+      "queue_id": "2026-12-25T2000-youtube-03-pickle",
+      "title": "무료 취소, 날짜만 보면 될까요? 기한·시간대·수수료 조건 #Shorts",
+      "file": "2026-12-24-dain-freecancel-direct-final.mp4",
+      "sha256": "c533a391b475d1e3ad17da738e92fbdd14e4cf95942a298b5bf0b7497d1d252f",
+      "size_bytes": 26702001,
+      "md5": "461f0a37dda38074af47dd68037c5e2a",
+      "audio_md5": "c561fc89f8a1cdc5079563d31720d45d",
+      "git_blob": "0f5d4bf1348780b84961b0208563b1c5472a39a3",
+      "fingerprint": "223ec3c662f4e9e2fceb",
+      "video_bitrate": 5750616,
+      "audio_bitrate": 162806,
+      "format_bitrate": 5917340,
+      "mean_db": -17.3,
+      "max_db": -1.3,
+      "lufs": -14.5,
+      "lra": 2.8,
+      "tp": -1.3,
+      "silence35": [],
+      "silence45": [],
+      "sheet": "qa-2026-12-25-dain.jpg",
+      "sheet_tiles": 16,
+      "visual_check": "16타일(훅 1.0/1.5/2.0s + 자막 카드 12개 중간 + END 35.5s). AI 배지 'AI 캐릭터 다인' 전 타일 좌상단 확인. 자막 12구간 하단 안전영역 안, 얼굴·데님 재킷 미가림. 얼굴·헤어·공항 창가 배경 일관. 입 모양 변화 확인. 손: 카드10(28.96s) 손가락 2개, 카드11(31.63s)·카드12(34.00s) 3개(세 가지 체크포인트) — 손가락 개수 왜곡 없음. 카드06(16.91s) 내려다보는 손 정상.",
+      "audio_finding": "다인만 전 구간 저역 플로어(~-25 dB RMS, 50~70Hz 및 120·170·240·340Hz 배음, 리듬 없음)가 깔려 있어 -35dB 묵음이 0건으로 측정됨. 같은 값이 최종 MP4뿐 아니라 원본 나레이션 mp3(work/reel-safearea-1225/prod/audio/dain-final-audio.mp3)에도 그대로 존재(0.5s 창 최저 -24.6~-26.7 dB, 10th pct -26.3 dB) → 렌더·loudnorm 문제가 아닌 원본 오디오 특성. 채원(10th pct -42.5 dB)·유나(-37.7 dB)는 해당 플로어 없음. 저역 험/배경 톤인지, 배경음악(무음 구간 볼륨)인지는 로컬 청취 불가로 미확인 — 마야 청취 확인 필요.",
+      "source_path_image": "queue/images/2026-12-24/2026-12-24-dain-freecancel-direct-final.mp4",
+      "source_path_incoming": "queue/video_incoming/2026-12-24-dain-freecancel-direct-final.mp4",
+      "queue_json": "queue/youtube/2026-12-25T2000-youtube-03-pickle.json",
+      "queue_status": "held",
+      "ffprobe": {
+        "container_duration_s": 36.1,
+        "video": {
+          "codec": "h264",
+          "profile": "High",
+          "width": 1080,
+          "height": 1920,
+          "fps": "30/1",
+          "pix_fmt": "yuv420p",
+          "nb_frames": 1082,
+          "duration_s": 36.066667
+        },
+        "audio": {
+          "codec": "aac",
+          "profile": "LC",
+          "sample_rate": 48000,
+          "channels": 2,
+          "channel_layout": "stereo",
+          "nb_frames": 1693,
+          "duration_s": 36.1
+        }
+      },
+      "rms_envelope": {
+        "percentiles": {
+          "5": -26.4,
+          "10": -26.0,
+          "25": -23.7,
+          "50": -18.8,
+          "75": -15.4,
+          "90": -13.8
+        }
+      },
+      "rms_min_db": -28.5,
+      "voiced_segments_minus35db": [
+        [
+          0.0,
+          36.0
+        ]
+      ],
+      "subtitle_cards": [
+        {
+          "n": 1,
+          "start": 0.15,
+          "end": 2.94,
+          "mean_db": -18.8,
+          "max_db": -11.6,
+          "text": "무료 취소, 날짜만 / 보면 될까요?"
+        },
+        {
+          "n": 2,
+          "start": 2.94,
+          "end": 4.1,
+          "mean_db": -19.8,
+          "max_db": -14.4,
+          "text": "다인이에요."
+        },
+        {
+          "n": 3,
+          "start": 4.1,
+          "end": 5.96,
+          "mean_db": -19.5,
+          "max_db": -12.2,
+          "text": "여기서 많이 놓쳐요."
+        },
+        {
+          "n": 4,
+          "start": 5.96,
+          "end": 11.3,
+          "mean_db": -18.7,
+          "max_db": -12.3,
+          "text": "마감은 날짜만이 아니라 / 몇 시까지인지가 중요하거든요."
+        },
+        {
+          "n": 5,
+          "start": 12.15,
+          "end": 15.65,
+          "mean_db": -18.6,
+          "max_db": -12.4,
+          "text": "숙소 현지 시간인지, / 예약한 곳 시간인지도 달라요."
+        },
+        {
+          "n": 6,
+          "start": 15.65,
+          "end": 17.75,
+          "mean_db": -17.1,
+          "max_db": -11.7,
+          "text": "무료 취소는 적용 기한과 / 시간대,"
+        },
+        {
+          "n": 7,
+          "start": 17.75,
+          "end": 20.56,
+          "mean_db": -19.0,
+          "max_db": -11.5,
+          "text": "기한 이후 수수료 조건까지 / 확인하세요."
+        },
+        {
+          "n": 8,
+          "start": 20.56,
+          "end": 22.83,
+          "mean_db": -19.0,
+          "max_db": -11.7,
+          "text": "예약 전에 세 가지를 / 같이 보세요."
+        },
+        {
+          "n": 9,
+          "start": 24.18,
+          "end": 27.35,
+          "mean_db": -19.2,
+          "max_db": -12.8,
+          "text": "마감 시각, 시간대, / 기한 이후 수수료 조건이에요."
+        },
+        {
+          "n": 10,
+          "start": 27.35,
+          "end": 30.02,
+          "mean_db": -17.8,
+          "max_db": -11.9,
+          "text": "취소 가능한 방은 / 총합으로 비교하세요."
+        },
+        {
+          "n": 11,
+          "start": 30.02,
+          "end": 32.69,
+          "mean_db": -20.8,
+          "max_db": -11.0,
+          "text": "저렴한 방, 무료 취소 방, / 어느 쪽 고르세요?"
+        },
+        {
+          "n": 12,
+          "start": 32.69,
+          "end": 34.86,
+          "mean_db": -19.8,
+          "max_db": -13.0,
+          "text": "댓글에 무료취소라고 / 남겨 주세요."
+        }
+      ],
+      "subtitle_card_count": 12,
+      "contact_sheet_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/reels/qa-2026-12-25/qa-2026-12-25-dain.jpg"
+    }
+  ],
+  "unverified": [
+    "실제 청취·발음 정확도: 로컬 STT·청취 기능 없음(whisper/faster_whisper/vosk 없음) — 미확인",
+    "자막 타이밍과 실제 발화 완전 일치·립싱크: 정지 프레임(콘택트시트)의 입 모양 변화만 확인, 동영상 재생 동기 일치 확인은 미확인",
+    "유튜브 비공개·예약 업로드 존재 여부: 로그인 필요로 미확인 (공개 RSS 기준 3편 미노출만 확인)"
+  ],
+  "measurement_summary": {
+    "common": "컨테이너 36.100s · 영상 1080×1920 30fps H.264 High yuv420p 1082프레임(36.0667s) · 오디오 AAC LC 48kHz stereo 36.100s · -45dB≥1s 묵음 3편 모두 0건",
+    "chaewon": "mean -18.9 dB / max -1.4 dB / -15.5 LUFS / LRA 3.8 / TP -1.3 dBFS / -35dB≥0.30s 묵음 1건: 10.62~11.75s(1.13s) / 자막 13카드",
+    "yuna": "mean -18.3 dB / max -1.4 dB / -14.6 LUFS / LRA 4.3 / TP -1.4 dBFS / -35dB≥0.30s 묵음 0건 / 자막 12카드",
+    "dain": "mean -17.3 dB / max -1.3 dB / -14.5 LUFS / LRA 2.8 / TP -1.3 dBFS / -35dB≥0.30s 묵음 0건(저역 플로어 ~-25 dB로 인해) / 자막 12카드"
+  },
+  "subtitle_card_audio_check": "3편 모든 자막 카드 구간의 실측 RMS 평균은 채원 -20.2~-30.7 dB, 유나 -20.4~-24.9 dB, 다인 -17.1~-20.8 dB로, 카드 구간에 무음이던 곳 없음(전 카드 발화 에너지 존재)."
+}
