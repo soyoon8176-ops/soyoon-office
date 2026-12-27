@@ -1,11 +1,12 @@
-# kculturenote 네이버 클립 캐러셀 2026-12-27 (수동 업로드용, 검수 요청, rev2)
+# kculturenote 네이버 클립 캐러셀 2026-12-27 (수동 업로드용, 검수 요청, rev2b)
 
 - 계정: kculturenote (스마트 리빙노트)
 - 큐: `hyungwook3/pickle-publish-queue` `queue/naver_clip/2026-12-27T1200-naver_clip-carousel-kculturenote.json`
 - 상태: `manual`, `manual_only: true`, `publish_at: 2026-12-27T12:00:00+09:00`
-- 승인 지문: `73a224c2d4acc7282592`
+- 승인 지문: `a920cb0fcebb39df83ca`
 - 규격: 1080x1920 (9:16) JPEG 5장, 서로 다른 AI 생성 배경, 각 장 좌상단 `AI 활용` 배지
-- rev2(10:05 마야 실물 검수 반영): 01, 04 교체, 02, 03, 05는 1차 그대로
+- rev2(10:05 마야 1차 검수 반영): 01, 04 교체, 02, 03, 05는 1차 그대로
+- rev2b(11:00 예보 재확인): 카드 5장 변경 없음, 11:00 발표 수치 동일(서울·인천·경기 2~7cm, 강원내륙·산지 2~7cm, 오후부터 눈). 10:00 특보 통보문에서 한파특보 해제되어 본문 2번째 문장만 최신화
 
 ## 제목
 
@@ -23,7 +24,7 @@
 
 기상청에 따르면 27일 06시 서울 기온은 영하 12.6℃까지 내려갔어요.
 
-서울을 비롯한 수도권과 중부지방에는 한파특보가 내려졌어요.
+한파특보는 27일 10시를 기해 서울 동남권을 제외한 서울과 수도권 대부분 지역에서 해제됐어요.
 
 기상청은 27일 05시 예보에서 오늘 오후부터 수도권과 충남, 밤부터 그 밖의 중부지방에 눈이 오겠다고 밝혔어요.
 
@@ -65,9 +66,10 @@
 
 ## 공식 출처
 
-- 기상청 예보 통보문 (2026-12-27 05:00): https://www.weather.go.kr/w/forecast/notice.do?stnId=108
-- 기상청 날씨해설 제12-131호 (2026-12-27 04:40): https://www.weather.go.kr/w/forecast/commentary.do
-- 기상청 특보 통보문 제12-159호 (2026-12-27 06:20, 서울): https://www.weather.go.kr/w/special-report/list.do?stn=109
+- 기상청 예보 통보문 (2026-12-27 11:00): https://www.weather.go.kr/w/forecast/notice.do?stnId=108
+- 기상청 날씨해설 제12-132호 (2026-12-27 10:10): https://www.weather.go.kr/w/forecast/commentary.do
+- 기상청 특보 통보문 제12-302호 (2026-12-27 10:00): https://www.weather.go.kr/w/special-report/list.do?stn=108
+- 기상청 특보 통보문 제12-160호 (2026-12-27 10:30, 서울): https://www.weather.go.kr/w/special-report/list.do?stn=109
 - 기상청 도로기상정보시스템: https://rwis.kma.go.kr/
 - 행정안전부 정책브리핑 (2025-12-17): https://www.korea.kr/news/customizedNewsView.do?newsId=148956649
 - 행정안전부 보도자료 원문 (2025-12-17): https://www.korea.kr/common/download.do?fileId=198301902&tblKey=GMN
