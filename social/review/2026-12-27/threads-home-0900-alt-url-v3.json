@@ -1,0 +1,20 @@
+{
+  "id": "2026-12-27T0900-threads-home.curate.kr-ALT-URL-V3",
+  "platform": "threads",
+  "account": "home.curate.kr",
+  "handle": "home.curate.kr",
+  "publish_at": "2026-12-27T09:00:00+09:00",
+  "body_text": "겨울철 난방기기를 켜기 전에, 집 안 누전차단기 위치부터 확인해 두세요. 점검 전에 전원 차단으로 영향을 받는 기기가 무엇인지 먼저 확인하고, 모델 설명서에 따라 시험 버튼과 손잡이 작동을 확인하세요. 손이 젖었거나 이상·탄 냄새가 있으면 직접 만지지 말고 전문가에게 점검을 요청하세요. 정책브리핑 국민안전 체크리스트에는 누전차단기 앞쪽의 노란색·빨간색 버튼을 눌렀을 때 손잡이가 내려오는지 확인하는 항목이 있어요. 우리 집 누전차단기, 제대로 작동하는지 확인해 보셨나요? 출처 정책브리핑 https://www.korea.kr/multi/visualNewsView.do?newsId=148858927",
+  "images": [],
+  "hashtags": [],
+  "tags": [],
+  "author": "소윤짱",
+  "status": "review_pending",
+  "attempts": 0,
+  "is_ai": false,
+  "note": "[PREVIEW · review_pending · 큐 미적재 · 원본 09:00 보호 유지] 마야 10:04:23 지시(ts 1798333463.572229, thread 1798323585.965909) 반영한 대체 원고 v3 — v2(2dab5dd, 지문 1f60e1c636fd524f4c53)에서 URL만 302 주소 cultureColumnView.do → HTTP 200 원본 canonical multi/visualNewsView.do?newsId=148858927 로 교체(문구·문장 변경 0). 출처: 대한민국 정책브리핑(행정안전부, 2019.03.06, 카드/한컷) 「‘나는 안전왕일까?’…국민 안전 체크리스트」 https://www.korea.kr/multi/visualNewsView.do?newsId=148858927 (직접 HTTP 200, og:url·link rel=canonical 일치). 공공누리 제4유형: 텍스트 한정, 공식 이미지 전재 0. 09:00 원본(`17d4574cee53e6403262`) 파일·승인 무수정 보호, 큐 신규 적재 0. 마야 PASS 및 계정 정상 상태·중복/간격 검증 전 큐 적재 금지.",
+  "updated_at": "2026-12-27T10:10:13+09:00",
+  "fingerprint": "78f5bc9297d7ddac9363",
+  "body_sha256": "7d15540d49c483b94a5ce1d2316e5bf77a38d4eae2cdecced57b0e6243e048b0",
+  "body_chars": 335
+}
