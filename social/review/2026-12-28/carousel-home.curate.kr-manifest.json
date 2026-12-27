@@ -9,8 +9,10 @@
       1080,
       1350
     ],
-    "revision": "v1",
-    "source_request": "마야 05:38:19 #윤니크-전체 ts=1798403899.704339 (스레드 1798261328.963199) · 05:43:17 #블로그-유튜브 ts=1798404197.722829"
+    "revision": "v2",
+    "source_request": "마야 05:38:19 #윤니크-전체 ts=1798403899.704339 (스레드 1798261328.963199) · 05:43:17 #블로그-유튜브 ts=1798404197.722829",
+    "updated_at": "2026-12-28T06:12:00+09:00",
+    "v2_changes": "마야 06:04:34 검수 반영: 02번 카드(조건 먼저: 1. 손세탁 허용 라벨이면 / 뒤집어 미온수에 중성세제를 풀고 / 비비지 말고 살살 눌러요) · 05번 카드 2번째 줄(물세탁 금지면 라벨의 전문 세탁 지시를 확인하세요) · 캡션 2문장 동일 반영 · 미리보기 approval null/status review_pending. 01·03·04 카드 바이트 무변경. 새 AI 이미지 생성 0회."
   },
   "final": [
     {
@@ -21,8 +23,8 @@
     },
     {
       "file": "home.curate.kr-2.jpg",
-      "bytes": 423688,
-      "sha256": "d292058b90912f01e6508dd5df9e575fd37571487b7580bfa6b11eb8886f1d4f",
+      "bytes": 427089,
+      "sha256": "e5997364573510d2e7231d8f30e4fd9c26266c58364fa828812732897d05fbf9",
       "size": "1080x1350"
     },
     {
@@ -39,15 +41,15 @@
     },
     {
       "file": "home.curate.kr-5.jpg",
-      "bytes": 487049,
-      "sha256": "c16fefc4c9b5486effab34920246512fad24445deadf81d7c069819462410ad7",
+      "bytes": 488986,
+      "sha256": "54841e5b61acdaac0a4e1ddc345f2000ad9c2df7eef08b1437b27924e1ea9e08",
       "size": "1080x1350"
     }
   ],
   "contact": {
     "file": "home.curate.kr-contact.jpg",
-    "bytes": 249991,
-    "sha256": "0cddbf2408d195768fb8de2d92246499a4a5933513b1609f2e97cce93fdea9ef",
+    "bytes": 250471,
+    "sha256": "a228ce960e5e5c1f9dbb9592d4ac59406c304085288704c99ca3db397f7c5460",
     "size": "1800x450"
   },
   "clean_source": [
@@ -93,21 +95,24 @@
     }
   ],
   "editing_sources": {
-    "overlay_config.json": "84e4a429cb5482e66a277afd58ab7376a06fd4ab15d81daa18cf4e77b22adb29",
-    "layout_report.json": "7235e19bc110c26cbba70c483cc682d7eff5c6b18e512f53d97307b26dd2e729",
+    "overlay_config.json": "89032921f628a4f5051dc14f1db3ef385d890e3a4921b3160c285f9cba9870c6",
+    "layout_report.json": "b3c5d46c044078df3f43bce23a6cd9306acb95aa4845a5d9e6b2b7ab7937d7aa",
     "render_overlays.py": "339524264b50d500f33dae6a153442a482c5a40358d80fc308c7c6db2acae9f9"
   },
   "caption": {
     "file": "carousel-home.curate.kr-captions.md",
-    "bytes": 5041,
-    "sha256": "69f80626d1ea311430b26ab6459aac7cd4ae1745a5a3573bb5b085d76b8f136c"
+    "bytes": 5419,
+    "sha256": "5d11ee2e265d9e3e7bf23a82ad9b779c130e540f49e6cabf3fcea7cd568be3b4"
   },
   "preview": {
     "file": "queue-previews-2026-12-28.json",
-    "fingerprint_candidate": "682100155f9a621bc5cf",
+    "fingerprint_candidate": "6b2f4d2265b92121f55c",
     "slot_candidate": "2026-12-28T11:30:00+09:00",
-    "bytes": 3704,
-    "sha256": "26df1be83edb0910cee144d03431453e1da123d34468c54430029233aa3bf9af"
+    "revision": 2,
+    "approval": null,
+    "status": "review_pending",
+    "bytes": 3941,
+    "sha256": "6e4d5c3d14f97f201ff539382c397c33cc36a66975bb6457ffc75d604dee3d40"
   },
   "char_ref": {
     "face": "ref-face.jpg (2026-12-26 clean-1, 채원)",
@@ -142,7 +147,7 @@
   ],
   "duplicate_check": "최근 7일(2026-12-21~12-28) pickle-publish-queue origin/main 3c1367e9: state/history.jsonl IG 게시 기록 + queue/archive/instagram·threads 원고에서 니트·옷장 주제 0건",
   "search_trend": "Google 자동완성 ko·gl=kr 2026-12-28 05:50 — 니트 세탁: 세탁기·세탁법·세탁망·세탁 주기 / 니트 보관: 보관법·보관 옷걸이·겨울 니트 보관법 / 니트 늘어짐: 목 늘어짐 / 니트 수축: 수축 복원·복구",
-  "notes": "실사풍 편집 사진 5장 모두 서로 다른 장면(확대·크롭 반복 0). 클린 원본 위에 2-2-6 오버레이(사방 60px·상하 80px·우상단 x>840 y<180 비움)만 합성. 5장 전부 'AI 캐릭터 채원' 좌하단, '01/05'~'05/05' 우하단. 제휴 링크·브랜드·판매 유도 0. queue/ig/ 미적재(마야 검수 PASS 후 별도 적재).",
+  "notes": "실사풍 편집 사진 5장 모두 서로 다른 장면(확대·크롭 반복 0). 클린 원본 위에 2-2-6 오버레이(사방 60px·상하 80px·우상단 x>840 y<180 비움)만 합성. 5장 전부 'AI 캐릭터 채원' 좌하단, '01/05'~'05/05' 우하단. 제휴 링크·브랜드·판매 유도 0. queue/ig/ 미적재(마야 검수 PASS 후 별도 적재). v2: 02·05 문구 수정본 재렌더, 01·03·04는 v1 바이트 그대로. approval null·status review_pending(승인은 마야 PASS 후).",
   "layout_check": {
     "safe_violations": 0,
     "ig_zone_alpha_max": 0,
