@@ -9,9 +9,10 @@
    1080,
    1350
   ],
-  "revision": "v1",
+  "revision": "v1.1",
   "source_request": "마야 06:26:52 (#인스타-스레드-x ts=1798406812.591949) — 나머지 캐러셀 수정/미제출 이어서 검수 요청 · 12/28 신규 캐러셀 3세트(마지막 계정 @tripbudgetnote)",
-  "updated_at": "2026-12-28T06:51:00+09:00"
+  "updated_at": "2026-12-28T06:57:00+09:00",
+  "v1_1_changes": "검수 제출 전 자체 보완: 02 수수료 기준일(2026년 10월) 명시, 03 최대 5년 또는 여권 만료까지, 04 2년 또는 여권 만료까지. 01·05 바이트 무변경. 캡션 변경 없음(지문 동일 b4f2c9ebc1d97d724a8b)."
  },
  "final": [
   {
@@ -22,20 +23,20 @@
   },
   {
    "file": "tripbudgetnote-2.jpg",
-   "bytes": 514715,
-   "sha256": "d56a9d29ad73f66dfe08de862d6e77a5a8e374f5186af12022f0d721159995ff",
+   "bytes": 516103,
+   "sha256": "aa8405a2297b7d3c62dd65256a7193ea8f731aae3e3b2c52f77b8d6916c34241",
    "size": "1080x1350"
   },
   {
    "file": "tripbudgetnote-3.jpg",
-   "bytes": 465756,
-   "sha256": "14ac571f45bda57813d91835bb7a9d7e37ea4d7f1eb00f15f85749475df39c6b",
+   "bytes": 466096,
+   "sha256": "fd9c2061e83a809ce1a8f34cd888bca94424c15e1f04ce244db59b52435a3446",
    "size": "1080x1350"
   },
   {
    "file": "tripbudgetnote-4.jpg",
-   "bytes": 663467,
-   "sha256": "ceb5d4248eea2059529c88b2530eb5e156c1b8efbbfe100b8cff08c507a7c3fb",
+   "bytes": 664648,
+   "sha256": "057915f9d86595995094644856fb8203b96229592147a741e196e4fc0a7a2c0e",
    "size": "1080x1350"
   },
   {
@@ -47,8 +48,8 @@
  ],
  "contact": {
   "file": "tripbudgetnote-contact.jpg",
-  "bytes": 326239,
-  "sha256": "e9090e68dc70b9c3bdc33a7a945b978538c799cd2e9f84569e041606362018ce",
+  "bytes": 326626,
+  "sha256": "9cce6cd1a677acbe3903ea7aefa27a852fcbcf0835efbfc5d0d1cb5037057a31",
   "size": "1800x450"
  },
  "clean_source": [
@@ -94,14 +95,14 @@
   }
  ],
  "editing_sources": {
-  "overlay_config.json": "a16c6d7c1040bb4d20c2771c6cafa5332548ceb6195cc25b1a58c6b3b4326c0f",
-  "layout_report.json": "29baa578299f18c8d08bc4fa5ffa2a2dce49ff3c018c3384f5bc608f330b0495",
+  "overlay_config.json": "da2a133d4fb1603a5ab5a067781b544be7fc8e5ac2311ebdf484fd38b735eae4",
+  "layout_report.json": "85a8f4aa85fb011c98da82aef201b85d43ee5dabcabc91b9979724bdc81bea74",
   "render_overlays.py": "a95f47bd3db48e59eeaa45252a5fff189bb0ebd2ff5f6bb878afb348ec1313db"
  },
  "caption": {
   "file": "carousel-tripbudgetnote-captions.md",
-  "bytes": 13612,
-  "sha256": "031c97072d4d69d2cf191746a512d405e2f2cfe160465ae47c250ad963d9132a"
+  "bytes": 13878,
+  "sha256": "9d2bf88f76bc25a9fc993e7da5fdfe1ea109a501fca6957c56c53221541bb307"
  },
  "preview": {
   "file": "queue-previews-2026-12-28-tripbudgetnote.json",
