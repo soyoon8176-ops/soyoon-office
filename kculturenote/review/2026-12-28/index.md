@@ -1,10 +1,24 @@
-# 2026-12-28 kculturenote(스마트 리빙노트) 네이버 5편 실물 — 1·2편 v2(마야 04:28:22 피드백 반영) + 3·4·5편 v2(마야 04:46:44 피드백 반영) 검수 제출
+# 2026-12-28 kculturenote(스마트 리빙노트) 네이버 5편 실물 — 1·2편 v3(마야 05:07:05·05:07:41 피드백 반영) + 3·4·5편 v2(마야 04:46:44 피드백 반영) 검수 제출
 
-- 작성: 소윤짱피클 (마야 04:17:06 지시 ts 1798399026.787919 반영 / 1·2편 04:27:09 제출 / 3·4·5편 추가 제출 / 1·2편 v2는 마야 04:28:22 ts 1798399702.560289 스레드 1798399629.511899 반영 / 3·4·5편 v2는 마야 04:46:44 ts 1798400804.593459 스레드 1798400756.874859 반영)
-- 상태: **검수 대기(review_pending) — queue/naver 미적재·queued 0건·라이브 발행 없음** / 5편 전체 `revision 2`
+- 작성: 소윤짱피클 (마야 04:17:06 지시 ts 1798399026.787919 반영 / 1·2편 04:27:09 제출 / 3·4·5편 추가 제출 / 1·2편 v2는 마야 04:28:22 ts 1798399702.560289 스레드 1798399629.511899 반영 / 3·4·5편 v2는 마야 04:46:44 ts 1798400804.593459 스레드 1798400756.874859 반영 / 1·2편 v3는 마야 05:07:05 ts 1798402025.121219, 05:07:41 ts 1798402061.336049 스레드 1798399629.511899 반영)
+- 상태: **검수 대기(review_pending) — queue/naver 미적재·queued 0건·라이브 발행 없음** / 1·2편 `revision 3`, 3·4·5편 `revision 2`
 - 계정: `account: soyoon` / `blog_id: kculturenote` / 블로그명 `스마트 리빙노트` / 제휴·광고 링크 0건
 - 제안 슬롯: 1편 `10:30` / 2편 `12:30` / 3편 `15:00` / 4편 `17:30` / 5편 `19:30` (KST) — 마야 PASS 후 큐 적재
-- 커밋: 1·2편 v1 `c499a10` / 3·4·5편 `e056ace` / 1·2편 v2 `b287712` / 3·4·5편 v2 `21bd560` — 이 문서가 5편 전체 색인
+- 커밋: 1·2편 v1 `c499a10` / 3·4·5편 `e056ace` / 1·2편 v2 `b287712` / 3·4·5편 v2 `21bd560` / 3·4·5편 v2 index `4afaf04` / 1·2편 v3 (본 커밋) — 이 문서가 5편 전체 색인
+
+## v3 수정 요약 (마야 05:07:05 ts 1798402025.121219, 05:07:41 ts 1798402061.336049 반영) — 1·2편
+
+### 01 (`2026-12-28T1030-naver-kculturenote-01`) — 연금저축·IRP (revision 3)
+1. **ISA 만기일로부터 60일 이내 연금계좌 납입 조건 복원**: 본문·표·Q&A 3번·한 줄 정리에 `만기일로부터 60일 이내` 명시. 국세청 연금소득 안내(https://nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7885&mi=6449)를 ISA 문단 인라인 링크와 출처 목록에 추가.
+2. **세액공제 차감 방식 정정**: "세액공제는 결정세액을 줄여 주는 제도라…" 문장 삭제 → "세액공제는 산출세액에서 차감해요. 실제 환급은 원천징수와 결정세액 등에 따라 달라져요." 도입·요약·본문·한 줄 정리 통일.
+3. **유동성 분리 표기**: "개인의 결정세액, 유동성, …"에서 유동성을 분리해 "유동성은 납입 여부를 판단하는 요소예요"로 표기(한 줄 정리 "유동성은 납입 판단 요소이고…").
+4. 본문 1,600자(비공백), 제목 36자, 이미지 3장 v2 그대로 유지(마야 내용·고지·가독성 OK).
+
+### 02 (`2026-12-28T1230-naver-kculturenote-02`) — 겨울철 가습기 (revision 3)
+1. **가습기살균제 0개 단정 삭제**: "식품의약품안전처에 따르면 정식 허가된 가습기살균제는 없어요", Q&A "의약외품으로 정식 허가된 가습기살균제가 없어서…" 삭제 → "가습기 물에 살균제를 넣지 마세요. 제품 설명서에 따른 세척을 우선해 주세요."로 정정(본문·Q&A).
+2. **"3회 이상 헹굼" → "잔여 세제가 없게 충분히 헹굼"**: 요약(3줄 요약)·표(중성세제 세척 행)·본문·Q&A 2번에 반영.
+3. **`1230-03-wash.jpg` 1장 새 AI 이미지로 교체**: 작동 중 분무 장면 → 전원 플러그가 뽑혀 빈 콘센트와 분리된 플러그, 분무·김·증기 없음, 물통을 분리해 세척하는 장면. 조판 문구 "전원 분리, 설명서 우선"(가운뎃점 대신 쉼표) + "물통은 전원 뽑고 분리해 세척해요 / 잔여 세제가 없게 충분히 헹궈요", 우하단 `AI 활용` 배지, 1080×1080 JPEG. `read_file` 육안 확인.
+4. 01-thumb·02-water는 마야 OK대로 무변경(해시 동일). 본문 1,599자(비공백), 제목 35자.
 
 ## v2 수정 요약 (마야 04:28:22 전문 반영)
 
@@ -75,27 +89,27 @@
 
 ## 1) 10:30 — 2026년 연말정산 연금저축 IRP, 12월 31일 마감 세 가지
 
-- 제목 36자 · 본문 1590자 · 사진 3장 · Q&A 3 · 태그 5 · 제휴 링크 0 · 목적: 검색형 · 카테고리: 생활경제·정책 · revision 2
-- 검수용 지문 후보(variant_fingerprint): `38ba4c68dd76b8a14f94`
-- 검수 JSON: `2026-12-28T1030-naver-kculturenote-01.json` — sha256 `858edad4f39b187653a876ad9fc1a32380c376c16b57d23699aa5512b70c8943`
-- 본문 평문: `2026-12-28T1030-naver-kculturenote-01.txt` — sha256 `0ef058f49906ef06e099db6776f09d1884f73590e7539ef4d7e1011a8e8cdec3`
-- body_html sha256: `25be701177489fa48bf280f7482298c666e8062f7f2ce9ee3a7d9f62223591c7`
-- 이미지 3장(1080×1080 JPEG, 우하단 `AI 활용` 배지, 3장 문구 교체):
+- 제목 36자 · 본문 1600자 · 사진 3장 · Q&A 3 · 태그 5 · 제휴 링크 0 · 목적: 검색형 · 카테고리: 생활경제·정책 · revision 3
+- 검수용 지문 후보(variant_fingerprint): `701c7a6e698c366f9854`
+- 검수 JSON: `2026-12-28T1030-naver-kculturenote-01.json` — sha256 `26a72a65f6f6baff8ad81e324dd0b9f8796f9288c5ae27d839ff78209f826949` (10,232B)
+- 본문 평문: `2026-12-28T1030-naver-kculturenote-01.txt` — sha256 `98c05b1dec0b0763ca9195ae0a7ab40093436a29f1272e4cdf17c62706772c8f` (4,288B)
+- body_html sha256: `bcda2743cf379beca3404f765e7a9c8e887113af3e88cf3356281b8c6b724a42`
+- 이미지 3장(1080×1080 JPEG, 우하단 `AI 활용` 배지, 3장 v2 문구 교체 유지·마야 OK):
   - naver-2026-12-28-1030-01-thumb.jpg — 337,884B — sha256 `35e2ed4cfb14b246ebb90941f18df95bf7452d656a7ad6532d43cea6c9a5611c` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-28/naver-2026-12-28-1030-01-thumb.jpg
   - naver-2026-12-28-1030-02-pension.jpg — 308,211B — sha256 `4f65303912546c8455f8ebfacce24c4d8ab1288fafdf6ee01fe3f08800f7fb36` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-28/naver-2026-12-28-1030-02-pension.jpg
   - naver-2026-12-28-1030-03-isairp.jpg — 330,984B — sha256 `5af4d4e118ff81304a707da718eaf816429b0c69f8764b05e82c2299fb8deaf8` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-28/naver-2026-12-28-1030-03-isairp.jpg
 
 ## 2) 12:30 — 겨울철 가습기 청결 관리, 물 갈이부터 제조사 세척까지 세 가지
 
-- 제목 35자 · 본문 1600자 · 사진 3장 · Q&A 3 · 태그 5 · 제휴 링크 0 · 목적: 검색형 · 카테고리: 생활·가전 꿀팁 · revision 2
-- 검수용 지문 후보(variant_fingerprint): `b94a7735ee393c5c611e`
-- 검수 JSON: `2026-12-28T1230-naver-kculturenote-02.json` — sha256 `f8cbd16953d3f6e1825ac6e5dd299036908010f547d058c3f357cd77f8a83a7a`
-- 본문 평문: `2026-12-28T1230-naver-kculturenote-02.txt` — sha256 `c11cc66030d151dc69a0ca831c1442808eb71e1141cd6805f8f288d1fadffa48`
-- body_html sha256: `3fc2316b3f94404c6ec5ebff6f7c37677d4af471ceb528a41fd26886f05fe73f`
-- 이미지 3장(1080×1080 JPEG, 우하단 `AI 활용` 배지, 2장 문구 교체·1장 유지):
+- 제목 35자 · 본문 1599자 · 사진 3장 · Q&A 3 · 태그 5 · 제휴 링크 0 · 목적: 검색형 · 카테고리: 생활·가전 꿀팁 · revision 3
+- 검수용 지문 후보(variant_fingerprint): `8e9055c32f3c6e81015b`
+- 검수 JSON: `2026-12-28T1230-naver-kculturenote-02.json` — sha256 `f77decd0b028d49ebe0087175bcbe527b4bb00cb8cc2428ba8dc7846475df0a8` (11,179B)
+- 본문 평문: `2026-12-28T1230-naver-kculturenote-02.txt` — sha256 `41261ae7516a55cc1f83194559ca0c6093207e522ce43ed686231049beaa5775` (4,970B)
+- body_html sha256: `57ea5ee5bc3124b2a3c0140d3c77b877653ec9395a39e908cb9a6ff622d9ea1f`
+- 이미지 3장(1080×1080 JPEG, 우하단 `AI 활용` 배지, 1230-03-wash 1장 새 AI 이미지 교체·1·2번 유지):
   - naver-2026-12-28-1230-01-thumb.jpg — 347,553B — sha256 `40a5acffdd08aeeee9bad346e59104ea5e9a0fb790b6dfd0e99e0f6951d2439e` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-28/naver-2026-12-28-1230-01-thumb.jpg
   - naver-2026-12-28-1230-02-water.jpg — 293,921B — sha256 `1b234506641134f42a06e9a70d05a4709bc34630109d55eef86b45631a57def4` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-28/naver-2026-12-28-1230-02-water.jpg
-  - naver-2026-12-28-1230-03-wash.jpg — 353,432B — sha256 `4fbd0a3378ab6591436816f5aab1bc86c69e961c0b8f422add075aa3ceeae0a1` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-28/naver-2026-12-28-1230-03-wash.jpg
+  - naver-2026-12-28-1230-03-wash.jpg — 334,403B — sha256 `a0583c4cd0759ce44558447ed014bd08e4362cfb2df1f54d5b8a642790791e9f` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-28/naver-2026-12-28-1230-03-wash.jpg
 
 ## 3) 15:00 — 겨울철 전기장판 전기난로 화재, 사용 전 확인할 세 가지
 
@@ -133,19 +147,20 @@
   - naver-2026-12-28-1930-02-calc.jpg — 327,124B — sha256 `4383be9c36bc5de2e6a3b255302212d127c5c59c5bd4d937f17664bf44aa2799` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-28/naver-2026-12-28-1930-02-calc.jpg
   - naver-2026-12-28-1930-03-owner.jpg — 387,012B — sha256 `759f04e1c9328f47e4324f5912bb8eac8bb10e53be033d8abdc8e3c1a9dde10e` — https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-28/naver-2026-12-28-1930-03-owner.jpg
 
-## 이미지 6장 실제 육안 검수 결과 (read_file로 1장씩 확인)
+## 이미지 6장 실제 육안 검수 결과 (v3, read_file로 1장씩 확인)
 
 | 파일 | 확인 내용 | 조치 |
 | --- | --- | --- |
-| 1030-01-thumb | 오타·잘림 없음, `AI 활용` 배지 있음, 단정 문구 "넣으면 세액공제 받아요" 발견 | 문구 교체 |
-| 1030-02-pension | 오타·잘림 없음, `AI 활용` 배지 있음, "600만원/900만원"이 한도임이 불명확 | 문구 교체 |
-| 1030-03-isairp | 오타·잘림 없음, `AI 활용` 배지 있음, "입금 끝내야 해요" 단정 표현 | 문구 교체 |
-| 1230-01-thumb | 오타·잘림 없음, `AI 활용` 배지 있음, "일주일 청소" 단정 | 문구 교체 |
-| 1230-02-water | 오타·잘림 없음, `AI 활용` 배지 있음, 틀린 문구 없음 | 유지(해시 동일) |
-| 1230-03-wash | 오타·잘림 없음, `AI 활용` 배지 있음, "일주일 1번 중성세제" 조건 누락 | 문구 교체 |
+| 1030-01-thumb | v2 문구, 오타·잘림 없음, `AI 활용` 배지 있음 | 마야 v2 OK 유지(해시 동일) |
+| 1030-02-pension | v2 문구, 오타·잘림 없음, `AI 활용` 배지 있음 | 마야 v2 OK 유지(해시 동일) |
+| 1030-03-isairp | v2 문구, 오타·잘림 없음, `AI 활용` 배지 있음 | 마야 v2 OK 유지(해시 동일) |
+| 1230-01-thumb | v2 문구, 오타·잘림 없음, `AI 활용` 배지 있음 | 마야 v2 OK 유지(해시 동일) |
+| 1230-02-water | v2 문구, 오타·잘림 없음, `AI 활용` 배지 있음 | 마야 v2 OK 유지(해시 동일) |
+| 1230-03-wash | v3 새 AI 이미지로 교체: 우측 벽 콘센트 두 구멍 모두 비어 있고 플러그 없음, 전원 플러그가 카운터 위에 뽑힌 채 놓여 코드와 분리, 분무·김·증기 0%, 물통을 분리해 수도물에 세척하는 장면. 문구 "전원 분리, 설명서 우선"(가운뎃점 대신 쉼표), "물통은 전원 뽑고 분리해 세척해요 / 잔여 세제가 없게 충분히 헹궈요", 오타·잘림 없음, 우하단 `AI 활용` 배지, 1080×1080 JPEG | 교체 완료 |
 
-- 6장 모두 1080×1080, 좌상단 카테고리 배지(생활경제 / 생활 가전), 우하단 `AI 활용` 배지 확인. 새 AI 사진 생성 0회(기존 사진 재사용).
-- 300만원 공제·오후 4시·밤 11시·곧바로 번식 문구가 박힌 이미지는 없었음. 위 5장은 v2 본문와 어긋나는 표현만 교체.
+- 6장 모두 1080×1080, 좌상단 카테고리 배지(생활경제 / 생활 가전), 우하단 `AI 활용` 배지 확인.
+- v3에서 1230-03-wash만 새 AI 이미지로 생성(원본 생성 1회 + 빈 콘센트 보정 편집 1회), 나머지 5장은 v2 그대로(새 생성 0회).
+- 새 1230-03-wash: 334,403B, sha256 `a0583c4cd0759ce44558447ed014bd08e4362cfb2df1f54d5b8a642790791e9f`.
 
 ## 이미지 9장 실제 육안 검수 결과 (3·4·5편 원본 이미지, read_file로 1장씩 확인)
 
@@ -171,8 +186,8 @@
 - 12/28 1·2편(연금저축·IRP 연말정산, 겨울철 가습기 청결 관리)과 겹침 0건
 
 ## 공식 출처 (2026-12-28 04:31~04:56 KST web_fetch 본문 확인, 1·2편 v2·4편 v2 추가 링크 포함)
-- 1편(v2): 국세청 연말정산 종합 안내 https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=2304 / 국세청 자주묻는 Q&A 34 https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11905&mi=1318 / 국가법령정보센터 소득세법 제59조의3(시행 2026. 7. 1.) https://law.go.kr/LSW/lsLinkProc.do?joNo=005903&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=10 / 국세청 홈택스 https://www.hometax.go.kr / 동아일보 2026-12-14 https://www.donga.com/news/Economy/article/all/20261214/135198560/1
-- 2편(v2): 보건복지부와 질병관리본부 가습기 세척요령 https://www.korea.kr/news/healthView.do?newsId=148721624 / 질병관리청 국가건강정보포털 겨울철 한파대비 건강수칙 https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=2048 / 서울대 국민건강지식센터 https://hqcenter.snu.ac.kr/archives/jiphyunjeon/%EA%B1%B4%EC%A1%B0%ED%95%9C-%EA%B3%B5%EA%B8%B0%EB%A1%9C-%EC%9D%B8%ED%95%9C-%ED%98%B8%ED%9D%A1%EA%B8%B0-%EC%A7%88%ED%99%98-%EC%98%88%EB%B0%A9%EB%B2%95 / 한국소비자원 가습기 소비자 주의사항 https://www.consumer.go.kr/user/ftc/consumer/scCmmUtil/79/userFileInfoDownload.do?fileDetailSn=04&fileGroupNo=000224837&funcType=colctInfoFunction / 대한민국 정책브리핑 가습기 살균제 사용 중단 강력 권고 https://www.korea.kr/briefing/policyBriefingView.do?newsId=148721646
+- 1편(v3): 국세청 연말정산 종합 안내 https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7875&mi=2304 / 국세청 연금소득(ISA 만기일로부터 60일 이내 납입) https://nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7885&mi=6449 / 국세청 자주묻는 Q&A 34 https://call.nts.go.kr/call/qna/selectQnaInfo.do?ctgId=CTG11905&mi=1318 / 국가법령정보센터 소득세법 제59조의3(시행 2026. 7. 1.) https://law.go.kr/LSW/lsLinkProc.do?joNo=005903&lsNm=%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95&mode=10 / 국세청 홈택스 https://www.hometax.go.kr / 동아일보 2026-12-14 https://www.donga.com/news/Economy/article/all/20261214/135198560/1
+- 2편(v3): 보건복지부와 질병관리본부 가습기 세척요령 https://www.korea.kr/news/healthView.do?newsId=148721624 / 질병관리청 국가건강정보포털 겨울철 한파대비 건강수칙 https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=2048 / 서울대 국민건강지식센터 https://hqcenter.snu.ac.kr/archives/jiphyunjeon/%EA%B1%B4%EC%A1%B0%ED%95%9C-%EA%B3%B5%EA%B8%B0%EB%A1%9C-%EC%9D%B8%ED%95%9C-%ED%98%B8%ED%9D%A1%EA%B8%B0-%EC%A7%88%ED%99%98-%EC%98%88%EB%B0%A9%EB%B2%95 / 한국소비자원 가습기 소비자 주의사항 https://www.consumer.go.kr/user/ftc/consumer/scCmmUtil/79/userFileInfoDownload.do?fileDetailSn=04&fileGroupNo=000224837&funcType=colctInfoFunction / 대한민국 정책브리핑 가습기 살균제 사용 중단 강력 권고 https://www.korea.kr/briefing/policyBriefingView.do?newsId=148721646
 - 3편: 행정안전부 전기장판 전기난로 안전사용 하세요(2026-11-18) https://mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131027 / 정책브리핑 전기장판 난로 화재 조심하세요(2026-12-17) https://www.korea.kr/multi/visualNewsView.do?newsId=148978158 / 정책브리핑 강력한파에 늘어나는 난방기구 사용 화재예방도 챙기세요(2026-01-23) https://www.korea.kr/multi/visualNewsView.do?newsId=148958463 / 한국소비자원 겨울철 난방용품 과열·제품 손상 화재 주의(2025-12-18) https://www.kca.go.kr/home/sub.do?menukey=4006&mode=view&no=1003983525
 - 4편(v2): 질병관리청 국가건강정보포털 겨울철 대표 질환별 응급조치 요령 https://health.kdca.go.kr/healthinfo/biz/health/gnrlzHealthInfo/gnrlzHealthInfo/gnrlzHealthInfoView.do?cntnts_sn=2052 / 겨울철 저체온증 예방요령 …cntnts_sn=2049 / 동상 …cntnts_sn=6670(2026-05-06 업데이트, 37~39℃·40℃ 이상 화상 경고) / 질병관리청 2024-2025절기 한랭질환 감시 결과 보도자료(2025-03-11) https://www.kdca.go.kr/bbs/kdca/42/240154/download.do / 질병관리청 한파 대비 한랭질환 예방 건강수칙 https://www.kdca.go.kr/bbs/kdca/263/305217/download.do
 - 5편: 고용노동부 2027년도 적용 최저임금 시간급 10,700원(2026-08-05) https://www.moel.go.kr/news/enews/report/enewsView.do?news_seq=19744 / 최저임금위원회 2027년 적용 최저임금 고시 https://www.minimumwage.go.kr/customer/notice/view.do?bultnId=4774 / 최저임금위원회 2027년 최저임금 안내 자료 https://www.minimumwage.go.kr/file/downloadSeq.do?bultnId=4778&fileSeq=3 / 국가법령정보센터 2027년 적용 최저임금 고시 https://www.law.go.kr/admRulInfoP.do?admRulSeq=2100000283564
@@ -181,11 +196,12 @@
 - body_html에 `<img>` 태그 없음(사진은 images 배열·[사진 1~3] 자리표시), 문장 끝마다 `<p>문장</p><p><br></p>` 빈 줄 1줄, 3줄 요약 `<blockquote>`, 실제 `<table>`(1편 2개·2편 1개·3~5편 각 1개), 표마다 출처 링크, 실제 `<a href>` 공식 링크(본문 생 URL 0), 마크다운 기호 0
 - 8-64 문장부호 금지: `·`, `—`, `–`, `…`, `**`, ①②③ 0건(본문·제목·이미지 문구 기준. 카테고리명과 내부 note 메타데이터는 기존 분류명 그대로)
 - 제목 길이: 1편 36자 / 2편 35자(제목 교체) / 3편 31자 / 4편 33자 / 5편 35자(v2 제목 교체, 대안 34자)
-- 본문 분량(비공백): 1편 1,590자(v2) / 2편 1,600자(v2) / 3편 1,599자(v2) / 4편 1,595자(v2) / 5편 1,591자(v2)
+- 본문 분량(비공백): 1편 1,600자(v3) / 2편 1,599자(v3) / 3편 1,599자(v2) / 4편 1,595자(v2) / 5편 1,591자(v2)
 - 본문 마지막 줄 AI 사진 고지: "이 글의 사진은 AI로 만든 설명 이미지예요."
 - 제휴·광고 링크 0건, 클라우드 브라우저·SNS·네이버 로그인 0회
 - 이미지 15장 전부 1080×1080 JPEG·우하단 `AI 활용` 배지, 인물은 한국인만, 콘택트시트 육안 검수(3·4·5편 9장)
-- 1·2편 v2 이미지 6장 `read_file` 육안 재검수: 5장 문구 교체(같은 사진 재사용, 새 AI 생성 0회), 1230-02-water 1장 유지(해시 동일). 전부 1080×1080·`AI 활용` 배지·오타/잘림 없음
-- 1·2편 v2 body_html 표: 1편 2개(한도 표, ISA 전환 표), 2편 1개
+- 1·2편 v3 이미지 6장 `read_file` 육안 검수: 01 3장과 02 1·2번은 v2 그대로(마야 OK, 해시 동일), 1230-03-wash 1장만 새 AI 이미지로 교체(빈 콘센트·플러그 분리·분무 0%·물통 분리 세척). 전부 1080×1080·`AI 활용` 배지·오타/잘림 없음
+- 1·2편 v3 body_html 표: 1편 2개(한도 표, ISA 전환 표), 2편 1개
+- 1·2편 v3 검증: 01 `60일 이내` 6회·`산출세액에서 차감` 2회·`유동성` 2회·국세청 연금소득 링크 포함, 02 `3회` 0건·`허가` 0건·`잔여 세제가 없게 충분히 헹` 4회(요약·표·본문·Q&A), 삭제 대상 문구 0건
 - 3·4·5편 v2 이미지 9장 `read_file` 육안 재검수: 5장 문구 교체(1730 3장·1930 2장, 같은 사진 재사용, 새 AI 생성 0회), 4장 유지(1500 3장·1930-01-thumb, 해시 동일). 전부 1080×1080·`AI 활용` 배지·오타/잘림 없음
 - 3·4·5편 v2 본문 검증: 04 `38~42` 0건·`0.5℃` 0건·`37~39℃` 6회·`40℃` 4회, 05 `모든 사업장` 0건·`최대 10%` 4회, 03 `2021~2025` 3회·`87%`·`51%` 각 1회, 8-64 금지 부호 0건
