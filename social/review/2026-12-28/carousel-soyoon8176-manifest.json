@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "2026-12-28 IG carousel @soyoon8176 겨울 고구마 보관 (유나) 5장",
+    "title": "2026-12-28 IG carousel @soyoon8176 겨울 생고구마 보관 (유나) 5장 — v2",
     "created_at": "2026-12-28T06:45:00+09:00",
-    "updated_at": "2026-12-28T06:41:47+09:00",
+    "updated_at": "2026-12-28T06:56:09+09:00",
     "account": "soyoon8176",
     "character": "유나",
     "type": "정보형 (제휴 0)",
@@ -10,20 +10,25 @@
       1080,
       1350
     ],
-    "revision": "v1",
-    "source_request": "마야 06:15:29 #인스타-스레드-x ts=1798406129.567519 (스레드 1798405426.422709) \"다음 두 계정 세트도 바로 제출하세요.\"",
-    "note": "2026-12-28 신규 생성 클린 원본 5장(서로 다른 장면 5/5)에 2-2-6 오버레이. C1·C5는 헤드룸 확보를 위해 1회 재생성(v2). 제휴 링크 0건."
+    "revision": "v2",
+    "source_request": "v1: 마야 06:15:29 #인스타-스레드-x ts=1798406129.567519 (스레드 1798405426.422709) \"다음 두 계정 세트도 바로 제출하세요.\" / v2: 마야 06:45:37 #인스타-스레드-x ts=1798407937.921059 (스레드 1798407893.915099) 01·02·04·05 문구 수정·캡션 동일 반영·12~15℃ 저장고와 농진청 가정 13~15℃ 구분",
+    "note": "v2(마야 06:45:37 수정 지시): 새 AI 이미지 생성 0회, 클린 원본 5장 동일. 01·02·04·05 텍스트 오버레이만 재렌더, 03은 v1 바이트 무변경. 01 \"겨울 생고구마\"로 한정, 02 \"낮은 온도에 오래 두면 냉해나 부패 위험\"으로 완화, 04 \"저장고 기준 습도 85~90%, 가정은 물기와 밀폐를 피하고 통풍\", 05 \"온도가 높거나 장기 보관하면 싹이 날 수 있어요\"·\"상처나 눌림은 상태 좋은 것만 먼저 조리\"·\"곰팡이, 무름, 이상 냄새가 나면 버려요\". 캡션 동일 반영 + 12~15℃ 저장고(국민콜110·국립식량과학원)와 농촌진흥청 가정 13~15℃ 안내 구분. 제휴 링크 0건. queue/ig/ 미적재, approval null, review_pending.",
+    "previous_revision": {
+      "revision": "v1",
+      "commit": "72c9a2af3c62263c4464646c1360bb63d1a72edf",
+      "fingerprint_candidate": "e842d0ca76d86b56f365"
+    }
   },
   "final": [
     {
-      "bytes": 447861,
-      "sha256": "5bee604c473459e183c5b7acb97e35d599c79b297cffdb8e2428dcc3cfa6f92c",
+      "bytes": 461210,
+      "sha256": "736fd506133a8a3de72801ea8d51b648a65107812c8ac8214b2d23f0c4c478f8",
       "file": "soyoon8176-1.jpg",
       "size": "1080x1350"
     },
     {
-      "bytes": 538567,
-      "sha256": "ad039df3a542c28e8685c1902451395c89e137907a470fb33b18b4dc7d902ccd",
+      "bytes": 544573,
+      "sha256": "0c03180c6e95d3b8bb56272d55fdd9b8dbe13be66be13665fb06daf98560d6b6",
       "file": "soyoon8176-2.jpg",
       "size": "1080x1350"
     },
@@ -34,21 +39,21 @@
       "size": "1080x1350"
     },
     {
-      "bytes": 510748,
-      "sha256": "f25758d8f84dd8ce253a6d3151353c56f90888e7ac11c67efbd29cb712c5297d",
+      "bytes": 524744,
+      "sha256": "f851a82abe1da6495af0366c420f156da588686f340da3d56d804d4696209162",
       "file": "soyoon8176-4.jpg",
       "size": "1080x1350"
     },
     {
-      "bytes": 516073,
-      "sha256": "36d591787b1fddc32b2c80147b020586268284d4d7f9a9ccf44db6f0c75462c5",
+      "bytes": 517074,
+      "sha256": "9c3c0a97184b35191d52d2b2d3c3b1d34e64885cdbabf8270683a60804662db6",
       "file": "soyoon8176-5.jpg",
       "size": "1080x1350"
     }
   ],
   "contact": {
-    "bytes": 268235,
-    "sha256": "f9f8f3a6d826e50f22ff23461e98341db1bc90c66940a330dbc6a77e7c088331",
+    "bytes": 274437,
+    "sha256": "a6286d399ced46fa002ea69e39d497c358763d5f3ed0b3de15b5049a11fc0915",
     "file": "soyoon8176-contact.jpg",
     "size": "1800x450"
   },
@@ -90,24 +95,24 @@
     }
   ],
   "editing_sources": {
-    "overlay_config.json": "18d4320e889ebd2846a69aac600a2203b4100a897b7c3c67a54e3d5a340c3c1f",
-    "layout_report.json": "b1bef84be84b61605a5e1ec2fb5e5d1ae8786cfe620be395ed5690701645a806",
+    "overlay_config.json": "ed42b79e45b89de2749dc3c059cd97423bc6da331c89fc32b959c8b969bcdbd4",
+    "layout_report.json": "99f274900e0edf69a851fc2ed0e9a0ac2873453ccb33f2bbc056566f462d4ef8",
     "render_overlays.py": "76bd5d3e52e5a8dfcc7c7fdc633d8e31dacad57e774cedf389ee0dec82687aa6"
   },
   "caption": {
     "file": "carousel-soyoon8176-captions.md",
-    "bytes": 9493,
-    "sha256": "3de188646f364953d4e36f6d3819dbe8fc1b31fa64d4de2d8cbea81f3a39465a"
+    "bytes": 12782,
+    "sha256": "f7c687b95fb317dac759470a2c6848db82ee945a55c4955d8ac4457b37b1a35b"
   },
   "preview": {
     "file": "queue-previews-2026-12-28-soyoon8176.json",
-    "fingerprint_candidate": "e842d0ca76d86b56f365",
+    "fingerprint_candidate": "8a59682fcba59f10dc9c",
     "slot_candidate": "2026-12-28T20:00:00+09:00",
-    "revision": 1,
+    "revision": 2,
     "approval": null,
     "status": "review_pending",
-    "bytes": 5235,
-    "sha256": "a99e545ecd1373e3e9df80815842cb3b3ad1358303f99194d2faa735e0f6a664"
+    "bytes": 6141,
+    "sha256": "486331f4dc049108d443467c70082cb0d9a004d1d58328a3b69ee7c4b00eeddf"
   },
   "char_ref": {
     "face": "ref-face.jpg (2026-12-26 승인 캐릭터 시트 v3 soyoon8176-yuna-character-sheet-v3.webp 상단 좌측 정면 패널 크롭)",
@@ -152,10 +157,14 @@
   ],
   "duplicate_check": "최근 7일(2026-12-21~12-28) pickle-publish-queue origin/main e0d54622: state/history.jsonl IG 게시 기록 + queue/archive/instagram·threads 원고에서 고구마·감자·채소 보관 주제 0건",
   "search_trend": "Google 자동완성 ko·gl=kr 2026-12-28 06:35: 고구마 보관 -> 보관법·보관기간·보관통·보관 냉장고·보관 온도·보관 용기·보관함. 2026년 12월 1·6·14·15·17일 고구마 보관법 공개 글이 연이어 게시되고 12/14 YTN 라디오(한국농수산식품유통공사)에서 겨울철 간식으로 고구마와 보관법을 소개. 자동완성만으로 실시간 인기 PASS 아님을 기록.",
-  "notes": "실사풍 편집 사진 5장 모두 서로 다른 장면(확대·크롭 반복 0). 클린 원본 위에 2-2-6 오버레이(사방 60px·상하 80px·우상단 x>840 y<180 비움)만 합성. 5장 전부 AI 캐릭터 유나 좌하단, 01/05~05/05 우하단. 제휴 링크·브랜드·판매 유도 0. queue/ig/ 미적재(마야 검수 PASS 후 별도 적재). approval null·status review_pending.",
+  "notes": "v2: 실사풍 편집 사진 5장 모두 서로 다른 장면(확대·크롭 반복 0). 클린 원본 위 2-2-6 오버레이(사방 60px·상하 80px·우상단 x>840 y<180 비움). 5장 전부 AI 캐릭터 유나 좌하단, 01/05~05/05 우하단. 제휴 링크·브랜드·판매 유도 0. queue/ig/ 미적재(마야 검수 PASS 후 별도 적재). approval null·status review_pending·revision 2.",
   "layout_check": {
     "safe_violations": 0,
     "ig_zone_alpha_max": 0,
     "overlap": 0
+  },
+  "unchanged_from_v1": {
+    "card3_sha256": "5229cc9a37fbb1a64e416ae75dc698f7f3ef9ae3f76339c5b38687079170cf54",
+    "note": "03/05 카드는 v1과 바이트 동일(5229cc9a37fbb1a64e416ae75dc698f7f3ef9ae3f76339c5b38687079170cf54). 클린 원본 5장도 모두 v1과 동일."
   }
 }
