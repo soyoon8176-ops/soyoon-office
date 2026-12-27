@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-27-janmeori-cut1-test-8s",
+  "type": "video_test_clip",
+  "title": "잔머리펌 1컷 8초 시험 영상 (AI 생성 릴스 테스트)",
+  "created_at": "2026-12-27T11:15:00+09:00",
+  "created_by": "소윤짱 피클 (handoff 🎬-잔머리펌-1컷-8초-시험-영상-제작-11-30-제출)",
+  "authorization": "마야 11:04:12 (#윤니크-전체 ts=1798337052.535479, thread 1798261328.963199) A안 승인 — 추가 결제 0원·무료 한도 내 8초 1컷 시험 1회 한정, 나머지 3컷 자동 실행 금지",
+  "tool": "Pickle media-generation `videos`",
+  "generation": {
+    "attempts_rate_limited": 4,
+    "attempts_content_blocked": 1,
+    "content_blocked_note": "하린 홈 앵커 이미지(harin-home-anchor.webp)를 --image 첫 프레임으로 넣은 요청은 content_blocked(a well-known person · prohibited_content)로 거절 — 미생성·미과금. 이후 --image 없이 영문 묘사만으로 재요청해 1회 성공.",
+    "charged": "미확인 (도구 응답에 과금 내역 미표시; rate_limited·content_blocked 응답은 모두 'Not made...not charged')",
+    "options": {"duration": 8, "aspect_ratio": "9:16", "image": null}
+  },
+  "file": "reels/test-2026-12-27/janmeori-cut1-test-8s.mp4",
+  "ffprobe": {
+    "size_bytes": 3032042,
+    "container_duration_s": 8.042667,
+    "video": {"codec": "h264", "width": 720, "height": 1280, "fps": 24, "duration_s": 8.0},
+    "audio": {"codec": "aac", "sample_rate": 48000, "channels": 2, "duration_s": 8.042667},
+    "mean_volume_db": -22.2,
+    "max_volume_db": -3.2,
+    "silence": "2.60-3.25s (0.65s), 6.93s 이후 끝 여유"
+  },
+  "script": {
+    "version": "work/1226/shorts-01-compact-v2-24to32s.md (잔머리펌 압축 대본 v2, 마야 12:26 보완 반영)",
+    "cut": 1,
+    "line_ko": "잔머리펌 전 세 가지만 확인해요. 앞머리펌과 달리 헤어라인 잔머리에 결을 넣는 시술이에요."
+  },
+  "visual_check": {
+    "frames_inspected": ["0.1s", "2.0s", "4.0s", "6.0s", "7.7s"],
+    "result": "얼굴·머리·크림 니트·은목걸이·창가 배경 5프레임 일관, 말하는 입 모양·손으로 관자 잔머리 만지는 동작·미소 확인. 화면 문자/로고/워터마크 0. 720x1280 생성 해상도(후편집 1080x1920 업스케일 필요).",
+    "issues": "4.0s 프레임 손가락 형태가 다소 부자연스러움(생성 한계). 자막·AI 고지 라벨·BGM 없음(후편집 필요)."
+  },
+  "policy_notes": [
+    "AI 생성 영상·음성 — 게시 시 AI 장면·AI 목소리 고지 ON + 캡션 'AI 활용 영상·음성입니다.' 필요(후편집).",
+    "자막은 후편집(post_edit_reviewed_korean) 방식 — 본 시험 클립에는 굽지 않음.",
+    "BGM 없음(voice_only_no_bgm) — 생성 오디오는 말소리만.",
+    "하린(@salonbeautynote) v3 캐릭터 시트 얼굴 대조 전 인스타 제작 금지 기준 유지 — 본 클립은 시험 검수용이며 발행용 아님.",
+    "미용사·가운·명찰·매장 요소 없음(홈 창가·크림 니트)."
+  ],
+  "status": "test_only_awaiting_review",
+  "not_run": "나머지 3컷 자동 실행 안 함 — 검수 후 결정 대기"
+}
