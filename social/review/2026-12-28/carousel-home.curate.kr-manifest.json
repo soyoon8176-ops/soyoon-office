@@ -1,0 +1,151 @@
+{
+  "meta": {
+    "title": "2026-12-28 IG carousel @home.curate.kr 겨울 니트 세탁과 보관 (채원) 5장",
+    "created_at": "2026-12-28T06:10:00+09:00",
+    "account": "home.curate.kr",
+    "character": "채원",
+    "type": "정보형 (제휴 0)",
+    "canvas": [
+      1080,
+      1350
+    ],
+    "revision": "v1",
+    "source_request": "마야 05:38:19 #윤니크-전체 ts=1798403899.704339 (스레드 1798261328.963199) · 05:43:17 #블로그-유튜브 ts=1798404197.722829"
+  },
+  "final": [
+    {
+      "file": "home.curate.kr-1.jpg",
+      "bytes": 442787,
+      "sha256": "3af42a5436f9eed202b20f31119f43ba09283471e5f127ce7831ad6f414abaa2",
+      "size": "1080x1350"
+    },
+    {
+      "file": "home.curate.kr-2.jpg",
+      "bytes": 423688,
+      "sha256": "d292058b90912f01e6508dd5df9e575fd37571487b7580bfa6b11eb8886f1d4f",
+      "size": "1080x1350"
+    },
+    {
+      "file": "home.curate.kr-3.jpg",
+      "bytes": 437790,
+      "sha256": "64f01cc69d061c623ae75df1db522e941e1f9ad90f625f91d2a55ee1edc3206b",
+      "size": "1080x1350"
+    },
+    {
+      "file": "home.curate.kr-4.jpg",
+      "bytes": 516823,
+      "sha256": "d98cdea7efe1aa4a59f65f84bff7026440fe0363759dcd20017eec16a522ddd8",
+      "size": "1080x1350"
+    },
+    {
+      "file": "home.curate.kr-5.jpg",
+      "bytes": 487049,
+      "sha256": "c16fefc4c9b5486effab34920246512fad24445deadf81d7c069819462410ad7",
+      "size": "1080x1350"
+    }
+  ],
+  "contact": {
+    "file": "home.curate.kr-contact.jpg",
+    "bytes": 249991,
+    "sha256": "0cddbf2408d195768fb8de2d92246499a4a5933513b1609f2e97cce93fdea9ef",
+    "size": "1800x450"
+  },
+  "clean_source": [
+    {
+      "file": "home.curate.kr-clean-1.jpg",
+      "bytes": 404756,
+      "sha256": "6561ef77d065a596a06898612f60ce1babafed84f7f72cc9c38423d0ff72eec6",
+      "size": "1080x1350",
+      "source_png": "src/c1.png",
+      "prompt_version": "v1"
+    },
+    {
+      "file": "home.curate.kr-clean-2.jpg",
+      "bytes": 386946,
+      "sha256": "9094286431a911e7d32666788e62a9a3aa67057cf2d2d2d6c6bcbd0496b2e7bb",
+      "size": "1080x1350",
+      "source_png": "src/c2.png",
+      "prompt_version": "v1"
+    },
+    {
+      "file": "home.curate.kr-clean-3.jpg",
+      "bytes": 401647,
+      "sha256": "8635a52226b413e9639a6a58afb6762138b300467976f1bde3ebae556232a3da",
+      "size": "1080x1350",
+      "source_png": "src/c3.png",
+      "prompt_version": "v1"
+    },
+    {
+      "file": "home.curate.kr-clean-4.jpg",
+      "bytes": 488691,
+      "sha256": "f96151f97c5da5ff00f33274987e92ee3b294c7301cae6b419ff9abf158baf8a",
+      "size": "1080x1350",
+      "source_png": "src/c4.png",
+      "prompt_version": "v1"
+    },
+    {
+      "file": "home.curate.kr-clean-5.jpg",
+      "bytes": 419752,
+      "sha256": "e16b0fffc3b5474c77552e54f389fa7f981435167508048ae5daedcdf51a6ea5",
+      "size": "1080x1350",
+      "source_png": "src/c5.png",
+      "prompt_version": "v1"
+    }
+  ],
+  "editing_sources": {
+    "overlay_config.json": "84e4a429cb5482e66a277afd58ab7376a06fd4ab15d81daa18cf4e77b22adb29",
+    "layout_report.json": "7235e19bc110c26cbba70c483cc682d7eff5c6b18e512f53d97307b26dd2e729",
+    "render_overlays.py": "339524264b50d500f33dae6a153442a482c5a40358d80fc308c7c6db2acae9f9"
+  },
+  "caption": {
+    "file": "carousel-home.curate.kr-captions.md",
+    "bytes": 5041,
+    "sha256": "69f80626d1ea311430b26ab6459aac7cd4ae1745a5a3573bb5b085d76b8f136c"
+  },
+  "preview": {
+    "file": "queue-previews-2026-12-28.json",
+    "fingerprint_candidate": "682100155f9a621bc5cf",
+    "slot_candidate": "2026-12-28T11:30:00+09:00",
+    "bytes": 3704,
+    "sha256": "26df1be83edb0910cee144d03431453e1da123d34468c54430029233aa3bf9af"
+  },
+  "char_ref": {
+    "face": "ref-face.jpg (2026-12-26 clean-1, 채원)",
+    "setting_style": "ref-kitchen.jpg (2026-12-26 clean-4)"
+  },
+  "sources": [
+    {
+      "name": "한국소비자원 소비자시대 웹진 「가을맞이 옷장 정리 시작! 알아두면 좋은 빨래 꿀팁」",
+      "url": "https://www.kca.go.kr/webzine/board/view?div=kca_2410&linkId=738&menuId=MENU00306",
+      "http": 200
+    },
+    {
+      "name": "대한민국 정책브리핑 「겨울 의류의 세탁 및 보관법」",
+      "url": "https://www.korea.kr/news/healthView.do?newsId=148792733",
+      "http": 200
+    },
+    {
+      "name": "Woolmark 「How to wash wool」",
+      "url": "https://www.woolmark.com/ko/care/how-to-wash-wool/",
+      "http": 200
+    },
+    {
+      "name": "Woolmark 「How do I dry wool?」",
+      "url": "https://www.woolmark.com/ko/care/how-to-dry-wool/",
+      "http": 200
+    },
+    {
+      "name": "Woolmark 「How to store wool clothes」",
+      "url": "https://www.woolmark.com/ko/care/how-to-store-wool-clothes/",
+      "http": 200
+    }
+  ],
+  "duplicate_check": "최근 7일(2026-12-21~12-28) pickle-publish-queue origin/main 3c1367e9: state/history.jsonl IG 게시 기록 + queue/archive/instagram·threads 원고에서 니트·옷장 주제 0건",
+  "search_trend": "Google 자동완성 ko·gl=kr 2026-12-28 05:50 — 니트 세탁: 세탁기·세탁법·세탁망·세탁 주기 / 니트 보관: 보관법·보관 옷걸이·겨울 니트 보관법 / 니트 늘어짐: 목 늘어짐 / 니트 수축: 수축 복원·복구",
+  "notes": "실사풍 편집 사진 5장 모두 서로 다른 장면(확대·크롭 반복 0). 클린 원본 위에 2-2-6 오버레이(사방 60px·상하 80px·우상단 x>840 y<180 비움)만 합성. 5장 전부 'AI 캐릭터 채원' 좌하단, '01/05'~'05/05' 우하단. 제휴 링크·브랜드·판매 유도 0. queue/ig/ 미적재(마야 검수 PASS 후 별도 적재).",
+  "layout_check": {
+    "safe_violations": 0,
+    "ig_zone_alpha_max": 0,
+    "overlap": 0
+  }
+}

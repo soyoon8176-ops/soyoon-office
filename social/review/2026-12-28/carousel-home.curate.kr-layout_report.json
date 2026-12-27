@@ -1,0 +1,302 @@
+[
+  {
+    "file": "home.curate.kr-1.jpg",
+    "account": "home.curate.kr",
+    "card": 1,
+    "page": "01/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "겨울 니트, 걸어 두면 늘어나요?",
+        "bbox": [
+          60,
+          84,
+          826,
+          149
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "세탁부터 보관까지 3단계로 정리해요",
+        "bbox": [
+          60,
+          163,
+          518,
+          192
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "01/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 채원",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "home.curate.kr-2.jpg",
+    "account": "home.curate.kr",
+    "card": 2,
+    "page": "02/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "1. 뒤집어 미온수에 빨아요",
+        "bbox": [
+          60,
+          84,
+          670,
+          137
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "중성세제를 풀고 비비지 말고 살살 눌러요",
+        "bbox": [
+          60,
+          151,
+          571,
+          180
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "02/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 채원",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "home.curate.kr-3.jpg",
+    "account": "home.curate.kr",
+    "card": 3,
+    "page": "03/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "2. 수건에 감싸 눌러 빼요",
+        "bbox": [
+          60,
+          84,
+          631,
+          137
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "비틀어 짜지 말고 수건으로 눌러 물기를 빼요",
+        "bbox": [
+          60,
+          151,
+          606,
+          180
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "03/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 채원",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "home.curate.kr-4.jpg",
+    "account": "home.curate.kr",
+    "card": 4,
+    "page": "04/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "3. 눕혀서 말려요",
+        "bbox": [
+          60,
+          84,
+          449,
+          137
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "옷걸이에 걸면 늘어나요",
+        "bbox": [
+          60,
+          151,
+          354,
+          180
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "그늘에서 눕혀 말려요",
+        "bbox": [
+          60,
+          186,
+          326,
+          215
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "04/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 채원",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "home.curate.kr-5.jpg",
+    "account": "home.curate.kr",
+    "card": 5,
+    "page": "05/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "오늘 확인할 것",
+        "bbox": [
+          60,
+          84,
+          398,
+          138
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "세탁 전 라벨 기호부터 확인하세요",
+        "bbox": [
+          60,
+          152,
+          480,
+          181
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "물세탁 금지 라벨이면 드라이클리닝으로 맡기고",
+        "bbox": [
+          60,
+          187,
+          648,
+          216
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "완전히 마른 니트는 접어서 서랍에 보관하세요",
+        "bbox": [
+          60,
+          222,
+          627,
+          251
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "옷 사이에 방습제를 넣으면 습기를 줄여요",
+        "bbox": [
+          60,
+          257,
+          571,
+          286
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "05/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 채원",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  }
+]

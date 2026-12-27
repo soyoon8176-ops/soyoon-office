@@ -1,0 +1,49 @@
+{
+  "note": "검수 제출용 지문 미리보기 1건(실제 queue/ 파일 아님, pickle-publish-queue 미적재)",
+  "previews": [
+    {
+      "id": "2026-12-28T1130-ig-home.curate.kr",
+      "platform": "instagram",
+      "account": "home.curate.kr",
+      "handle": "home.curate.kr",
+      "publish_at": "2026-12-28T11:30:00+09:00",
+      "caption": "AI 캐릭터 채원이 전하는 겨울 니트 세탁과 보관 기준이에요. 실제 경험담이 아닌 AI 캐릭터의 정보형 안내입니다.\n겨울 니트는 옷걸이에 걸면 늘어나기 쉬워요.\n세탁 전에는 라벨 기호부터 확인하고, 물세탁 금지 라벨이면 드라이클리닝으로 맡기세요.\n1. 니트를 뒤집어 미온수에 중성세제를 풀고, 비비지 말고 살살 눌러 빨아요.\n2. 비틀어 짜지 말고 수건에 감싸 눌러 물기를 빼요.\n3. 옷걸이에 걸지 말고, 그늘에서 평평하게 눕혀 모양을 잡아 말려요.\n완전히 마른 니트는 접어서 서랍에 보관하고, 옷 사이에 방습제를 넣어 두세요.\n여러분은 니트를 세탁한 뒤 어떻게 말리세요?\n#겨울니트 #니트세탁 #니트보관 #옷장정리 #홈큐레이트",
+      "body_text": "AI 캐릭터 채원이 전하는 겨울 니트 세탁과 보관 기준이에요. 실제 경험담이 아닌 AI 캐릭터의 정보형 안내입니다.\n겨울 니트는 옷걸이에 걸면 늘어나기 쉬워요.\n세탁 전에는 라벨 기호부터 확인하고, 물세탁 금지 라벨이면 드라이클리닝으로 맡기세요.\n1. 니트를 뒤집어 미온수에 중성세제를 풀고, 비비지 말고 살살 눌러 빨아요.\n2. 비틀어 짜지 말고 수건에 감싸 눌러 물기를 빼요.\n3. 옷걸이에 걸지 말고, 그늘에서 평평하게 눕혀 모양을 잡아 말려요.\n완전히 마른 니트는 접어서 서랍에 보관하고, 옷 사이에 방습제를 넣어 두세요.\n여러분은 니트를 세탁한 뒤 어떻게 말리세요?\n#겨울니트 #니트세탁 #니트보관 #옷장정리 #홈큐레이트",
+      "images": [
+        "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-28/ig-review-1228-home.curate.kr-c1.jpg",
+        "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-28/ig-review-1228-home.curate.kr-c2.jpg",
+        "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-28/ig-review-1228-home.curate.kr-c3.jpg",
+        "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-28/ig-review-1228-home.curate.kr-c4.jpg",
+        "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-28/ig-review-1228-home.curate.kr-c5.jpg"
+      ],
+      "hashtags": [
+        "#겨울니트",
+        "#니트세탁",
+        "#니트보관",
+        "#옷장정리",
+        "#홈큐레이트"
+      ],
+      "tags": [
+        "겨울니트",
+        "니트세탁",
+        "니트보관",
+        "옷장정리",
+        "홈큐레이트"
+      ],
+      "author": "소윤짱",
+      "status": "queued",
+      "attempts": 0,
+      "is_ai": true,
+      "note": "[PREVIEW ONLY · not queued] 2026-12-28 신규 캐러셀 @home.curate.kr 채원 겨울 니트 세탁과 보관 5장. 후보 슬롯 11:30 기준 지문 후보이며 슬롯 확정 시 publish_at 반영 재계산.",
+      "approval": {
+        "by": "소윤짱",
+        "at": "2026-12-28T06:10:00+09:00",
+        "fingerprint": "682100155f9a621bc5cf",
+        "account": "home.curate.kr",
+        "platform": "instagram",
+        "team": ""
+      },
+      "updated_at": "2026-12-28T06:10:00+09:00"
+    }
+  ]
+}
