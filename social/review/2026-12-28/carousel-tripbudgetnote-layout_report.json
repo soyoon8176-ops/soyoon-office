@@ -1,0 +1,372 @@
+[
+  {
+    "file": "tripbudgetnote-1.jpg",
+    "account": "tripbudgetnote",
+    "card": 1,
+    "page": "01/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "미국, 캐나다, 영국 간다면",
+        "bbox": [
+          60,
+          84,
+          690,
+          149
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "무비자 입국이라도 사전 허가 대상이 있어요",
+        "bbox": [
+          60,
+          163,
+          599,
+          192
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "01/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 다인",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "tripbudgetnote-2.jpg",
+    "account": "tripbudgetnote",
+    "card": 2,
+    "page": "02/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "1. 미국 ESTA",
+        "bbox": [
+          60,
+          84,
+          383,
+          137
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "비자면제(VWP) 관광, 상용 90일 이하라면",
+        "bbox": [
+          60,
+          151,
+          581,
+          184
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "탑승 전 승인 필수, 여권 만료 전 최대 2년",
+        "bbox": [
+          60,
+          190,
+          562,
+          222
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "수수료는 승인 시 총 40.62달러, 입국 보장 아님",
+        "bbox": [
+          60,
+          228,
+          643,
+          261
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "02/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 다인",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "tripbudgetnote-3.jpg",
+    "account": "tripbudgetnote",
+    "card": 3,
+    "page": "03/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "2. 캐나다 eTA",
+        "bbox": [
+          60,
+          84,
+          398,
+          136
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "비자면제 국적, 항공 입국, 환승이라면",
+        "bbox": [
+          60,
+          150,
+          526,
+          183
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "최대 5년, 여권 만료까지 유효",
+        "bbox": [
+          60,
+          189,
+          422,
+          222
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "수수료 7캐나다달러, 자동차, 기차, 배는 면제",
+        "bbox": [
+          60,
+          228,
+          615,
+          261
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "체류는 보통 최장 6개월, 입국 보장 아님",
+        "bbox": [
+          60,
+          267,
+          548,
+          299
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "03/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 다인",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "tripbudgetnote-4.jpg",
+    "account": "tripbudgetnote",
+    "card": 4,
+    "page": "04/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "3. 영국 ETA",
+        "bbox": [
+          60,
+          84,
+          348,
+          136
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "무비자 방문, 출입국 심사 거치는 환승이라면",
+        "bbox": [
+          60,
+          150,
+          608,
+          183
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "2025년 1월 8일부터 한국인도 대상",
+        "bbox": [
+          60,
+          189,
+          498,
+          218
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "최대 6개월, 2년 유효, 수수료 20파운드",
+        "bbox": [
+          60,
+          224,
+          545,
+          256
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "미성년자 포함 1인씩, 승인 전 탑승 안 됨",
+        "bbox": [
+          60,
+          262,
+          555,
+          295
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "04/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 다인",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  },
+  {
+    "file": "tripbudgetnote-5.jpg",
+    "account": "tripbudgetnote",
+    "card": 5,
+    "page": "05/05",
+    "theme": "dark_on_light",
+    "align": "left",
+    "text_boxes": [
+      {
+        "kind": "title",
+        "text": "신청 전 확인할 것",
+        "bbox": [
+          60,
+          84,
+          463,
+          138
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "공식 정부 사이트에서만 신청하세요",
+        "bbox": [
+          60,
+          152,
+          501,
+          181
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "ESTA는 미국 CBP, eTA는 캐나다 정부, ETA는 영국 정부",
+        "bbox": [
+          60,
+          187,
+          765,
+          220
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "승인돼도 입국은 현지 심사에서 결정돼요",
+        "bbox": [
+          60,
+          226,
+          564,
+          255
+        ]
+      },
+      {
+        "kind": "sub",
+        "text": "새 여권을 받으면 허가를 다시 신청하세요",
+        "bbox": [
+          60,
+          261,
+          571,
+          290
+        ]
+      },
+      {
+        "kind": "page",
+        "text": "05/05",
+        "bbox": [
+          929,
+          1232,
+          1020,
+          1270
+        ]
+      },
+      {
+        "kind": "ai",
+        "text": "AI 캐릭터 다인",
+        "bbox": [
+          60,
+          1232,
+          222,
+          1270
+        ]
+      }
+    ],
+    "ig_zone_alpha_max": 0,
+    "ig_zone_covered": false
+  }
+]

@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "title": "2026-12-28 IG carousel @tripbudgetnote 해외여행 전자여행허가 ESTA, eTA, 영국 ETA (다인) 5장",
+  "created_at": "2026-12-28T06:50:00+09:00",
+  "account": "tripbudgetnote",
+  "character": "다인",
+  "type": "정보형 (제휴 0)",
+  "canvas": [
+   1080,
+   1350
+  ],
+  "revision": "v1",
+  "source_request": "마야 06:26:52 (#인스타-스레드-x ts=1798406812.591949) — 나머지 캐러셀 수정/미제출 이어서 검수 요청 · 12/28 신규 캐러셀 3세트(마지막 계정 @tripbudgetnote)",
+  "updated_at": "2026-12-28T06:51:00+09:00"
+ },
+ "final": [
+  {
+   "file": "tripbudgetnote-1.jpg",
+   "bytes": 473026,
+   "sha256": "e45eb4b069fadc1b4375646ed08b3c4fe46d5ec03c11163cf2bc19b79dadc115",
+   "size": "1080x1350"
+  },
+  {
+   "file": "tripbudgetnote-2.jpg",
+   "bytes": 514715,
+   "sha256": "d56a9d29ad73f66dfe08de862d6e77a5a8e374f5186af12022f0d721159995ff",
+   "size": "1080x1350"
+  },
+  {
+   "file": "tripbudgetnote-3.jpg",
+   "bytes": 465756,
+   "sha256": "14ac571f45bda57813d91835bb7a9d7e37ea4d7f1eb00f15f85749475df39c6b",
+   "size": "1080x1350"
+  },
+  {
+   "file": "tripbudgetnote-4.jpg",
+   "bytes": 663467,
+   "sha256": "ceb5d4248eea2059529c88b2530eb5e156c1b8efbbfe100b8cff08c507a7c3fb",
+   "size": "1080x1350"
+  },
+  {
+   "file": "tripbudgetnote-5.jpg",
+   "bytes": 519036,
+   "sha256": "09f395bd0d623b18cb91cd63b210a5347c8389a602e3837c7ac4d69b296e7737",
+   "size": "1080x1350"
+  }
+ ],
+ "contact": {
+  "file": "tripbudgetnote-contact.jpg",
+  "bytes": 326239,
+  "sha256": "e9090e68dc70b9c3bdc33a7a945b978538c799cd2e9f84569e041606362018ce",
+  "size": "1800x450"
+ },
+ "clean_source": [
+  {
+   "file": "tripbudgetnote-clean-1.jpg",
+   "bytes": 446344,
+   "sha256": "01cf7d75c56cd647df3c75de7c238608402553d45c36466ab7066c0160e14868",
+   "size": "1080x1350",
+   "source_png": "src/c1.png",
+   "prompt_version": "v1"
+  },
+  {
+   "file": "tripbudgetnote-clean-2.jpg",
+   "bytes": 465901,
+   "sha256": "29be899a27708985a30831ccbb5a36293313e0fb0e0af732f404846d550f43ab",
+   "size": "1080x1350",
+   "source_png": "src/c2.png",
+   "prompt_version": "v1"
+  },
+  {
+   "file": "tripbudgetnote-clean-3.jpg",
+   "bytes": 417828,
+   "sha256": "19ec0d508097621bbccb4e9bdb21a5918cada02ba92201494c5e8aafe0ec97dd",
+   "size": "1080x1350",
+   "source_png": "src/c3.png",
+   "prompt_version": "v1"
+  },
+  {
+   "file": "tripbudgetnote-clean-4.jpg",
+   "bytes": 619071,
+   "sha256": "44e82e903920259c209eb06b1f3aee1a528cdbaa1c43829a5d5e13cda367409c",
+   "size": "1080x1350",
+   "source_png": "src/c4.png",
+   "prompt_version": "v1b (bus logo/plate text removed)"
+  },
+  {
+   "file": "tripbudgetnote-clean-5.jpg",
+   "bytes": 456114,
+   "sha256": "0916517b82f29c091a836e70cc42fe5f5aeaa995dd4dbbf60e82d29db05d581c",
+   "size": "1080x1350",
+   "source_png": "src/c5.png",
+   "prompt_version": "v1"
+  }
+ ],
+ "editing_sources": {
+  "overlay_config.json": "a16c6d7c1040bb4d20c2771c6cafa5332548ceb6195cc25b1a58c6b3b4326c0f",
+  "layout_report.json": "29baa578299f18c8d08bc4fa5ffa2a2dce49ff3c018c3384f5bc608f330b0495",
+  "render_overlays.py": "a95f47bd3db48e59eeaa45252a5fff189bb0ebd2ff5f6bb878afb348ec1313db"
+ },
+ "caption": {
+  "file": "carousel-tripbudgetnote-captions.md",
+  "bytes": 13612,
+  "sha256": "031c97072d4d69d2cf191746a512d405e2f2cfe160465ae47c250ad963d9132a"
+ },
+ "preview": {
+  "file": "queue-previews-2026-12-28-tripbudgetnote.json",
+  "fingerprint_candidate": "b4f2c9ebc1d97d724a8b",
+  "slot_candidate": "2026-12-28T19:00:00+09:00",
+  "revision": 1,
+  "approval": null,
+  "status": "review_pending",
+  "bytes": 7892,
+  "sha256": "c77e7ff17309047c17d5e3be21de92367315fa38abc775f93ea6e4628622b7aa"
+ },
+ "char_ref": {
+  "face": "ref-face.jpg (crop of 2026-12-26 approved clean-3 tripbudgetnote-clean-3.jpg, 다인 얼굴·상반신)",
+  "outfit": "ref-dain-1.jpg (2026-12-26 approved clean-1 tripbudgetnote-clean-1.jpg, 다인 데님 재킷·수하물)"
+ },
+ "sources": [
+  "https://www.cbp.gov/travel/international-visitors/esta/frequently-asked-questions-about-visa-waiver-program-vwp-and-electronic-system-travel",
+  "https://www.cbp.gov/travel/international-visitors/visa-waiver-program/visa-waiver-program-improvement-and-terrorist-travel-prevention-act-faq",
+  "https://esta.cbp.dhs.gov/?lang=ko",
+  "https://www.dhs.gov/visa-waiver-program",
+  "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/facts-ko.html",
+  "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+  "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1056&top=",
+  "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta",
+  "https://www.gov.uk/eta/apply",
+  "https://www.gov.uk/guidance/immigration-rules/immigration-rules-eta-national-list",
+  "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+  "https://overseas.mofa.go.kr/gb-ko/brd/m_25447/view.do?seq=1345168"
+ ],
+ "duplicate_check": "최근 7일(2026-12-21~12-28) pickle-publish-queue origin/main 2aab1c9: state/history.jsonl IG 게시 기록 + queue/archive/instagram·threads 원고에서 전자여행허가·ESTA·eTA·영국 ETA 주제 0건. 같은 계정 최근 글(12/22 일본 플러그, 12/24 일출, 12/24 후쿠오카 숙소, 12/26 숙소 침대, 12/27 밤늦은 숙소 도착)과 겹치지 않음. 7일 밖 12/19 액체류·여권 유효기간과도 소재 다름.",
+ "search_trend": "Google 자동완성 ko·gl=kr 2026-12-28 06:46 — ESTA 신청: 공식 사이트·신청 방법·2026·비용·기간 / 미국 ESTA: 비자·비용·유효기간·공식사이트 / 영국 ETA: 신청·공식 홈페이지·가격·유효기간·조회 / 캐나다 eTA: 신청·공식 사이트·승인 시간·조회·유효기간·비용 / 전자여행허가: 전자여행허가제·전자여행허가서 미국·신청·면제",
+ "notes": "실사풍 편집 사진 5장 모두 서로 다른 장면(공항 출발장, 공항 대합실, 공항 게이트 창가, 런던 거리, 공항 카페; 확대·크롭 반복 0). 클린 원본 위에 2-2-6 오버레이(사방 60px·상하 80px·우상단 x>840 y<180 비움)만 합성. 5장 전부 'AI 캐릭터 다인' 좌하단, '01/05'~'05/05' 우하단. 제휴 링크·브랜드·판매 유도 0. 4번 카드 v1의 버스 라운델·번호판 글자 제거를 위해 1회 재생성(최종 clean-4는 라운델·번호판·목적지 표시 모두 공백). queue/ig/ 미적재(마야 검수 PASS 후 별도 적재). approval null·status review_pending.",
+ "layout_check": {
+  "safe_violations": 0,
+  "ig_zone_alpha_max": 0,
+  "overlap": 0
+ }
+}
