@@ -8,9 +8,9 @@
 |---|---|---|---|---|---|
 | 10:00 | 01 | 정부지원금·세금·생활금융 (`4390092906856392200`) | 2027년 근로장려금, 소득 기준 2,600만 원과 최대 180만 원으로 달라져요 | `b74f625cf391aeefd720` | 공백 제외 2,454자 |
 | 10:15 | 02 | 가전·IT·스마트 살림 (`4811032892256520658`) | 2027년 휴대폰 통신 제도, 최적요금제 안내와 가입제한 서비스가 달라져요 | `a8eb1dd14124c235f01c` | 공백 제외 2,444자 |
-| 10:30 | 03 | 여행·숙소·경비 (`4670257927090655209`) | 2027년 공휴일 연휴 달력, 연차 적게 쓰고 여행 가는 열 번의 기회 | `81c42298c6cf49e06cf3` | 공백 제외 2,424자 |
+| 10:30 | 03 | 여행·숙소·경비 (`4670257927090655209`) | 2027년 공휴일 연휴 달력, 연차 적게 쓰고 여행 가는 열 번의 기회 | `d904678bb9eccd7121df` | 공백 제외 2,427자 |
 | 10:45 | 04 | 산업안전·안전보건법령 (`7400870730323960477`) | 건설업 기초안전보건교육, 4시간 들으면 다른 현장에서도 다시 안 받아도 될까 | `e57864b232236f095fd0` | 공백 제외 2,416자 |
-| 11:00 | 05 | 생활건강·계절 케어 (`1361011130996029742`) | 2027년 새해 금연, 보건소 금연클리닉에서 무료로 받을 수 있는 것들 | `cd7445f9d5bd70e0a372` | 공백 제외 2,360자 |
+| 11:00 | 05 | 생활건강·계절 케어 (`1361011130996029742`) | 2027년 새해 금연, 보건소 금연클리닉에서 무료로 받을 수 있는 것들 | `8accb429c2852899d787` | 공백 제외 2,369자 |
 | 11:15 | 06 | 헤어·뷰티·미용 (`6674992862206757452`) | 겨울 메이크업 순서, 건조한 날 파운데이션이 들뜨지 않게 바르는 법 | `cf644e1c62aa6fcd19fe` | 공백 제외 2,496자 |
 
 ## 공통 점검
@@ -51,6 +51,7 @@
   - https://www.korea.kr/multi/visualNewsView.do?newsId=148969661
 - 개인정보처리방침 링크: https://korea-subsidy-tax-money.blogspot.com/p/blog-page.html
 - 자체 점검 A~I: A 계정·슬롯·목적 PASS / B DataLab 실측 근거 PASS / C 최근 7일·타 팀 중복 0 PASS / D 팩트·공식 출처·문체·첫 직답·YMYL PASS / E 이미지 2장·1200×675·AI 배지 PASS / F 제휴 0(비제휴) PASS / G 라벨·검색설명·개인정보링크·FAQ JSON-LD PASS / H 지문·게이트 PASS·review_pending(발행 차단) / I 공개 URL은 발행 후 확인 예정.
+- 게이트 명령: `python3 tools/blogger_gate.py 4390092906856392200 work/blogger-1229-a/b01_gate.md` → PASS (경고 0)
 
 ## 02) 가전·IT·스마트 살림 `4811032892256520658` (10:15)
 
@@ -77,6 +78,7 @@
   - https://www.smartchoice.or.kr/
 - 개인정보처리방침 링크: https://smart-living-tech-kr.blogspot.com/p/blog-page.html
 - 자체 점검 A~I: A 계정·슬롯·목적 PASS / B DataLab 실측 근거 PASS / C 최근 7일·타 팀 중복 0 PASS / D 팩트·공식 출처·문체·첫 직답·YMYL PASS / E 이미지 2장·1200×675·AI 배지 PASS / F 제휴 0(비제휴) PASS / G 라벨·검색설명·개인정보링크·FAQ JSON-LD PASS / H 지문·게이트 PASS·review_pending(발행 차단) / I 공개 URL은 발행 후 확인 예정.
+- 게이트 명령: `python3 tools/blogger_gate.py 4811032892256520658 work/blogger-1229-a/b02_gate.md` → PASS (경고 0)
 
 ## 03) 여행·숙소·경비 `4670257927090655209` (10:30)
 
@@ -84,8 +86,8 @@
 - 슬러그: `2027-holidays-travel-calendar`
 - 라벨: 2027년공휴일,연휴,여행계획
 - 검색 설명(126자): 2027년 공휴일은 24일, 3일 이상 연휴는 10번이에요. 설날은 2월 6일부터 9일까지, 추석은 9월 14일부터 16일까지이고, 9월 13일과 17일에 연차를 쓰면 9월 11일부터 19일까지 9일 여행을 다녀올 수 있어요.
-- 본문 파일: `b03_publish.md` · HTML: `b03.html` · 메타: `b03_meta.json` · 지문: `81c42298c6cf49e06cf3`
-- 분량: 공백 제외 2,424자 (단어 720개) · html_sha256 `46697b2698d19fe9…`
+- 본문 파일: `b03_publish.md` · HTML: `b03.html` · 메타: `b03_meta.json` · 지문: `d904678bb9eccd7121df`
+- 분량: 공백 제외 2,427자 (단어 721개) · html_sha256 `0dab011b28f2e7d4…`
 - 이미지 2장 (1200×675 JPEG):
   - https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b03-1.jpg — ALT: 겨울 아침 기차역 승강장에서 여행 계획을 확인하는 여행객 (sha256 `5e60923f8d7019a7…`, 257,724 bytes)
   - https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b03-2.jpg — ALT: 겨울 거실 식탁에서 달력을 보며 가족 여행을 계획하는 가족 (sha256 `271c0f4c5ff8753e…`, 181,410 bytes)
@@ -103,6 +105,7 @@
   - https://etk.srail.kr/cms/popup/view.do?popwNo=637
 - 개인정보처리방침 링크: https://trip-stay-budget-kr.blogspot.com/p/blog-page_01.html
 - 자체 점검 A~I: A 계정·슬롯·목적 PASS / B DataLab 실측 근거 PASS / C 최근 7일·타 팀 중복 0 PASS / D 팩트·공식 출처·문체·첫 직답·YMYL PASS / E 이미지 2장·1200×675·AI 배지 PASS / F 제휴 0(비제휴) PASS / G 라벨·검색설명·개인정보링크·FAQ JSON-LD PASS / H 지문·게이트 PASS·review_pending(발행 차단) / I 공개 URL은 발행 후 확인 예정.
+- 게이트 명령: `python3 tools/blogger_gate.py 4670257927090655209 work/blogger-1229-a/b03_gate.md` → PASS (경고 0)
 
 ## 04) 산업안전·안전보건법령 `7400870730323960477` (10:45)
 
@@ -129,6 +132,7 @@
   - https://www.moel.go.kr/local/daejeon/common/downloadFile.do?bbs_id=23&bbs_seq=1372729016648&file_seq=21171217208
 - 개인정보처리방침 링크: https://work-safety-law-kr.blogspot.com/p/blog-page_01.html
 - 자체 점검 A~I: A 계정·슬롯·목적 PASS / B DataLab 실측 근거 PASS / C 최근 7일·타 팀 중복 0 PASS / D 팩트·공식 출처·문체·첫 직답·YMYL PASS / E 이미지 2장·1200×675·AI 배지 PASS / F 제휴 0(비제휴) PASS / G 라벨·검색설명·개인정보링크·FAQ JSON-LD PASS / H 지문·게이트 PASS·review_pending(발행 차단) / I 공개 URL은 발행 후 확인 예정.
+- 게이트 명령: `python3 tools/blogger_gate.py 7400870730323960477 work/blogger-1229-a/b04_gate.md` → PASS (경고 0)
 
 ## 05) 생활건강·계절 케어 `1361011130996029742` (11:00)
 
@@ -136,8 +140,8 @@
 - 슬러그: `public-health-quit-smoking-clinic`
 - 라벨: 금연클리닉,금연보조제,보건소
 - 검색 설명(132자): 보건소 금연클리닉은 흡연자 누구나 무료로 이용하고 6개월간 9차 상담과 니코틴 패치, 껌, 사탕을 1인당 연간 12주분까지 받을 수 있어요. 6개월 금연에 성공하면 기념품과 추가 6개월 추구관리도 받아요. 이용 방법과 일정도 정리했어요.
-- 본문 파일: `b05_publish.md` · HTML: `b05.html` · 메타: `b05_meta.json` · 지문: `cd7445f9d5bd70e0a372`
-- 분량: 공백 제외 2,360자 (단어 733개) · html_sha256 `f483f8e4f02910da…`
+- 본문 파일: `b05_publish.md` · HTML: `b05.html` · 메타: `b05_meta.json` · 지문: `8accb429c2852899d787`
+- 분량: 공백 제외 2,369자 (단어 736개) · html_sha256 `50db6aa553c4bbe7…`
 - 이미지 2장 (1200×675 JPEG):
   - https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b05-1.jpg — ALT: 보건소 상담 데스크에서 간호사와 금연 상담을 받는 남성 (sha256 `1f3e8284e870e64b…`, 157,581 bytes)
   - https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b05-2.jpg — ALT: 1월 아침 공원에서 상쾌하게 걷는 남성 (sha256 `a3494f9bbf617f3e…`, 327,573 bytes)
@@ -153,6 +157,7 @@
   - https://www.nhis.or.kr/nhis/healthin/wbhacc03600m01.do
 - 개인정보처리방침 링크: https://seasonal-wellness-kr.blogspot.com/p/blog-page_02.html
 - 자체 점검 A~I: A 계정·슬롯·목적 PASS / B DataLab 실측 근거 PASS / C 최근 7일·타 팀 중복 0 PASS / D 팩트·공식 출처·문체·첫 직답·YMYL PASS / E 이미지 2장·1200×675·AI 배지 PASS / F 제휴 0(비제휴) PASS / G 라벨·검색설명·개인정보링크·FAQ JSON-LD PASS / H 지문·게이트 PASS·review_pending(발행 차단) / I 공개 URL은 발행 후 확인 예정.
+- 게이트 명령: `python3 tools/blogger_gate.py 1361011130996029742 work/blogger-1229-a/b05_gate.md` → PASS (경고 0)
 
 ## 06) 헤어·뷰티·미용 `6674992862206757452` (11:15)
 
@@ -185,4 +190,8 @@
 
 - 12/25·12/27 `rlatkfk6` 11편 제목 22건 + 12/29 kculturenote 5편(보조배터리 기내 반입, 종이팩 분리배출, 프리랜서 원천징수 3.3%→2.2%, 독감 예방접종, 2027년 국민연금 보험료율 10%) + 12/29 배치 B 5편(와이퍼, Korean hair care routine, first sunrise 2027, Galbijjim, 거북목 스트레칭)과 중복 0.
 - 각 블로그 RSS 최근 28~31편 제목 대조(2026-12-29 07:5x): 위 6개 주제와 같은 글 0편.
+
+## 정정 이력
+
+- 제출 직후 b03(2027 공휴일 24일 → '일요일을 빼고 24일'로 표현 정밀화), b05(7차~24주 상담 구간 '12주 구간과 24주 구간에 각각 방문 1회 이상·전화 1회 이상'으로 정정) 2편 문장 정밀화. 새 지문 b03 `d904678bb9eccd7121df`, b05 `8accb429c2852899d787`. b01·b02·b04·b06은 무변경.
 
