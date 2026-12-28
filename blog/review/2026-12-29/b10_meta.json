@@ -1,0 +1,96 @@
+{
+  "id": "2026-12-29-blogger-b10",
+  "batch": "B",
+  "slot_kst": "12:15",
+  "publish_at_kst": "2026-12-29T12:15:00+09:00",
+  "blog_id": "326519846683757190",
+  "blog_name": "K-Food & Home Cooking",
+  "blog_url": "https://k-food-home-cooking.blogspot.com",
+  "lang": "en",
+  "title": "Galbijjim: Korean Braised Short Ribs for New Year, Sauce Ratio and Simmer Time",
+  "slug": "galbijjim-korean-braised-short-ribs-recipe",
+  "search_description": "Galbijjim is a Korean braised short rib dish served on holidays. Get a simple sauce ratio for 1 kg of ribs, simmer times and tips for a tender pot.",
+  "search_description_chars": 147,
+  "labels": [
+    "Galbijjim",
+    "Korean Food",
+    "New Year Recipe"
+  ],
+  "images": [
+    {
+      "file": "b10-1.jpg",
+      "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b10-1.jpg",
+      "alt": "Korean braised beef short ribs with radish, carrot and shiitake mushrooms simmering in a dark pot",
+      "width": 1200,
+      "height": 675,
+      "bytes": 244179,
+      "sha256": "98646ca68f7fabf8c8ab78b671426449dfafd7d77a422f3fede49682f2ade609"
+    },
+    {
+      "file": "b10-2.jpg",
+      "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b10-2.jpg",
+      "alt": "Bowl of galbijjim garnished with jujubes and pine nuts on a Korean holiday table",
+      "width": 1200,
+      "height": 675,
+      "bytes": 240910,
+      "sha256": "906bb9037d33d0759710ccb5f83096c84a0797905740a96e14e113bb76563eda"
+    }
+  ],
+  "evidence": {
+    "type": "public_search_official",
+    "details": {
+      "id": "10",
+      "blog": "K-Food & Home Cooking",
+      "topic": "Galbijjim: Korean Braised Short Ribs for New Year, Sauce Ratio and Simmer Time",
+      "sources": [
+        {
+          "name": "VisitKorea: 6 Signature Foods Made for Traditional Korean Holidays",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=231916",
+          "published": "2025-09-15",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Galbijjim as classic holiday dish with radish, carrot, chestnut, jujube; Daegu spicy jjimgalbi."
+        },
+        {
+          "name": "Korea Herald / Korean Food Promotion Institute: Galbijjim",
+          "url": "https://www.koreaherald.com/article/10596022",
+          "published": "2025-10-17",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "1kg beef short ribs: soy sauce 4 tbsp, pear juice 4 tbsp, sugar 2 tbsp, green onion 2 tbsp, garlic 1 tbsp, sesame oil 1 tbsp, sesame seeds 1 tbsp; 5 cups water, 2 cups broth; 40 min + 15 min."
+        },
+        {
+          "name": "KBS World: Soegalbi-jjim",
+          "url": "https://rki.kbs.co.kr/service/contents_view.htm?board_code=korean_cook&board_seq=337340&id=&lang=e&menu_cate=lifestyle&page=0",
+          "checked": "2026-12-29",
+          "http": 200
+        },
+        {
+          "name": "Encyclopedia of Korean Folk Culture: Galbijjim",
+          "url": "https://folkency.nfm.go.kr/en/topic/detail/7307",
+          "checked": "2026-12-29",
+          "http": 200
+        },
+        {
+          "name": "Korean Bapsang: Galbijjim",
+          "url": "https://www.koreanbapsang.com/galbijjim-korean-braised-beef-short/",
+          "checked": "2026-12-29",
+          "http": 200
+        }
+      ],
+      "public_search_note": "공개 웹 검색(2026-12-29): 'galbijjim recipe', 'Korean New Year food galbijjim' — VisitKorea·KFP·KBS World 등 공식/공신력 있는 조리 자료가 모두 확인되고, VisitKorea가 한국 명절 대표 음식으로 갈비찜을 소개해 연말·새해 시즌 수요 근거 확보. 절대 검색량 수치 생성 0."
+    }
+  },
+  "fingerprint": "0548555d1b4d2beb132e",
+  "html_sha256": "7578fa0880e2f4024f96d12e6378baf001503273da261db4ef1daa0e9b34fb68",
+  "body_plain_chars": 5401,
+  "word_count": 1188,
+  "status": "review_pending",
+  "approval": null,
+  "revision": 1,
+  "publish_blocked": true,
+  "note": "Blogger API 발행 금지 — 마야 검수 PASS 후 발행. 2026-12-29 배치 B(07~11), 이미지 2장/편 1200x675, AI 고지 하단 캡션 1회.",
+  "publish_md": "b10_publish.md",
+  "html": "<p>Galbijjim is a Korean braised short rib dish traditionally served on holiday tables.</p>\n<p>Families often make it for Seollal and Chuseok, and it makes a rich centerpiece for New Year's Day as well. The Korean Food Promotion Institute describes it as a sweet-savory braised beef rib stew cooked slowly with radish, carrot, mushrooms, chestnuts and jujubes. The recipe below uses its proportions as a base, with a simple sauce ratio you can remember: 4 spoons of soy sauce, 4 spoons of pear juice and 2 spoons of sugar for every kilogram of beef short ribs.</p>\n<div style=\"text-align:center\"><img src=\"https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b10-1.jpg\" alt=\"Korean braised beef short ribs with radish, carrot and shiitake mushrooms simmering in a dark pot\" width=\"1200\" height=\"675\" style=\"max-width:96vw;height:auto\"/></div>\n<p>Braised short ribs with radish, carrot and shiitake mushrooms in a pot (fictional scene).</p>\n<h2>What is galbijjim?</h2>\n<p>The Korea Tourism Organization calls galbijjim a classic meat dish prepared for special occasions. Large-cut beef short ribs are cooked in a seasoned sauce with vegetables such as radish, carrot, chestnut and jujube for a long time, which gives the meat a sweet and savory flavor and a tender texture. Because the cooking involves removing extra fat and blood, it takes work, which is why it is often saved for holidays and festive days.</p>\n<p>There are regional versions too. Daegu's spicy jjimgalbi is marinated with gochujang and chili pepper. The Encyclopedia of Korean Folk Culture notes that ribs are tough, so they are usually boiled first to tenderize them before seasoning or braising.</p>\n<h2>Sauce ratio for 1 kg of beef short ribs</h2>\n<table style=\"border-collapse:collapse;width:100%;margin:14px 0;font-size:15px\"><thead><tr><th style=\"border:1px solid #d5d5d5;background:#f4f6f8;padding:8px 10px;text-align:left;font-weight:600\">Ingredient</th><th style=\"border:1px solid #d5d5d5;background:#f4f6f8;padding:8px 10px;text-align:left;font-weight:600\">Amount for 1 kg of beef short ribs</th></tr></thead><tbody><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Soy sauce</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">4 tablespoons</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Pear juice (or grated Asian pear)</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">4 tablespoons</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Sugar</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">2 tablespoons</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Minced green onion</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">2 tablespoons</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Minced garlic</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">1 tablespoon</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Sesame oil</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">1 tablespoon</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Toasted sesame seeds, crushed</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">1 tablespoon</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Ground black pepper</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">A pinch</td></tr></tbody></table>\n<p>For the pot, also prepare 5 cups of water for parboiling, 2 cups of reserved beef broth, 250 g of radish, 100 g of carrot, 6 dried shiitake mushrooms, 5 chestnuts and 3 jujubes.</p>\n<p>Recipes vary by family. Maangchi's version for 2 pounds of ribs uses about one-third cup of soy sauce, half a cup of mirim and a quarter cup of sugar. Korean Bapsang uses half a cup of soy sauce, two tablespoons of sugar, two tablespoons of honey, a quarter cup of rice wine and half a grated Asian pear. If you do not have pear juice, grated pear or a little water works. Taste the sauce before it goes into the pot, since soy sauces differ in saltiness.</p>\n<h2>Step by step</h2>\n<ol>\n<li>Soak the ribs. Rinse 1 kg of bone-in beef short ribs and soak them in cold water for 30 minutes to 1 hour, changing the water once or twice to draw out blood.</li>\n<li>Parboil and skim. Put the ribs in a pot with 5 cups of water and bring to a boil. Cook for 10 to 30 minutes while skimming off the foam; the Korean Food Promotion Institute boils the ribs for 30 minutes, while Korean Bapsang uses about 10. Remove the ribs, strain the broth, let it cool and skim off the fat. Reserve 2 cups of broth.</li>\n<li>Score and season. Trim excess fat from the ribs and score the meat diagonally. Mix all the sauce ingredients together.</li>\n<li>Braise. Return the ribs to the pot, pour in two-thirds of the sauce and 2 cups of the reserved broth, and bring to a boil. Lower the heat and simmer for about 40 minutes.</li>\n<li>Add the vegetables. Cut the radish and carrot into large chunks and parboil them for about 10 minutes. Add them to the pot with the soaked shiitake mushrooms, chestnuts and jujubes, then pour in the rest of the sauce. Simmer for another 15 minutes.</li>\n<li>Finish. Remove the lid and spoon the sauce over the meat for a few minutes until it thickens and glazes the ribs. Poke the meat with a wooden skewer: if it slides in easily, the ribs are done.</li>\n</ol>\n<p>The total cooking time is around 1 hour 20 minutes to 1 hour 30 minutes, plus 30 minutes of soaking, so plan for about two hours from start to table.</p>\n<h2>Tips for a better galbijjim</h2>\n<ul>\n<li>Skim the fat. The Korean Food Promotion Institute recommends letting the boiled ribs cool and removing the fat before cooking them in the sauce, which keeps the dish from feeling overly greasy.</li>\n<li>Keep the heat gentle. A hard boil can make the meat tough. A medium-low simmer tenderizes the ribs without breaking them apart.</li>\n<li>Add water in small amounts if the pot runs dry. Thicker short ribs take longer and may need an extra 15 to 30 minutes.</li>\n<li>Make it a day ahead if you are serving guests. Cool the finished dish and skim the fat that rises, then reheat it gently; the flavor deepens overnight.</li>\n<li>Adjust sweetness and salt at the end. The sauce reduces and gets saltier as it thickens, so taste before adding more soy sauce.</li>\n</ul>\n<div style=\"text-align:center\"><img src=\"https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b10-2.jpg\" alt=\"Bowl of galbijjim garnished with jujubes and pine nuts on a Korean holiday table\" width=\"1200\" height=\"675\" style=\"max-width:96vw;height:auto\"/></div>\n<p>AI-assisted image of a fictional holiday table; not a real restaurant or product.</p>\n<h2>Checklist</h2>\n<ul>\n<li>[ ] Soaked the ribs in cold water for 30 minutes</li>\n<li>[ ] Parboiled the ribs and skimmed off the foam</li>\n<li>[ ] Let the broth cool and skimmed off the fat</li>\n<li>[ ] Mixed the sauce at 4 spoons soy sauce, 4 spoons pear juice, 2 spoons sugar per kg</li>\n<li>[ ] Simmered gently until a skewer slides in easily</li>\n<li>[ ] Added the vegetables in the last 15 minutes</li>\n<li>[ ] Reduced the sauce uncovered at the end</li>\n</ul>\n<h3>Q. Can I make galbijjim with pork ribs or other cuts?</h3>\n<p>Yes. The Korean Food Promotion Institute says beef shanks, brisket or oxtail can be used instead of ribs, and the Korea Tourism Organization notes that galbijjim can be made with beef or pork ribs. Cooking time will differ with the cut, so check the meat with a skewer rather than relying only on the clock.</p>\n<h3>Q. How long does galbijjim take to make?</h3>\n<p>Plan for about two hours. That includes 30 minutes of soaking, 10 to 30 minutes of parboiling, 40 minutes of braising and another 15 minutes after the vegetables go in. Thicker ribs need more time, so start early if you are cooking for a holiday meal.</p>\n<h3>Q. How do I fix galbijjim that is too salty or too tough?</h3>\n<p>If it is too salty, add a little water or unsalted broth and serve the sauce on the side rather than reducing it further. If the meat is tough, add about a cup of water and simmer for another 15 to 30 minutes, then check again with a skewer.</p>\n<h2>Related posts</h2>\n<ul>\n<li><a href=\"https://k-food-home-cooking.blogspot.com/2026/12/tteokguk-korean-rice-cake-soup-for-new.html\">Tteokguk: Korean Rice Cake Soup for New Year, Broth and Timing</a></li>\n<li><a href=\"https://k-food-home-cooking.blogspot.com/2026/12/bulgogi-at-home-marinade-ratio-and.html\">Bulgogi at Home: Marinade Ratio and the Right Cut of Beef</a></li>\n</ul>\n<h2>Sources</h2>\n<ul>\n<li><a href=\"https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=231916\">VisitKorea: 6 Signature Foods Made for Traditional Korean Holidays</a></li>\n<li><a href=\"https://www.koreaherald.com/article/10596022\">Korea Herald and Korean Food Promotion Institute: Galbijjim, Korean braised short ribs</a></li>\n<li><a href=\"https://rki.kbs.co.kr/service/contents_view.htm?board_code=korean_cook&amp;board_seq=337340&amp;id=&amp;lang=e&amp;menu_cate=lifestyle&amp;page=0\">KBS World: Soegalbi-jjim (braised beef ribs)</a></li>\n<li><a href=\"https://folkency.nfm.go.kr/en/topic/detail/7307\">Encyclopedia of Korean Folk Culture: Galbijjim</a></li>\n<li><a href=\"https://www.koreanbapsang.com/galbijjim-korean-braised-beef-short/\">Korean Bapsang: Galbijjim (Braised Beef Short Ribs)</a></li>\n</ul>\n<p>This is general cooking information. Beef, soy sauce and other ingredients can affect allergies and sodium intake, so adjust the recipe for your own dietary needs and follow food safety guidance when handling raw meat.</p>\n<p>Last updated: 2026-12-29</p>\n<p>Privacy Policy: <a href=\"https://k-food-home-cooking.blogspot.com/p/privacy-policy.html\">Privacy Policy</a></p>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Can I make galbijjim with pork ribs or other cuts?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. The Korean Food Promotion Institute says beef shanks, brisket or oxtail can be used instead of ribs, and the Korea Tourism Organization notes that galbijjim can be made with beef or pork ribs. Cooking time will differ with the cut, so check the meat with a skewer rather than relying only on the clock.\"}},{\"@type\":\"Question\",\"name\":\"How long does galbijjim take to make?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Plan for about two hours. That includes 30 minutes of soaking, 10 to 30 minutes of parboiling, 40 minutes of braising and another 15 minutes after the vegetables go in. Thicker ribs need more time, so start early if you are cooking for a holiday meal.\"}},{\"@type\":\"Question\",\"name\":\"How do I fix galbijjim that is too salty or too tough?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"If it is too salty, add a little water or unsalted broth and serve the sauce on the side rather than reducing it further. If the meat is tough, add about a cup of water and simmer for another 15 to 30 minutes, then check again with a skewer.\"}}]}</script>",
+  "publish_md_sha256": "c1620b78c6a86466b91b862dd36a6023be8dd187b49aa0e84923a3c23320d02c"
+}

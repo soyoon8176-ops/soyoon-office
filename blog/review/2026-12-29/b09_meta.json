@@ -1,0 +1,126 @@
+{
+  "id": "2026-12-29-blogger-b09",
+  "batch": "B",
+  "slot_kst": "12:00",
+  "publish_at_kst": "2026-12-29T12:00:00+09:00",
+  "blog_id": "5643111973571669124",
+  "blog_name": "Korea Travel & Local Tips",
+  "blog_url": "https://korea-travel-local-tips.blogspot.com",
+  "lang": "en",
+  "title": "First Sunrise of 2027 in Korea: Times, Best Spots and How to Plan",
+  "slug": "first-sunrise-2027-korea-times-spots",
+  "search_description": "First sunrise of 2027 in Korea: 7:31 a.m. at Ganjeolgot in Ulsan and 7:39 a.m. at Jeongdongjin. Check times, festivals and the Homigot cancellation.",
+  "search_description_chars": 148,
+  "labels": [
+    "Korea Travel",
+    "First Sunrise 2027",
+    "New Year Korea"
+  ],
+  "images": [
+    {
+      "file": "b09-1.jpg",
+      "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-1.jpg",
+      "alt": "Crowd in winter coats watching the sun rise over the East Sea from a Korean cape",
+      "width": 1200,
+      "height": 675,
+      "bytes": 192275,
+      "sha256": "c6cebf36ca05f31c4fb5862cf39534b1f31c7fe587a3d9be30d3ad4288377a27"
+    },
+    {
+      "file": "b09-2.jpg",
+      "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-2.jpg",
+      "alt": "People in winter coats watching the first sunrise of the new year over the sea from a Korean beach",
+      "width": 1200,
+      "height": 675,
+      "bytes": 186308,
+      "sha256": "c1448617a90391a1575518c0b3c3731fbd102025ecfaff8f310d9ffc0c86f030"
+    }
+  ],
+  "evidence": {
+    "type": "public_search_official",
+    "details": {
+      "id": "09",
+      "blog": "Korea Travel & Local Tips",
+      "topic": "First Sunrise of 2027 in Korea: Times, Best Spots and How to Plan",
+      "sources": [
+        {
+          "name": "KASI: 2026-12-31 sunset and 2027-01-01 sunrise announcement",
+          "url": "https://astro.kasi.re.kr/kor/pageView/6460",
+          "published": "2026-12-28",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Dokdo 7:26 a.m.; mainland first at Ganjeolgot and Bangeojin 7:31 a.m."
+        },
+        {
+          "name": "KASI Cosmos Hub: sunrise and sunset lookup",
+          "url": "https://astro.kasi.re.kr/kor/life/pageView/6",
+          "checked": "2026-12-29",
+          "http": 200
+        },
+        {
+          "name": "VisitKorea: Ganjeolgot Sunrise Festival",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88928",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "2026-12-31 ~ 2027-01-01, Ulju-gun, Ulsan, free."
+        },
+        {
+          "name": "MCST: Ganjeolgot Sunrise",
+          "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=-1&pSeq=13574",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "18:00~08:00, free, drone show."
+        },
+        {
+          "name": "VisitKorea: Jumunjin Sunrise and Goblin Fireworks Festival",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=89955",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Gangneung three venues, 21:00-00:30 / 07:00-08:00, free."
+        },
+        {
+          "name": "MCST: Gangneung New Year event",
+          "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=5&pSeq=13573",
+          "checked": "2026-12-29",
+          "http": 200
+        },
+        {
+          "name": "VisitKorea: 2027 Jeongdongjin sunrise guide",
+          "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=30cfc5ef-2ce4-40f7-8d17-b5ea3e690225",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Jeongdongjin sunrise 07:39; elementary school temporary parking from 18:00 Dec 31."
+        },
+        {
+          "name": "Pohang City: 29th Homigot Sunrise Festival cancellation and traffic control notice",
+          "url": "https://www.pohang.go.kr/portal/board/post/view.do?bcIdx=100&idx=1022827&mid=0201010000",
+          "published": "2026-12-28",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Festival canceled; traffic control 2026-12-31 14:00 ~ 2027-01-01 10:00; no temporary farmland parking."
+        },
+        {
+          "name": "Chosun Biz: Pohang cancels Homigot sunrise festival over severe weather forecast",
+          "url": "https://biz.chosun.com/en/en-society/2026/12/28/7RQD7QEYHNEFJHTPEEBB7X62BQ/",
+          "published": "2026-12-28",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "All official programs, fireworks, tteokguk and shuttle buses canceled."
+        }
+      ],
+      "public_search_note": "공개 웹 검색(2026-12-29): 'first sunrise 2027 Korea', 'Ganjeolgot sunrise festival 2027', 'Jeongdongjin sunrise 2027', 'Homigot sunrise festival canceled' — KASI 12/28 발표, 포항시 12/28 취소 공지, 강릉·울주 축제 공지가 모두 12/28~29 최신 상태. New Year 시즌 수요 근거(공식 발표·시즌 행사). 절대 검색량 수치 생성 0."
+    }
+  },
+  "fingerprint": "f57a1cf70ea9c50cab31",
+  "html_sha256": "efdfeef8f22414a41cb9a74e2e99020904598542c281e672e11bc1d549c856a5",
+  "body_plain_chars": 6282,
+  "word_count": 1260,
+  "status": "review_pending",
+  "approval": null,
+  "revision": 1,
+  "publish_blocked": true,
+  "note": "Blogger API 발행 금지 — 마야 검수 PASS 후 발행. 2026-12-29 배치 B(07~11), 이미지 2장/편 1200x675, AI 고지 하단 캡션 1회.",
+  "publish_md": "b09_publish.md",
+  "html": "<p>Korea's first sunrise of 2027 is at 7:26 a.m. at Dokdo and 7:31 a.m. at Ganjeolgot.</p>\n<p>The Korea Astronomy and Space Science Institute (KASI) released the sunset times for December 31, 2026, and the sunrise times for January 1, 2027, on December 28. Dokdo is first by five minutes; on the mainland, Ganjeolgot and Bangeojin in Ulsan are the earliest. The times are calculated at sea level, so a hill or a mountain summit sees the sun a little earlier. If you are planning a New Year morning on the east coast, check the local festival status first: Pohang canceled its Homigot festival on December 28 because of the severe weather forecast.</p>\n<div style=\"text-align:center\"><img src=\"https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-1.jpg\" alt=\"Crowd in winter coats watching the sun rise over the East Sea from a Korean cape\" width=\"1200\" height=\"675\" style=\"max-width:96vw;height:auto\"/></div>\n<p>Watching the first sunrise from a Korean east coast cape (fictional scene).</p>\n<h2>2027 first sunrise times in Korea</h2>\n<table style=\"border-collapse:collapse;width:100%;margin:14px 0;font-size:15px\"><thead><tr><th style=\"border:1px solid #d5d5d5;background:#f4f6f8;padding:8px 10px;text-align:left;font-weight:600\">Place</th><th style=\"border:1px solid #d5d5d5;background:#f4f6f8;padding:8px 10px;text-align:left;font-weight:600\">Sunrise on January 1, 2027</th><th style=\"border:1px solid #d5d5d5;background:#f4f6f8;padding:8px 10px;text-align:left;font-weight:600\">Notes</th></tr></thead><tbody><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Dokdo</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:26 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">First sunrise in Korea</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Ganjeolgot, Ulsan</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:31 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Earliest on the mainland; free overnight festival</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Bangeojin, Ulsan</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:31 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Same minute as Ganjeolgot</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Homigot, Pohang</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:32 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Festival canceled; traffic control remains</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Haeundae, Busan</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:32 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">City beach</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Goraebul Beach, Yeongdeok</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:34 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">East coast beach</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Seongsan Ilchulbong, Jeju</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:36 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Eastern tip of Jeju</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Chuam, Donghae</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:38 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">East coast</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Jeongdongjin, Gangneung</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:39 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Free festival at the beach</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Gyeongpodae, Gangneung</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:40 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Part of the Gangneung event</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Seoul</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:47 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">City sunrise</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">Incheon</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">7:48 a.m.</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">West coast city</td></tr></tbody></table>\n<p>KASI calculates the times for an altitude of 0 meters. At 100 meters above sea level the sun appears about two minutes earlier, so a higher viewpoint moves the time forward. Clouds near the horizon can also delay the moment you actually see the sun.</p>\n<h2>Ganjeolgot, Ulsan: earliest on the mainland</h2>\n<p>Ganjeolgot Cape in Ulju-gun, Ulsan, is where the new year reaches the Korean mainland first. The 2027 Ganjeolgot Sunrise Festival runs from 6 p.m. on December 31 to 8 a.m. on January 1, according to the Ministry of Culture, Sports and Tourism and the Korea Tourism Organization listing. Admission is free, and the program includes a large drone show over the night sky and a range of performances through the night.</p>\n<p>Because this is the mainland's first sunrise, crowds build through the night. Plan to arrive well before 7:31 a.m. and check the Ulju County notice for the year's traffic plan and shuttle bus details before you leave.</p>\n<h2>Jeongdongjin and Gangneung: three venues, one free event</h2>\n<p>Gangneung is running a New Year event at three places: Jumunjin Goblin Breakwater, Gyeongpo Beach and Jeongdongjin Sandglass Park. The event runs from 9 p.m. to 12:30 a.m. on December 31, with a sunrise program from 7 a.m. to 8 a.m. on January 1. Admission is free.</p>\n<ul>\n<li>Jumunjin: drones and lights create goblin fire over the dark sea, followed by about 20 minutes of fireworks after the midnight countdown.</li>\n<li>Gyeongpo Beach: an illuminated photo zone and a wish tree.</li>\n<li>Jeongdongjin: the turning of the giant hourglass at midnight and a sunrise program beside the beach. The January 1 sunrise at Jeongdongjin is expected at 7:39 a.m.</li>\n</ul>\n<p>Jeongdongjin Station sits right next to the beach, so the train is a practical way to arrive. Roads around the beach get crowded near sunrise. Gangneung's tourism information says the Jeongdong Elementary School playground opens as a temporary parking lot from 6 p.m. on December 31, and the hourglass park and beach area also have parking lots that fill quickly.</p>\n<h2>Homigot, Pohang: festival canceled for 2027</h2>\n<p>Pohang City canceled the 29th Homigot Korean Sunrise Festival on December 28, citing strong winds, cold weather and high waves in the forecast. All official programs, including the New Year's Eve stage, midnight fireworks, rice-cake soup and shuttle buses, are canceled.</p>\n<p>Traffic control around Homigot will still run from 2 p.m. on December 31 to 10 a.m. on January 1 on three road sections. The city also said temporary farmland parking is not available this year and there will be no shuttle from Guryongpo. If you still plan to watch the 7:32 a.m. sunrise there, expect serious crowding, no event facilities and restricted access to breakwaters and rocky shores. Check the Pohang City notice before traveling.</p>\n<h2>Other spots and city options</h2>\n<p>Seongsan Ilchulbong on Jeju sees the sun at 7:36 a.m., and Haeundae Beach in Busan at 7:32 a.m. Both are popular, so arrive early and follow local crowd control. If you are staying in Seoul, sunrise is at 7:47 a.m. You can ring in the new year at Bosingak on New Year's Eve and then find an open view to the east for the morning.</p>\n<h2>How to plan the trip</h2>\n<ol>\n<li>Confirm the sunrise time for your exact spot and check the forecast and weather warnings one to two days ahead. The Korea Meteorological Administration's short-term forecast page updates regularly.</li>\n<li>Check whether the local festival is still on. Pohang's cancellation shows how quickly a forecast can change an event.</li>\n<li>Decide how you will arrive. For Jeongdongjin, the train station is steps from the beach; for Ganjeolgot, check shuttle and road control notices.</li>\n<li>Leave extra time for traffic and parking, and expect to walk in the dark.</li>\n<li>Dress for wind chill. Forecasts for the east coast call for strong gusts and temperatures below freezing on New Year's morning, so wear layers, gloves, a hat and warm shoes.</li>\n<li>Arrive at least 30 minutes before the published time. The sky begins to brighten well before sunrise, and the best viewing spots fill early.</li>\n</ol>\n<div style=\"text-align:center\"><img src=\"https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-2.jpg\" alt=\"People in winter coats watching the first sunrise of the new year over the sea from a Korean beach\" width=\"1200\" height=\"675\" style=\"max-width:96vw;height:auto\"/></div>\n<p>AI-assisted image of a fictional beach scene; not a real event or location.</p>\n<h2>Checklist</h2>\n<ul>\n<li>[ ] Checked the sunrise time for my exact spot</li>\n<li>[ ] Checked the forecast and weather warnings</li>\n<li>[ ] Confirmed the festival status and road closures</li>\n<li>[ ] Planned parking, a shuttle or public transit</li>\n<li>[ ] Packed a warm coat, gloves and a hat</li>\n<li>[ ] Planned to arrive at least 30 minutes early</li>\n</ul>\n<h3>Q. Where can I see the first sunrise in Korea on January 1, 2027?</h3>\n<p>Dokdo sees the first sun at 7:26 a.m. On the mainland, Ganjeolgot and Bangeojin in Ulsan are first at 7:31 a.m., followed by Homigot in Pohang and Haeundae in Busan at 7:32 a.m. and Jeongdongjin in Gangneung at 7:39 a.m.</p>\n<h3>Q. Is the Homigot Sunrise Festival canceled for 2027?</h3>\n<p>Yes. Pohang City canceled the 29th Homigot Korean Sunrise Festival on December 28, 2026, because of the severe weather forecast. The festival programs, fireworks and shuttle buses are canceled, but traffic control around Homigot remains in place from 2 p.m. on December 31 to 10 a.m. on January 1.</p>\n<h3>Q. Do I need tickets for Ganjeolgot or Jeongdongjin?</h3>\n<p>No. Both the Ganjeolgot Sunrise Festival in Ulsan and the Gangneung New Year event are free to attend. You only need to plan for travel, parking and crowds.</p>\n<h2>Related posts</h2>\n<ul>\n<li><a href=\"https://korea-travel-local-tips.blogspot.com/2026/12/new-years-eve-in-seoul-bosingak-bell.html\">New Year's Eve in Seoul: Bosingak Bell, Crowds and Getting Home After Midnight</a></li>\n<li><a href=\"https://korea-travel-local-tips.blogspot.com/2026/12/incheon-airport-to-seoul-arex-bus-and.html\">Incheon Airport to Seoul: AREX, Bus and Taxi Costs Compared</a></li>\n</ul>\n<h2>Sources</h2>\n<ul>\n<li><a href=\"https://astro.kasi.re.kr/kor/pageView/6460\">KASI: 2026년 12월 31일 일몰 및 2027년 1월 1일 일출시각 발표</a></li>\n<li><a href=\"https://astro.kasi.re.kr/kor/life/pageView/6\">KASI Cosmos Hub: sunrise and sunset times</a></li>\n<li><a href=\"https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88928\">VisitKorea: Ganjeolgot Sunrise Festival</a></li>\n<li><a href=\"https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=-1&amp;pSeq=13574\">Ministry of Culture, Sports and Tourism: Ganjeolgot Sunrise</a></li>\n<li><a href=\"https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=89955\">VisitKorea: Jumunjin Sunrise and Goblin Fireworks Festival</a></li>\n<li><a href=\"https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=5&amp;pSeq=13573\">Ministry of Culture, Sports and Tourism: Gangneung New Year event</a></li>\n<li><a href=\"https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=30cfc5ef-2ce4-40f7-8d17-b5ea3e690225\">VisitKorea: 2027 정동진 해돋이 명소 총정리</a></li>\n<li><a href=\"https://www.pohang.go.kr/portal/board/post/view.do?bcIdx=100&amp;idx=1022827&amp;mid=0201010000\">Pohang City: 29th Homigot Sunrise Festival cancellation and traffic control</a></li>\n<li><a href=\"https://biz.chosun.com/en/en-society/2026/12/28/7RQD7QEYHNEFJHTPEEBB7X62BQ/\">Chosun Biz: Pohang cancels Homigot sunrise festival over severe weather forecast</a></li>\n<li><a href=\"https://www.weather.go.kr/w/weather/forecast/short-term.do\">Korea Meteorological Administration: short-term forecast</a></li>\n</ul>\n<p>This is general travel information based on public notices as of December 29, 2026. Festival schedules, traffic control and weather can change, so check the official notices before you travel.</p>\n<p>Last updated: 2026-12-29</p>\n<p>Privacy Policy: <a href=\"https://korea-travel-local-tips.blogspot.com/p/privacy-policy.html\">Privacy Policy</a></p>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Where can I see the first sunrise in Korea on January 1, 2027?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Dokdo sees the first sun at 7:26 a.m. On the mainland, Ganjeolgot and Bangeojin in Ulsan are first at 7:31 a.m., followed by Homigot in Pohang and Haeundae in Busan at 7:32 a.m. and Jeongdongjin in Gangneung at 7:39 a.m.\"}},{\"@type\":\"Question\",\"name\":\"Is the Homigot Sunrise Festival canceled for 2027?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yes. Pohang City canceled the 29th Homigot Korean Sunrise Festival on December 28, 2026, because of the severe weather forecast. The festival programs, fireworks and shuttle buses are canceled, but traffic control around Homigot remains in place from 2 p.m. on December 31 to 10 a.m. on January 1.\"}},{\"@type\":\"Question\",\"name\":\"Do I need tickets for Ganjeolgot or Jeongdongjin?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"No. Both the Ganjeolgot Sunrise Festival in Ulsan and the Gangneung New Year event are free to attend. You only need to plan for travel, parking and crowds.\"}}]}</script>",
+  "publish_md_sha256": "03a36f2c7504d70551cbef6ee999e8fb93e34abf90561f4861efbbf3ecd21ae7"
+}

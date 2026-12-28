@@ -1,0 +1,575 @@
+{
+  "schema": "datalab-keyword-trend/1",
+  "date": "2026-12-29",
+  "batch": "B (07~11)",
+  "source": {
+    "service": "네이버 DataLab 검색어트렌드(키워드 트렌드) 공개 2단계 경로",
+    "step1": "POST https://datalab.naver.com/qcHash.naver",
+    "step2": "GET https://datalab.naver.com/qcExcel.naver?hashKey={hashKey}",
+    "auth": "비로그인 · 쿠키 유지 · Chrome User-Agent · 키/토큰 불필요",
+    "range": "2026-12-15 ~ 2026-12-27 (13일, 일간)",
+    "note": "지수는 각 호출 안에서 최댓값=100으로 정규화한 상대지수다. 절대 검색량이 아니며 서로 다른 호출의 숫자를 직접 비교할 수 없다.",
+    "call_note": "DataLab qcHash는 호출당 검색어 그룹 5개 상한(10개 그룹 1회 시도 → INVALID_PARAMS). 그래서 07 후보 5개 1회 + 11 후보 5개 1회, 최소 2회 호출로 비교했고 추가 호출 없음."
+  },
+  "calls": [
+    {
+      "tag": "07_자동차 후보 5개",
+      "hashKey": "N_da5ff31c6ccb6b09b91522a7b9beed99",
+      "result_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_da5ff31c6ccb6b09b91522a7b9beed99",
+      "file": "datalab-07.xlsx",
+      "max_in_call": 100.0,
+      "groups": [
+        {
+          "id": "07a",
+          "group_name": "07a_자동차 정기검사",
+          "keywords": [
+            "자동차 정기검사",
+            "정기검사 유효기간"
+          ],
+          "summary": {
+            "days": 13,
+            "mean": 20.49,
+            "max": {
+              "date": "2026-12-21",
+              "value": 29.16
+            },
+            "min": {
+              "date": "2026-12-25",
+              "value": 9.77
+            },
+            "nonzero_days": 13,
+            "series_12_15_to_12_27": {
+              "12-15": 26.51,
+              "12-16": 24.95,
+              "12-17": 25.65,
+              "12-18": 23.71,
+              "12-19": 15.14,
+              "12-20": 13.0,
+              "12-21": 29.16,
+              "12-22": 28.42,
+              "12-23": 23.04,
+              "12-24": 20.98,
+              "12-25": 9.77,
+              "12-26": 13.23,
+              "12-27": 12.77
+            }
+          }
+        },
+        {
+          "id": "07b",
+          "group_name": "07b_타이어 교체",
+          "keywords": [
+            "타이어 교체 시기",
+            "타이어 마모 한계"
+          ],
+          "summary": {
+            "days": 13,
+            "mean": 5.1,
+            "max": {
+              "date": "2026-12-18",
+              "value": 6.5
+            },
+            "min": {
+              "date": "2026-12-25",
+              "value": 3.89
+            },
+            "nonzero_days": 13,
+            "series_12_15_to_12_27": {
+              "12-15": 5.76,
+              "12-16": 4.9,
+              "12-17": 4.79,
+              "12-18": 6.5,
+              "12-19": 4.55,
+              "12-20": 4.28,
+              "12-21": 5.57,
+              "12-22": 5.41,
+              "12-23": 4.83,
+              "12-24": 4.28,
+              "12-25": 3.89,
+              "12-26": 5.49,
+              "12-27": 5.99
+            }
+          }
+        },
+        {
+          "id": "07c",
+          "group_name": "07c_브레이크 패드",
+          "keywords": [
+            "브레이크 패드 교체 시기",
+            "브레이크 패드 소음"
+          ],
+          "summary": {
+            "days": 13,
+            "mean": 8.37,
+            "max": {
+              "date": "2026-12-17",
+              "value": 11.05
+            },
+            "min": {
+              "date": "2026-12-25",
+              "value": 5.41
+            },
+            "nonzero_days": 13,
+            "series_12_15_to_12_27": {
+              "12-15": 7.36,
+              "12-16": 8.06,
+              "12-17": 11.05,
+              "12-18": 9.69,
+              "12-19": 6.85,
+              "12-20": 5.49,
+              "12-21": 11.02,
+              "12-22": 10.28,
+              "12-23": 9.61,
+              "12-24": 8.41,
+              "12-25": 5.41,
+              "12-26": 8.33,
+              "12-27": 7.2
+            }
+          }
+        },
+        {
+          "id": "07d",
+          "group_name": "07d_자동차세 연납",
+          "keywords": [
+            "자동차세 연납",
+            "자동차세 연납 할인"
+          ],
+          "summary": {
+            "days": 13,
+            "mean": 69.2,
+            "max": {
+              "date": "2026-12-17",
+              "value": 100.0
+            },
+            "min": {
+              "date": "2026-12-19",
+              "value": 46.94
+            },
+            "nonzero_days": 13,
+            "series_12_15_to_12_27": {
+              "12-15": 64.54,
+              "12-16": 86.34,
+              "12-17": 100.0,
+              "12-18": 77.7,
+              "12-19": 46.94,
+              "12-20": 47.96,
+              "12-21": 81.74,
+              "12-22": 77.03,
+              "12-23": 71.47,
+              "12-24": 78.2,
+              "12-25": 49.75,
+              "12-26": 52.94,
+              "12-27": 64.97
+            }
+          }
+        },
+        {
+          "id": "07e",
+          "group_name": "07e_와이퍼 교체",
+          "keywords": [
+            "와이퍼 교체 시기",
+            "자동차 와이퍼"
+          ],
+          "summary": {
+            "days": 13,
+            "mean": 19.56,
+            "max": {
+              "date": "2026-12-16",
+              "value": 43.79
+            },
+            "min": {
+              "date": "2026-12-19",
+              "value": 12.77
+            },
+            "nonzero_days": 13,
+            "series_12_15_to_12_27": {
+              "12-15": 25.18,
+              "12-16": 43.79,
+              "12-17": 30.28,
+              "12-18": 18.02,
+              "12-19": 12.77,
+              "12-20": 18.1,
+              "12-21": 18.26,
+              "12-22": 14.79,
+              "12-23": 13.94,
+              "12-24": 14.29,
+              "12-25": 13.35,
+              "12-26": 13.16,
+              "12-27": 18.33
+            }
+          }
+        }
+      ]
+    },
+    {
+      "tag": "11_건강습관 후보 5개",
+      "hashKey": "N_95aa5c4539b7d43c9851db1983c78cd2",
+      "result_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_95aa5c4539b7d43c9851db1983c78cd2",
+      "file": "datalab-11.xlsx",
+      "max_in_call": 100.0,
+      "groups": [
+        {
+          "id": "11a",
+          "group_name": "11a_새해 금연",
+          "keywords": [
+            "새해 금연",
+            "금연 방법"
+          ],
+          "summary": {
+            "days": 13,
+            "mean": 7.01,
+            "max": {
+              "date": "2026-12-24",
+              "value": 9.69
+            },
+            "min": {
+              "date": "2026-12-15",
+              "value": 4.85
+            },
+            "nonzero_days": 13,
+            "series_12_15_to_12_27": {
+              "12-15": 4.85,
+              "12-16": 7.05,
+              "12-17": 6.61,
+              "12-18": 6.61,
+              "12-19": 9.25,
+              "12-20": 4.85,
+              "12-21": 8.81,
+              "12-22": 7.49,
+              "12-23": 4.85,
+              "12-24": 9.69,
+              "12-25": 4.85,
+              "12-26": 7.93,
+              "12-27": 8.37
+            }
+          }
+        },
+        {
+          "id": "11b",
+          "group_name": "11b_겨울 환기",
+          "keywords": [
+            "겨울 실내 환기",
+            "실내 환기 시간"
+          ],
+          "summary": {
+            "days": 13,
+            "mean": 0.58,
+            "max": {
+              "date": "2026-12-21",
+              "value": 3.08
+            },
+            "min": {
+              "date": "2026-12-15",
+              "value": 0.0
+            },
+            "nonzero_days": 3,
+            "series_12_15_to_12_27": {
+              "12-15": 0.0,
+              "12-16": 0.0,
+              "12-17": 2.2,
+              "12-18": 2.2,
+              "12-19": 0.0,
+              "12-20": 0.0,
+              "12-21": 3.08,
+              "12-22": 0.0,
+              "12-23": 0.0,
+              "12-24": 0.0,
+              "12-25": 0.0,
+              "12-26": 0.0,
+              "12-27": 0.0
+            }
+          }
+        },
+        {
+          "id": "11c",
+          "group_name": "11c_거북목 스트레칭",
+          "keywords": [
+            "거북목 스트레칭",
+            "거북목 교정 운동"
+          ],
+          "summary": {
+            "days": 13,
+            "mean": 80.24,
+            "max": {
+              "date": "2026-12-23",
+              "value": 100.0
+            },
+            "min": {
+              "date": "2026-12-26",
+              "value": 59.03
+            },
+            "nonzero_days": 13,
+            "series_12_15_to_12_27": {
+              "12-15": 88.99,
+              "12-16": 89.43,
+              "12-17": 93.39,
+              "12-18": 82.38,
+              "12-19": 76.65,
+              "12-20": 74.89,
+              "12-21": 89.87,
+              "12-22": 90.31,
+              "12-23": 100.0,
+              "12-24": 63.0,
+              "12-25": 61.67,
+              "12-26": 59.03,
+              "12-27": 73.57
+            }
+          }
+        },
+        {
+          "id": "11d",
+          "group_name": "11d_수면 시간",
+          "keywords": [
+            "하루 수면 시간",
+            "적정 수면 시간"
+          ],
+          "summary": {
+            "days": 13,
+            "mean": 29.89,
+            "max": {
+              "date": "2026-12-15",
+              "value": 49.78
+            },
+            "min": {
+              "date": "2026-12-25",
+              "value": 11.89
+            },
+            "nonzero_days": 13,
+            "series_12_15_to_12_27": {
+              "12-15": 49.78,
+              "12-16": 42.73,
+              "12-17": 34.8,
+              "12-18": 29.52,
+              "12-19": 16.3,
+              "12-20": 31.28,
+              "12-21": 29.96,
+              "12-22": 31.72,
+              "12-23": 35.68,
+              "12-24": 27.31,
+              "12-25": 11.89,
+              "12-26": 17.18,
+              "12-27": 30.4
+            }
+          }
+        },
+        {
+          "id": "11e",
+          "group_name": "11e_아침 산책",
+          "keywords": [
+            "아침 산책",
+            "아침 햇빛"
+          ],
+          "summary": {
+            "days": 13,
+            "mean": 1.19,
+            "max": {
+              "date": "2026-12-18",
+              "value": 3.52
+            },
+            "min": {
+              "date": "2026-12-15",
+              "value": 0.0
+            },
+            "nonzero_days": 6,
+            "series_12_15_to_12_27": {
+              "12-15": 0.0,
+              "12-16": 0.0,
+              "12-17": 0.0,
+              "12-18": 3.52,
+              "12-19": 0.0,
+              "12-20": 0.0,
+              "12-21": 2.64,
+              "12-22": 2.2,
+              "12-23": 2.2,
+              "12-24": 0.0,
+              "12-25": 0.0,
+              "12-26": 2.64,
+              "12-27": 2.2
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "selection": {
+    "07": {
+      "chosen_group": "07e_와이퍼 교체",
+      "keywords": [
+        "와이퍼 교체 시기",
+        "자동차 와이퍼"
+      ],
+      "evidence": {
+        "mean_12_15_27": 19.56,
+        "peak": {
+          "date": "2026-12-16",
+          "value": 43.79
+        },
+        "nonzero_days": 13
+      },
+      "why": "미사용 후보 중 12/15~27 평균 1위(19.56, 12/16 43.79). 07a 자동차 정기검사(20.49)는 12/6 기발행, 07d 자동차세 연납(69.20)은 01 정부지원금·세금 블로그 12/4 기발행(세금 주제)이라 중복 제외. 07c 브레이크 패드 8.37·07b 타이어 교체 5.10(12/10 기발행)보다 높음.",
+      "article": "b07 자동차·차량 관리 (11:30 KST)"
+    },
+    "11": {
+      "chosen_group": "11c_거북목 스트레칭",
+      "keywords": [
+        "거북목 스트레칭",
+        "거북목 교정 운동"
+      ],
+      "evidence": {
+        "mean_12_15_27": 80.24,
+        "peak": {
+          "date": "2026-12-23",
+          "value": 100.0
+        },
+        "nonzero_days": 13
+      },
+      "why": "후보 5개 중 12/15~27 평균 1위(80.24, 12/23 100). 11d 수면 시간(29.89)은 최근 수면·수면 위생 글이 많아 주제 반복 위험, 11a 새해 금연 7.01·11e 아침 산책 1.19·11b 겨울 환기 0.58보다 수요 우위.",
+      "article": "b11 하루 건강 습관 (12:30 KST)"
+    }
+  },
+  "english_public_evidence": [
+    {
+      "id": "08",
+      "blog": "K-Beauty & Korean Hair",
+      "topic": "Korean Hair Care Routine Order: Shampoo, Treatment, Hair Oil and Scalp Tonic",
+      "sources": [
+        {
+          "name": "AAD: Tips for healthy hair",
+          "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Updated 8/12/24. Shampoo on scalp, conditioner on ends (fine/straight) or full length (dry/curly), wash frequency by hair type, gentle towel drying, wide-tooth comb, limit heat."
+        },
+        {
+          "name": "AAD: 10 hair care habits that can damage your hair",
+          "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/habits-that-damage-hair",
+          "checked": "2026-12-29",
+          "http": 200
+        },
+        {
+          "name": "Vogue: For Sleek Shine, Wash Your Hair the Korean Way",
+          "url": "https://www.vogue.com/article/for-sleek-shine-wash-your-hair-the-korean-way",
+          "published": "2026-10-28",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Scalp pretreatment optional; lukewarm water ~1 minute massage; treatment on mid-lengths/ends; leave-in scalp tonic; dry scalp completely."
+        }
+      ],
+      "public_search_note": "공개 웹 검색(2026-12-29): Korean hair care routine order, Korean hair wash routine, Korean hair care steps — AAD·Vogue 등 최신 공식·기사 자료가 2026-10에도 갱신되어 있어 상시 수요가 확인됨. 뉴스·공식 자료 날짜 기준 기록(절대 검색량 수치 생성 0)."
+    },
+    {
+      "id": "09",
+      "blog": "Korea Travel & Local Tips",
+      "topic": "First Sunrise of 2027 in Korea: Times, Best Spots and How to Plan",
+      "sources": [
+        {
+          "name": "KASI: 2026-12-31 sunset and 2027-01-01 sunrise announcement",
+          "url": "https://astro.kasi.re.kr/kor/pageView/6460",
+          "published": "2026-12-28",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Dokdo 7:26 a.m.; mainland first at Ganjeolgot and Bangeojin 7:31 a.m."
+        },
+        {
+          "name": "KASI Cosmos Hub: sunrise and sunset lookup",
+          "url": "https://astro.kasi.re.kr/kor/life/pageView/6",
+          "checked": "2026-12-29",
+          "http": 200
+        },
+        {
+          "name": "VisitKorea: Ganjeolgot Sunrise Festival",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88928",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "2026-12-31 ~ 2027-01-01, Ulju-gun, Ulsan, free."
+        },
+        {
+          "name": "MCST: Ganjeolgot Sunrise",
+          "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=-1&pSeq=13574",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "18:00~08:00, free, drone show."
+        },
+        {
+          "name": "VisitKorea: Jumunjin Sunrise and Goblin Fireworks Festival",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=89955",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Gangneung three venues, 21:00-00:30 / 07:00-08:00, free."
+        },
+        {
+          "name": "MCST: Gangneung New Year event",
+          "url": "https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=5&pSeq=13573",
+          "checked": "2026-12-29",
+          "http": 200
+        },
+        {
+          "name": "VisitKorea: 2027 Jeongdongjin sunrise guide",
+          "url": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=30cfc5ef-2ce4-40f7-8d17-b5ea3e690225",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Jeongdongjin sunrise 07:39; elementary school temporary parking from 18:00 Dec 31."
+        },
+        {
+          "name": "Pohang City: 29th Homigot Sunrise Festival cancellation and traffic control notice",
+          "url": "https://www.pohang.go.kr/portal/board/post/view.do?bcIdx=100&idx=1022827&mid=0201010000",
+          "published": "2026-12-28",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Festival canceled; traffic control 2026-12-31 14:00 ~ 2027-01-01 10:00; no temporary farmland parking."
+        },
+        {
+          "name": "Chosun Biz: Pohang cancels Homigot sunrise festival over severe weather forecast",
+          "url": "https://biz.chosun.com/en/en-society/2026/12/28/7RQD7QEYHNEFJHTPEEBB7X62BQ/",
+          "published": "2026-12-28",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "All official programs, fireworks, tteokguk and shuttle buses canceled."
+        }
+      ],
+      "public_search_note": "공개 웹 검색(2026-12-29): 'first sunrise 2027 Korea', 'Ganjeolgot sunrise festival 2027', 'Jeongdongjin sunrise 2027', 'Homigot sunrise festival canceled' — KASI 12/28 발표, 포항시 12/28 취소 공지, 강릉·울주 축제 공지가 모두 12/28~29 최신 상태. New Year 시즌 수요 근거(공식 발표·시즌 행사). 절대 검색량 수치 생성 0."
+    },
+    {
+      "id": "10",
+      "blog": "K-Food & Home Cooking",
+      "topic": "Galbijjim: Korean Braised Short Ribs for New Year, Sauce Ratio and Simmer Time",
+      "sources": [
+        {
+          "name": "VisitKorea: 6 Signature Foods Made for Traditional Korean Holidays",
+          "url": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=231916",
+          "published": "2025-09-15",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "Galbijjim as classic holiday dish with radish, carrot, chestnut, jujube; Daegu spicy jjimgalbi."
+        },
+        {
+          "name": "Korea Herald / Korean Food Promotion Institute: Galbijjim",
+          "url": "https://www.koreaherald.com/article/10596022",
+          "published": "2025-10-17",
+          "checked": "2026-12-29",
+          "http": 200,
+          "note": "1kg beef short ribs: soy sauce 4 tbsp, pear juice 4 tbsp, sugar 2 tbsp, green onion 2 tbsp, garlic 1 tbsp, sesame oil 1 tbsp, sesame seeds 1 tbsp; 5 cups water, 2 cups broth; 40 min + 15 min."
+        },
+        {
+          "name": "KBS World: Soegalbi-jjim",
+          "url": "https://rki.kbs.co.kr/service/contents_view.htm?board_code=korean_cook&board_seq=337340&id=&lang=e&menu_cate=lifestyle&page=0",
+          "checked": "2026-12-29",
+          "http": 200
+        },
+        {
+          "name": "Encyclopedia of Korean Folk Culture: Galbijjim",
+          "url": "https://folkency.nfm.go.kr/en/topic/detail/7307",
+          "checked": "2026-12-29",
+          "http": 200
+        },
+        {
+          "name": "Korean Bapsang: Galbijjim",
+          "url": "https://www.koreanbapsang.com/galbijjim-korean-braised-beef-short/",
+          "checked": "2026-12-29",
+          "http": 200
+        }
+      ],
+      "public_search_note": "공개 웹 검색(2026-12-29): 'galbijjim recipe', 'Korean New Year food galbijjim' — VisitKorea·KFP·KBS World 등 공식/공신력 있는 조리 자료가 모두 확인되고, VisitKorea가 한국 명절 대표 음식으로 갈비찜을 소개해 연말·새해 시즌 수요 근거 확보. 절대 검색량 수치 생성 0."
+    }
+  ]
+}
