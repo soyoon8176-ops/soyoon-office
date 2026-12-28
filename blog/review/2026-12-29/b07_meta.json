@@ -20,20 +20,20 @@
     {
       "file": "b07-1.jpg",
       "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b07-1.jpg",
-      "alt": "겨울 아침 성에 낀 앞유리 위로 와이퍼를 들어 올려 고무를 살피는 손",
+      "alt": "겨울 아침 성에 낀 앞유리에 제상 스프레이를 뿌리는 장갑 낀 손, 와이퍼는 유리에 내려진 채",
       "width": 1200,
       "height": 675,
-      "bytes": 233395,
-      "sha256": "489a8713fd8dc4038e909e1b5667d67ccbf170044f4e45c5b6db3ebd0b1d1857"
+      "bytes": 199945,
+      "sha256": "14b34db14907b5b9d1c27927262b64d0526900a0f734fd8c3a908823f2c0724a"
     },
     {
       "file": "b07-2.jpg",
       "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b07-2.jpg",
-      "alt": "새 와이퍼 블레이드를 와이퍼 암에 끼워 고정하는 손",
+      "alt": "와이퍼 암 아래 유리 위에 수건을 받쳐 둔 채 새 와이퍼 블레이드를 끼우는 손",
       "width": 1200,
       "height": 675,
-      "bytes": 157148,
-      "sha256": "af74ed4f433a869ea3c511d00df2d45b1b8d4ed2a9c18e5d40f8072dbe4d7c17"
+      "bytes": 192944,
+      "sha256": "63d855cfa37dd71eb91e19cf6731b9e99389054aab51954b272824b620711f08"
     }
   ],
   "evidence": {
@@ -77,20 +77,59 @@
     "official_sources": [
       "https://www.korea.kr/multi/visualNewsView.do?newsId=148879941",
       "https://www.korea.kr/multi/visualNewsView.do?newsId=148867202",
-      "https://ownersmanual.kia.com/full_webhelp/SP3/2026/ko_KR/topics/t00987.html"
+      "https://ownersmanual.kia.com/full_webhelp/SG2/2027/ko_KR/topics/t00909.html",
+      "https://ownersmanual.kia.com/full_webhelp/SG2/2027/ko_KR/topics/t00908.html",
+      "https://ownersmanual.kia.com/full_webhelp/SG2/2027/ko_KR/topics/t00910.html"
     ],
-    "dedupe": "최근 12/25 자동차 리콜·12/27 엔진오일 및 RSS 29편 제목 대조 와이퍼 주제 0편"
+    "dedupe": "최근 12/25 자동차 리콜·12/27 엔진오일 및 RSS 29편 제목 대조 와이퍼 주제 0편",
+    "datalab_xlsx": [
+      "datalab-batch-b-07.xlsx",
+      "datalab-batch-b-20261228-attempt.xlsx"
+    ],
+    "datalab_12_28": {
+      "available": false,
+      "value": 0,
+      "call_hashKey": "N_e7e07eadb52d08f972fda344497a56d9",
+      "note": "2026-12-29 08:36 KST 12/21~12/28 재조회에서 12/28=0 → 당일 집계 미반영(미수집)으로 보고 12/15~27 값 사용"
+    },
+    "datalab_latest_7d": {
+      "range": "2026-12-21~2026-12-27 (same 12/28 call, max=100 in call)",
+      "mean": 82.68,
+      "peak": {
+        "date": "2026-12-27",
+        "value": 100.0
+      }
+    },
+    "google_trends": {
+      "checked": "2026-12-29 08:39 KST",
+      "status": "미확인 (HTTP 429)"
+    },
+    "review_round": "v2 (2026-12-29 08:18:56 마야 지적 반영)"
   },
-  "fingerprint": "be97819aa05e8feb4a68",
-  "html_sha256": "edcde229ee9bc79c622bcb60c166800559c9374b139a1ffe2053528d7200c729",
-  "body_plain_chars": 2439,
-  "word_count": 830,
+  "fingerprint": "4e0c2cdd006b8e49dcbd",
+  "html_sha256": "f9f9c273f6b4b8b0bfef8df0d5bc51adcd69326bbc259a870d34730243af178c",
+  "body_plain_chars": 2846,
+  "word_count": 965,
   "status": "review_pending",
   "approval": null,
-  "revision": 1,
+  "revision": 2,
   "publish_blocked": true,
-  "note": "Blogger API 발행 금지 — 마야 검수 PASS 후 발행. 2026-12-29 배치 B(07~11), 이미지 2장/편 1200x675, AI 고지 하단 캡션 1회.",
+  "note": "Blogger API 발행 금지 — 마야 08:18:56 검수 지적 반영 v2, 검수 PASS 후 발행. 2026-12-29 배치 B(07~11), 이미지 2장/편 1200x675, 대표 5장 후킹 텍스트 오버레이 + 우하단 AI 배지, AI 고지 하단 캡션 1회.",
   "publish_md": "b07_publish.md",
-  "html": "<p>자동차 와이퍼는 국토교통부가 안내한 겨울철 차량관리 기준으로 1년에 한 번 교체하는 것이 기본이에요.</p>\n<p>다만 닦임이 나쁘거나 소음이 나면 주기와 상관없이 먼저 점검하고, 그래도 그대로면 교체하는 것이 순서예요.</p>\n<div style=\"text-align:center\"><img src=\"https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b07-1.jpg\" alt=\"겨울 아침 성에 낀 앞유리 위로 와이퍼를 들어 올려 고무를 살피는 손\" width=\"1200\" height=\"675\" style=\"max-width:96vw;height:auto\"/></div>\n<p>겨울 아침 앞유리에 낀 성에 옆에서 와이퍼를 점검하는 모습(가상 장면).</p>\n<h2>와이퍼 교체 시기, 어떤 기준으로 볼까요?</h2>\n<p>국토교통부가 정책브리핑에 올린 겨울철 차량관리 안내서는 자동차 와이퍼의 수명을 12개월 미만으로 보고, 1년 주기로 교체하라고 권해요. 와이퍼는 소모품으로, 각종 이물질과 매연이 묻으면 유리에 흠집을 내고 운전자의 시야를 방해할 수 있어요.</p>\n<p>기아자동차 사용설명서는 교체 개월 수를 정해 두지 않고 증상으로 판단하도록 안내해요. 깨끗한 물로 유리와 와이퍼 블레이드를 닦은 뒤에도 선이 남거나, 소음과 떨림이 있거나, 물기가 남거나, 일부가 유리에 닿지 않으면 정비 점검을 받으라고 적혀 있어요.</p>\n<p>두 안내는 서로 다른 말이 아니에요. 1년이 지났다면 한 번 점검하고, 그 전이라도 증상이 보이면 바로 확인하는 식으로 같이 쓰면 돼요.</p>\n<table style=\"border-collapse:collapse;width:100%;margin:14px 0;font-size:15px\"><thead><tr><th style=\"border:1px solid #d5d5d5;background:#f4f6f8;padding:8px 10px;text-align:left;font-weight:600\">확인 기준</th><th style=\"border:1px solid #d5d5d5;background:#f4f6f8;padding:8px 10px;text-align:left;font-weight:600\">내용</th><th style=\"border:1px solid #d5d5d5;background:#f4f6f8;padding:8px 10px;text-align:left;font-weight:600\">이럴 때 볼 것</th></tr></thead><tbody><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">국토교통부</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">수명 12개월 미만, 1년 주기 교체</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">비가 적은 계절에도 고무는 시간이 지나면 굳어요</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">기아 사용설명서</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">증상이 있을 때 점검과 교체</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">선 남음, 소음과 떨림, 물 스밈, 부분 미접촉</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">겨울철 관리</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">눈과 얼음에 닿지 않게</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">주차 시 와이퍼 세우기, 얼었을 때 녹인 뒤 작동</td></tr></tbody></table>\n<h2>소리가 날 때 먼저 확인할 세 가지</h2>\n<p>국토교통부의 와이퍼 관리법 안내는 소리가 날 때 아래 세 가지를 먼저 확인하라고 해요.</p>\n<ol>\n<li>와이퍼가 틀어졌는지 봐요. 와이퍼가 휘어 있으면 조심스럽게 움직여 수평을 맞춰요.</li>\n<li>고무에 손상이 없는지 봐요. 앞유리에 닿는 고무는 오래 쓰면 소음을 내요.</li>\n<li>유막을 제거해요. 기름층이 쌓이면 소음이 날 가능성이 커서 유막 제거제나 연마제를 쓰거나 정비소에서 시공을 받아요.</li>\n</ol>\n<p>기아 사용설명서도 벌레, 수액, 일부 자동 세차기의 왁스 코팅을 오염 원인으로 꼽아요. 다만 시판 유막 제거제에는 연마 성분이 있을 수 있으니 제품 표시사항을 확인하고, 왁스나 발수 코팅이 완전히 벗겨질 수 있다는 점은 기억해 두세요.</p>\n<p>앞유리를 닦을 때 비눗물이나 합성세제는 쓰지 마세요. 설명서는 세제가 블레이드를 경화시켜 떨림과 소음을 키운다고 안내해요.</p>\n<p>닦아 내고 유막까지 지웠는데도 일부가 유리에 닿지 않거나 와이퍼 암의 누르는 힘이 약해 보이면 블레이드보다 암 점검이 필요할 수 있으니 정비소에서 확인하세요.</p>\n<h2>겨울철 와이퍼, 이렇게 관리해요</h2>\n<p>겨울에는 와이퍼가 얼어붙기 쉬워서 관리만 잘해도 수명을 조금 더 늘릴 수 있어요.</p>\n<ul>\n<li>밖에 주차할 때는 와이퍼를 세워 두세요. 국토교통부는 눈 무게로 와이퍼가 변형되는 것을 막고 유리에 얼어붙는 것을 줄이려면 와이퍼를 세워 주차하라고 안내해요.</li>\n<li>얼어붙었다면 억지로 작동하지 말고 시동을 켜 히터로 서서히 녹인 뒤 쓰세요. 기아 설명서는 얼어붙은 상태에서 와이퍼를 작동하면 블레이드가 손상될 수 있다고 경고해요.</li>\n<li>눈이 온 다음 날은 가장자리에 쌓인 눈까지 치운 뒤 작동하세요. 눈에 걸린 채 움직이면 마모가 빨라지고 고정 너트가 풀릴 수 있어요.</li>\n<li>오래 세워 두는 차는 일주일에 두 번 정도 와이퍼를 작동해 보세요. 설명서는 장기간 작동하지 않으면 블레이드가 변형돼 떨림과 소음이 생길 수 있다고 해요.</li>\n<li>겨울에는 동계 워셔액을 쓰고, 워셔액 없이 와이퍼를 계속 작동하지 마세요. 설명서에 따르면 과부하로 약 10초 동안 와이퍼가 멈출 수 있는데, 이는 고장이 아니라 모터 보호 기능이에요.</li>\n</ul>\n<div style=\"text-align:center\"><img src=\"https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b07-2.jpg\" alt=\"새 와이퍼 블레이드를 와이퍼 암에 끼워 고정하는 손\" width=\"1200\" height=\"675\" style=\"max-width:96vw;height:auto\"/></div>\n<p>AI 활용 이미지이며 실제 차량이나 제품이 아니에요.</p>\n<h2>셀프 교체 전에 확인할 것</h2>\n<p>와이퍼는 직접 교체할 수 있는 부품이지만, 차종마다 블레이드 사양이 달라요. 사용설명서에서 내 차의 와이퍼 길이와 고정 방식을 먼저 확인하고, 운전석과 조수석 길이가 다른 차도 많으니 양쪽을 따로 적어 두세요.</p>\n<p>작업할 때는 블레이드를 뺀 와이퍼 암이 유리에 떨어지지 않게 수건 같은 완충재를 받쳐 두세요. 설명서는 와이퍼 암이 유리에 닿으면 유리가 깨질 수 있다고 주의해요. 후드 안쪽에 와이퍼가 숨어 있는 차는 서비스 위치로 올리는 방법도 차마다 다르니 설명서를 먼저 보세요.</p>\n<p>제품을 고를 때도 설명서에 적힌 길이와 고정 방식을 맞춰야 해요. 길이가 맞지 않으면 서로 부딪히거나 유리에 닿지 않을 수 있고, 고정 커넥터가 다르면 아예 끼우지 못해요.</p>\n<h2>평소에 오래 쓰는 습관</h2>\n<p>와이퍼 수명은 평소 청소 습관에서도 갈려요. 기아 사용설명서는 벌레, 수액, 일부 자동 세차기의 왁스 코팅을 유리와 블레이드가 오염되는 대표 원인으로 꼽아요.</p>\n<ul>\n<li>세차 뒤 유리에 남은 왁스나 발수 코팅이 고르지 않으면 선이 생길 수 있어요. 유막 제거제로 주기적으로 닦아 주세요.</li>\n<li>먼지가 많은 지역이나 비포장도로를 달린 뒤에는 깨끗한 물로 유리와 블레이드를 닦아 주세요.</li>\n<li>여름 더위와 겨울 추위도 고무를 굳게 하니, 계절이 바뀔 때 상태를 한 번씩 봐 주세요.</li>\n</ul>\n<h2>교체 전 체크리스트</h2>\n<ul>\n<li>[ ] 1년 이상 썼는지 확인했어요</li>\n<li>[ ] 비 온 뒤 선이 남거나 물이 스미는지 봤어요</li>\n<li>[ ] 소음과 떨림이 유리 유막 때문인지 먼저 닦아 봤어요</li>\n<li>[ ] 앞유리와 고무를 깨끗한 물로 닦았어요</li>\n<li>[ ] 운전석과 조수석 와이퍼 길이를 각각 확인했어요</li>\n<li>[ ] 겨울철 주차 시 와이퍼를 세워 두고 있어요</li>\n</ul>\n<h3>Q. 와이퍼는 몇 개월마다 바꾸는 게 좋나요?</h3>\n<p>국토교통부 안내로 확인되는 기준은 1년 주기 교체예요. 기아 사용설명서는 개월 수를 따로 정하지 않고 닦임 불량, 소음, 떨림 같은 증상으로 점검하라고 하니, 1년이 지나면 점검하고 증상이 있어도 그때그때 확인하세요.</p>\n<h3>Q. 소리가 난다고 바로 교체해야 하나요?</h3>\n<p>아니요. 유리에 묻은 왁스, 발수 코팅, 유분 때문에 소리가 날 수도 있어요. 깨끗한 물과 헝겊으로 유리와 블레이드를 닦고 유막을 제거해 본 다음, 그래도 소음과 떨림이 계속되면 교체할 때예요.</p>\n<h3>Q. 겨울에 얼어붙은 와이퍼에 뜨거운 물을 부어도 되나요?</h3>\n<p>뜨거운 물은 급격한 온도 변화로 유리에 무리를 줄 수 있어요. 시동을 켜고 히터와 앞유리 제상 기능으로 서서히 녹인 뒤 작동하세요.</p>\n<h2>관련 페이지</h2>\n<ul>\n<li><a href=\"https://auto-maintenance-notes-kr.blogspot.com/2026/12/4.html\">겨울 워셔액과 부동액 농도 확인, 교체 전 점검할 4가지</a></li>\n<li><a href=\"https://auto-maintenance-notes-kr.blogspot.com/2026/12/blog-post_256.html\">차 문이 얼었을 때, 도어·트렁크 결빙 푸는 순서와 예방</a></li>\n</ul>\n<h2>참고자료</h2>\n<ul>\n<li><a href=\"https://www.korea.kr/multi/visualNewsView.do?newsId=148879941\">국토교통부, 와이퍼에서 소음이? 반드시 알아야 하는 와이퍼 관리법</a></li>\n<li><a href=\"https://www.korea.kr/multi/visualNewsView.do?newsId=148867202\">국토교통부, 안전운전을 위한 겨울철 차량관리 안내서</a></li>\n<li><a href=\"https://ownersmanual.kia.com/full_webhelp/SP3/2026/ko_KR/topics/t00987.html\">기아 사용설명서, 블레이드의 점검</a></li>\n</ul>\n<p>이 글은 2026년 12월 기준 공개 자료를 정리한 일반 정보이며 차종별 정비 지침을 대신하지 않아요. 실제 교체 사양과 방법은 내 차 취급설명서나 정비소에서 확인하세요.</p>\n<p>근거 기준일: 2026-12-29</p>\n<p>개인정보처리방침: <a href=\"https://auto-maintenance-notes-kr.blogspot.com/p/blog-page_02.html\">개인정보처리방침</a></p>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"와이퍼는 몇 개월마다 바꾸는 게 좋나요?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"국토교통부 안내로 확인되는 기준은 1년 주기 교체예요. 기아 사용설명서는 개월 수를 따로 정하지 않고 닦임 불량, 소음, 떨림 같은 증상으로 점검하라고 하니, 1년이 지나면 점검하고 증상이 있어도 그때그때 확인하세요.\"}},{\"@type\":\"Question\",\"name\":\"소리가 난다고 바로 교체해야 하나요?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"아니요. 유리에 묻은 왁스, 발수 코팅, 유분 때문에 소리가 날 수도 있어요. 깨끗한 물과 헝겊으로 유리와 블레이드를 닦고 유막을 제거해 본 다음, 그래도 소음과 떨림이 계속되면 교체할 때예요.\"}},{\"@type\":\"Question\",\"name\":\"겨울에 얼어붙은 와이퍼에 뜨거운 물을 부어도 되나요?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"뜨거운 물은 급격한 온도 변화로 유리에 무리를 줄 수 있어요. 시동을 켜고 히터와 앞유리 제상 기능으로 서서히 녹인 뒤 작동하세요.\"}}]}</script>",
-  "publish_md_sha256": "fe02fd1fca1770ad52576e83a540d0b8d4993104abf573ba63cba987117d15c2"
+  "html": "<p>자동차 와이퍼는 국토교통부가 안내한 겨울철 차량관리 기준으로 1년에 한 번 교체하는 것이 기본이에요.</p>\n<p>다만 닦임이 나쁘거나 소음이 나면 주기와 상관없이 먼저 점검하고, 그래도 그대로면 교체하는 것이 순서예요.</p>\n<div style=\"text-align:center\"><img src=\"https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b07-1.jpg\" alt=\"겨울 아침 성에 낀 앞유리에 제상 스프레이를 뿌리는 장갑 낀 손, 와이퍼는 유리에 내려진 채\" width=\"1200\" height=\"675\" style=\"max-width:96vw;height:auto\"/></div>\n<p>겨울 아침 앞유리 성에에 제상제를 뿌려 녹이는 모습(가상 장면).</p>\n<h2>와이퍼 교체 시기, 어떤 기준으로 볼까요?</h2>\n<p>국토교통부가 정책브리핑에 올린 겨울철 차량관리 안내서는 자동차 와이퍼의 수명을 12개월 미만으로 보고, 1년 주기로 교체하라고 권해요. 와이퍼는 소모품으로, 각종 이물질과 매연이 묻으면 유리에 흠집을 내고 운전자의 시야를 방해할 수 있어요.</p>\n<p>기아자동차 사용설명서는 교체 개월 수를 정해 두지 않고 증상으로 판단하도록 안내해요. 깨끗한 물로 유리와 와이퍼 블레이드를 닦은 뒤에도 선이 남거나, 소음과 떨림이 있거나, 물기가 남거나, 일부가 유리에 닿지 않으면 정비 점검을 받으라고 적혀 있어요.</p>\n<p>두 안내는 서로 다른 말이 아니에요. 1년이 지났다면 한 번 점검하고, 그 전이라도 증상이 보이면 바로 확인하는 식으로 같이 쓰면 돼요.</p>\n<table style=\"border-collapse:collapse;width:100%;margin:14px 0;font-size:15px\"><thead><tr><th style=\"border:1px solid #d5d5d5;background:#f4f6f8;padding:8px 10px;text-align:left;font-weight:600\">확인 기준</th><th style=\"border:1px solid #d5d5d5;background:#f4f6f8;padding:8px 10px;text-align:left;font-weight:600\">내용</th><th style=\"border:1px solid #d5d5d5;background:#f4f6f8;padding:8px 10px;text-align:left;font-weight:600\">이럴 때 볼 것</th></tr></thead><tbody><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">국토교통부</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">수명 12개월 미만, 1년 주기 교체</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">비가 적은 계절에도 고무는 시간이 지나면 굳어요</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">기아 사용설명서</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">증상이 있을 때 점검과 교체</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">선 남음, 소음과 떨림, 물 스밈, 부분 미접촉</td></tr><tr><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">겨울철 관리</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">눈과 얼음에 닿지 않게</td><td style=\"border:1px solid #d5d5d5;padding:8px 10px;text-align:left;vertical-align:top\">주차 시 와이퍼 세우기, 얼음은 완전히 녹인 뒤 점검</td></tr></tbody></table>\n<h2>소리가 날 때 먼저 확인할 세 가지</h2>\n<p>국토교통부의 와이퍼 관리법 안내는 소리가 날 때 아래 세 가지를 먼저 확인하라고 해요.</p>\n<ol>\n<li>와이퍼가 틀어졌는지 봐요. 와이퍼 암을 손으로 직접 움직이지 말고, 얼음을 완전히 녹인 뒤 차종 설명서에 적힌 서비스 위치에서 상태를 확인하세요.</li>\n<li>고무에 손상이 없는지 봐요. 앞유리에 닿는 고무는 오래 쓰면 소음을 내요.</li>\n<li>유막을 제거해요. 기름층이 쌓이면 소음이 날 가능성이 커서 유막 제거제나 연마제를 쓰거나 정비소에서 시공을 받아요.</li>\n</ol>\n<p>기아 사용설명서도 벌레, 수액, 일부 자동 세차기의 왁스 코팅을 오염 원인으로 꼽아요. 다만 시판 유막 제거제에는 연마 성분이 있을 수 있으니 제품 표시사항을 확인하고, 왁스나 발수 코팅이 완전히 벗겨질 수 있다는 점은 기억해 두세요.</p>\n<p>앞유리를 닦을 때 비눗물이나 합성세제는 쓰지 마세요. 설명서는 세제가 블레이드를 경화시켜 떨림과 소음을 키운다고 안내해요.</p>\n<p>닦아 내고 유막까지 지웠는데도 일부가 유리에 닿지 않거나 와이퍼 암의 누르는 힘이 약해 보이면 블레이드보다 암 점검이 필요할 수 있으니 정비소에서 확인하세요.</p>\n<h2>겨울철 와이퍼, 이렇게 관리해요</h2>\n<p>겨울에는 와이퍼가 얼어붙기 쉬워서 관리만 잘해도 수명을 조금 더 늘릴 수 있어요.</p>\n<ul>\n<li>밖에 주차할 때는 와이퍼를 세워 두세요. 국토교통부는 눈 무게로 와이퍼가 변형되는 것을 막고 유리에 얼어붙는 것을 줄이려면 와이퍼를 세워 주차하라고 안내해요.</li>\n<li>얼어붙었다면 억지로 작동하지 말고 시동을 켜 히터로 서서히 녹인 뒤 쓰세요. 기아 설명서는 얼어붙은 상태에서 와이퍼를 작동하면 블레이드가 손상될 수 있다고 경고해요.</li>\n<li>얼음이 완전히 녹기 전에는 와이퍼를 손으로 들거나 움직이지 마세요. 기아 사용설명서는 와이퍼를 수동으로 움직이면 와이퍼 암이나 다른 부품이 손상될 수 있다고 경고해요.</li>\n<li>눈이 온 다음 날은 가장자리에 쌓인 눈까지 치운 뒤 작동하세요. 눈에 걸린 채 움직이면 마모가 빨라지고 고정 너트가 풀릴 수 있어요.</li>\n<li>오래 세워 두는 차는 일주일에 두 번 정도 와이퍼를 작동해 보세요. 설명서는 장기간 작동하지 않으면 블레이드가 변형돼 떨림과 소음이 생길 수 있다고 해요.</li>\n<li>겨울에는 동계 워셔액을 쓰고, 워셔액 없이 와이퍼를 계속 작동하지 마세요. 설명서에 따르면 과부하로 약 10초 동안 와이퍼가 멈출 수 있는데, 이는 고장이 아니라 모터 보호 기능이에요.</li>\n</ul>\n<div style=\"text-align:center\"><img src=\"https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b07-2.jpg\" alt=\"와이퍼 암 아래 유리 위에 수건을 받쳐 둔 채 새 와이퍼 블레이드를 끼우는 손\" width=\"1200\" height=\"675\" style=\"max-width:96vw;height:auto\"/></div>\n<p>AI 활용 이미지이며 실제 차량이나 제품이 아니에요.</p>\n<h2>셀프 교체 전에 확인할 것</h2>\n<p>와이퍼는 직접 교체할 수 있는 부품이지만, 차종마다 블레이드 사양이 달라요. 사용설명서에서 내 차의 와이퍼 길이와 고정 방식을 먼저 확인하고, 운전석과 조수석 길이가 다른 차도 많으니 양쪽을 따로 적어 두세요.</p>\n<p>작업 전에는 얼음이 완전히 녹았는지 확인하세요. 기아 사용설명서는 와이퍼를 손으로 움직이지 말라고 경고해요. 와이퍼 암을 올려야 할 때는 차종 설명서의 서비스 위치를 이용하세요. 예를 들어 기아 일부 차종은 시동을 끈 뒤 약 20초 안에 와이퍼 스위치를 약 2초 이상 MIST 위치로 조작하면 와이퍼가 최상단으로 올라간다고 안내해요. 후드 안쪽에 와이퍼가 숨어 있는 차는 올리는 방법이 다르니 내 차 설명서를 먼저 보세요.</p>\n<p>작업할 때는 블레이드를 뺀 와이퍼 암이 유리에 떨어지지 않게 수건이나 폼 같은 완충재를 유리 위에 받쳐 두세요. 설명서는 와이퍼 암이 유리에 닿으면 유리가 깨질 수 있다고 주의해요.</p>\n<p>제품을 고를 때도 설명서에 적힌 길이와 고정 방식을 맞춰야 해요. 길이가 맞지 않으면 서로 부딪히거나 유리에 닿지 않을 수 있고, 고정 커넥터가 다르면 아예 끼우지 못해요.</p>\n<h2>평소에 오래 쓰는 습관</h2>\n<p>와이퍼 수명은 평소 청소 습관에서도 갈려요. 기아 사용설명서는 벌레, 수액, 일부 자동 세차기의 왁스 코팅을 유리와 블레이드가 오염되는 대표 원인으로 꼽아요.</p>\n<ul>\n<li>세차 뒤 유리에 남은 왁스나 발수 코팅이 고르지 않으면 선이 생길 수 있어요. 유막 제거제로 주기적으로 닦아 주세요.</li>\n<li>먼지가 많은 지역이나 비포장도로를 달린 뒤에는 깨끗한 물로 유리와 블레이드를 닦아 주세요.</li>\n<li>여름 더위와 겨울 추위도 고무를 굳게 하니, 계절이 바뀔 때 상태를 한 번씩 봐 주세요.</li>\n</ul>\n<h2>교체 전 체크리스트</h2>\n<ul>\n<li>[ ] 1년 이상 썼는지 확인했어요</li>\n<li>[ ] 비 온 뒤 선이 남거나 물이 스미는지 봤어요</li>\n<li>[ ] 소음과 떨림이 유리 유막 때문인지 먼저 닦아 봤어요</li>\n<li>[ ] 앞유리와 고무를 깨끗한 물로 닦았어요</li>\n<li>[ ] 운전석과 조수석 와이퍼 길이를 각각 확인했어요</li>\n<li>[ ] 겨울철 주차 시 와이퍼를 세워 두고 있어요</li>\n<li>[ ] 얼음이 완전히 녹은 뒤에 점검했어요</li>\n<li>[ ] 와이퍼 암을 손으로 움직이지 않고 차종 설명서의 서비스 위치를 확인했어요</li>\n<li>[ ] 와이퍼 암 아래에 수건 같은 보호재를 받쳐 두었어요</li>\n</ul>\n<h3>Q. 와이퍼는 몇 개월마다 바꾸는 게 좋나요?</h3>\n<p>국토교통부 안내로 확인되는 기준은 1년 주기 교체예요. 기아 사용설명서는 개월 수를 따로 정하지 않고 닦임 불량, 소음, 떨림 같은 증상으로 점검하라고 하니, 1년이 지나면 점검하고 증상이 있어도 그때그때 확인하세요. 점검할 때는 얼음을 완전히 녹이고 와이퍼를 손으로 움직이지 말고 설명서의 서비스 위치를 이용하세요.</p>\n<h3>Q. 소리가 난다고 바로 교체해야 하나요?</h3>\n<p>아니요. 유리에 묻은 왁스, 발수 코팅, 유분 때문에 소리가 날 수도 있어요. 깨끗한 물과 헝겊으로 유리와 블레이드를 닦고 유막을 제거해 본 다음, 그래도 소음과 떨림이 계속되면 교체할 때예요.</p>\n<h3>Q. 겨울에 얼어붙은 와이퍼에 뜨거운 물을 부어도 되나요?</h3>\n<p>뜨거운 물은 급격한 온도 변화로 유리에 무리를 줄 수 있어요. 시동을 켜고 히터와 앞유리 제상 기능으로 서서히 녹인 뒤 작동하세요.</p>\n<h2>관련 페이지</h2>\n<ul>\n<li><a href=\"https://auto-maintenance-notes-kr.blogspot.com/2026/12/4.html\">겨울 워셔액과 부동액 농도 확인, 교체 전 점검할 4가지</a></li>\n<li><a href=\"https://auto-maintenance-notes-kr.blogspot.com/2026/12/blog-post_256.html\">차 문이 얼었을 때, 도어·트렁크 결빙 푸는 순서와 예방</a></li>\n</ul>\n<h2>참고자료</h2>\n<ul>\n<li><a href=\"https://www.korea.kr/multi/visualNewsView.do?newsId=148879941\">국토교통부, 와이퍼에서 소음이? 반드시 알아야 하는 와이퍼 관리법</a></li>\n<li><a href=\"https://www.korea.kr/multi/visualNewsView.do?newsId=148867202\">국토교통부, 안전운전을 위한 겨울철 차량관리 안내서</a></li>\n<li><a href=\"https://ownersmanual.kia.com/full_webhelp/SG2/2027/ko_KR/topics/t00909.html\">기아 사용설명서, 와이퍼 블레이드의 교체(수동 조작 금지)</a></li>\n<li><a href=\"https://ownersmanual.kia.com/full_webhelp/SG2/2027/ko_KR/topics/t00908.html\">기아 사용설명서, 블레이드의 점검</a></li>\n<li><a href=\"https://ownersmanual.kia.com/full_webhelp/SG2/2027/ko_KR/topics/t00910.html\">기아 사용설명서, 앞유리 와이퍼 블레이드 교체(서비스 위치)</a></li>\n</ul>\n<p>이 글은 2026년 12월 기준 공개 자료를 정리한 일반 정보이며 차종별 정비 지침을 대신하지 않아요. 실제 교체 사양과 방법은 내 차 취급설명서나 정비소에서 확인하세요.</p>\n<p>근거 기준일: 2026-12-29</p>\n<p>개인정보처리방침: <a href=\"https://auto-maintenance-notes-kr.blogspot.com/p/blog-page_02.html\">개인정보처리방침</a></p>\n<script type=\"application/ld+json\">{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"와이퍼는 몇 개월마다 바꾸는 게 좋나요?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"국토교통부 안내로 확인되는 기준은 1년 주기 교체예요. 기아 사용설명서는 개월 수를 따로 정하지 않고 닦임 불량, 소음, 떨림 같은 증상으로 점검하라고 하니, 1년이 지나면 점검하고 증상이 있어도 그때그때 확인하세요. 점검할 때는 얼음을 완전히 녹이고 와이퍼를 손으로 움직이지 말고 설명서의 서비스 위치를 이용하세요.\"}},{\"@type\":\"Question\",\"name\":\"소리가 난다고 바로 교체해야 하나요?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"아니요. 유리에 묻은 왁스, 발수 코팅, 유분 때문에 소리가 날 수도 있어요. 깨끗한 물과 헝겊으로 유리와 블레이드를 닦고 유막을 제거해 본 다음, 그래도 소음과 떨림이 계속되면 교체할 때예요.\"}},{\"@type\":\"Question\",\"name\":\"겨울에 얼어붙은 와이퍼에 뜨거운 물을 부어도 되나요?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"뜨거운 물은 급격한 온도 변화로 유리에 무리를 줄 수 있어요. 시동을 켜고 히터와 앞유리 제상 기능으로 서서히 녹인 뒤 작동하세요.\"}}]}</script>",
+  "publish_md_sha256": "51b6f2d4da4782a937be0b0422a8e4b656059b7bdba3236b95d8236d21a7f9c0",
+  "title_options": {
+    "applied": "자동차 와이퍼 교체 시기, 1년 주기와 그 전에 확인할 세 가지",
+    "alternative": "자동차 와이퍼 교체 시기와 겨울철 관리, 얼음은 녹인 뒤 점검"
+  },
+  "thumbnail_hook": {
+    "applied": [
+      "와이퍼, 1년이 기준",
+      "얼음은 녹인 뒤 설명서대로"
+    ],
+    "alternative": [
+      "1년 주기 vs 증상 점검",
+      "서비스 위치 확인 필수"
+    ]
+  }
 }

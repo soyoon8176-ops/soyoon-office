@@ -571,5 +571,66 @@
       ],
       "public_search_note": "공개 웹 검색(2026-12-29): 'galbijjim recipe', 'Korean New Year food galbijjim' — VisitKorea·KFP·KBS World 등 공식/공신력 있는 조리 자료가 모두 확인되고, VisitKorea가 한국 명절 대표 음식으로 갈비찜을 소개해 연말·새해 시즌 수요 근거 확보. 절대 검색량 수치 생성 0."
     }
-  ]
+  ],
+  "xlsx_raw_files": {
+    "07_call": "datalab-batch-b-07.xlsx (hashKey N_da5ff31c6ccb6b09b91522a7b9beed99, 2026-12-15~27)",
+    "11_call": "datalab-batch-b-11.xlsx (hashKey N_95aa5c4539b7d43c9851db1983c78cd2, 2026-12-15~27)",
+    "12_28_attempt": "datalab-batch-b-20261228-attempt.xlsx (hashKey N_e7e07eadb52d08f972fda344497a56d9, 2026-12-21~28)"
+  },
+  "call_12_28_attempt": {
+    "checked_kst": "2026-12-29 08:36",
+    "hashKey": "N_e7e07eadb52d08f972fda344497a56d9",
+    "result_url": "https://datalab.naver.com/keyword/trendResult.naver?hashKey=N_e7e07eadb52d08f972fda344497a56d9",
+    "range": "2026-12-21 ~ 2026-12-28 (8일, 일간)",
+    "groups": [
+      "07e_와이퍼 교체",
+      "11c_거북목 스트레칭"
+    ],
+    "series": {
+      "07e_와이퍼 교체": {
+        "12-21": 99.58,
+        "12-22": 80.68,
+        "12-23": 76.01,
+        "12-24": 77.92,
+        "12-25": 72.82,
+        "12-26": 71.76,
+        "12-27": 100.0,
+        "12-28": 0.0,
+        "mean_12_21_to_12_27": 82.68,
+        "peak": {
+          "date": "2026-12-27",
+          "value": 100.0
+        }
+      },
+      "11c_거북목 스트레칭": {
+        "12-21": 43.31,
+        "12-22": 43.52,
+        "12-23": 48.2,
+        "12-24": 30.36,
+        "12-25": 29.72,
+        "12-26": 28.45,
+        "12-27": 35.46,
+        "12-28": 0.0,
+        "mean_12_21_to_12_27": 37.0,
+        "peak": {
+          "date": "2026-12-23",
+          "value": 48.2
+        }
+      }
+    },
+    "note": "12/29 08:36 KST 재조회에서 두 그룹 모두 2026-12-28 = 0.0. DataLab 일간 집계가 아직 12/28을 반영하지 않은(미수집) 상태로 판단해 12/28 값은 사용하지 않고 12/15~27(13일) 수치를 유지했다. 이 호출은 12/21~28 구간 안에서 최댓값=100으로 정규화되어 기존 12/15~27 호출과 절대 비교 불가.",
+    "max_in_call": 100.0
+  },
+  "google_trends_attempt": {
+    "checked_kst": "2026-12-29 08:39",
+    "endpoint": "https://trends.google.com/trends/api/explore (time=now 7-d)",
+    "keywords": {
+      "08": "Korean hair care routine",
+      "09": "first sunrise 2027",
+      "10": "galbijjim recipe"
+    },
+    "http_status": 429,
+    "status": "미확인",
+    "note": "세 키워드 모두 HTTP 429(Too Many Requests)로 공개 조회 불가 → 영문 3편의 Google Trends 일간·최근 7일 실측 수치는 미확인으로 표기하고, 숫자를 생성하지 않았다. 시즌·공식 출처(AAD·Vogue, KASI·지자체 공지, VisitKorea·KFP)만 근거로 유지."
+  }
 }

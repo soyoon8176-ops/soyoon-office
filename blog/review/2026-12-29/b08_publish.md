@@ -1,8 +1,8 @@
-# Korean Hair Care Routine Order: Shampoo, Treatment, Hair Oil and Scalp Tonic
+# Korean Hair Care Order: Shampoo, Conditioner, Hair Oil
 
 A Korean hair care routine runs in one order: shampoo, condition, then hair oil.
 
-More fully, Korean hair care treats the scalp and the hair strands as two separate jobs. Cleanse the scalp with shampoo, condition the mid-lengths and ends, then finish with a light hair oil and, if you use one, a leave-in scalp tonic. Dermatologists at the American Academy of Dermatology (AAD) give the same advice: shampoo belongs on the scalp, and conditioner belongs on the hair.
+More fully, Korean hair care treats the scalp and the hair strands as two separate jobs. Cleanse the scalp with shampoo, condition according to your hair type (the ends for fine or straight hair, the full length for dry or curly hair), then finish with a light hair oil and, if you use one, a leave-in scalp tonic. Dermatologists at the American Academy of Dermatology (AAD) give the same advice: shampoo belongs on the scalp, and conditioner belongs on the hair.
 
 <img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b08-1.jpg" alt="Woman massaging shampoo into her scalp with fingertips at a bathroom sink" width="1200" height="675" style="max-width:96vw;height:auto"/>
 
@@ -14,8 +14,8 @@ Massaging shampoo into the scalp at a bathroom sink (fictional scene).
 |---|---|---|---|
 | 1 | Scalp scaler or exfoliating treatment (optional) | Scalp skin | Occasionally, not every wash |
 | 2 | Shampoo | Scalp | Based on how oily or dirty your hair gets |
-| 3 | Conditioner | Mid-lengths and ends | After every shampoo |
-| 4 | Hair mask or protein treatment | Mid-lengths and ends | Once a week or as needed |
+| 3 | Conditioner | Ends for fine or straight hair; full length for dry or curly hair (AAD) | After every shampoo |
+| 4 | Hair mask or protein treatment | Mid-lengths and ends unless the label says otherwise | Follow the product's recommended frequency |
 | 5 | Hair oil or serum | Damp ends | A small amount after washing |
 | 6 | Scalp tonic or essence (optional) | Scalp skin, left in | Follow the label |
 | 7 | Drying | Scalp first, then lengths | After every wash |
@@ -32,15 +32,15 @@ AAD advises applying shampoo to the scalp instead of the entire length of your h
 
 How often you shampoo depends on your scalp and hair type. AAD says people with straight hair and an oily scalp may shampoo every day. People with dry, textured, curly or thick hair can shampoo when needed, at least once every 2 to 3 weeks. Vogue notes that Korean hair washing usually uses lukewarm water and a massage of about one minute.
 
-## Step 3: Conditioner on the mid-lengths and ends
+## Step 3: Conditioner — where it goes depends on your hair type
 
 Use conditioner after every shampoo. AAD explains that conditioner moisturizes and detangles the hair. If you have fine or straight hair, apply conditioner to the ends. If your hair is dry or curly, apply it to the entire length.
 
-Korean routines separate the two jobs even more clearly. Vogue describes a conditioning hair treatment as a product that adds softness and smoothness while reducing friction and breakage. Apply it to the mid-lengths and ends unless the product is made for the scalp, then rinse as the label directs.
+Korean routines separate the two jobs even more clearly. Vogue describes a conditioning hair treatment as a product that adds softness and smoothness while reducing friction and breakage. Apply it to the mid-lengths and ends unless the product is made for the scalp, then rinse as the label directs. If your hair is dry or curly, AAD suggests extending conditioner to the full length.
 
-## Step 4: A hair mask or protein treatment once in a while
+## Step 4: Hair mask or protein treatment — follow the product's frequency
 
-A hair mask or protein treatment is an occasional extra, not an everyday step. Vogue lists hair masks and protein treatments among the intensive options some people add to their routine. Once a week is a practical starting point, but follow the product label.
+A hair mask or protein treatment is an occasional extra, not an everyday step. Vogue lists hair masks and protein treatments among the intensive options some people add to their routine. How often to use one depends on the product: follow the frequency recommended on its label, and do not leave it on longer than the directions say.
 
 ## Step 5: Hair oil or serum on damp ends
 
@@ -70,7 +70,8 @@ AI-assisted image of a fictional bathroom shelf; not a real brand or product.
 ## Checklist
 
 - [ ] Shampoo goes on the scalp, not the length
-- [ ] Conditioner goes on the mid-lengths and ends
+- [ ] Conditioner goes on the ends for fine or straight hair, and on the full length for dry or curly hair (AAD)
+- [ ] I use a hair mask only as often as the product label recommends
 - [ ] I rinse until the hair is free of suds
 - [ ] I wrap my hair in a towel instead of rubbing it
 - [ ] I comb with a wide-tooth comb and limit heat
@@ -79,7 +80,7 @@ AI-assisted image of a fictional bathroom shelf; not a real brand or product.
 
 ### Q. Does the order change if I use a scalp tonic and hair oil?
 
-The scalp products and the strand products stay separate. Shampoo the scalp first, apply conditioner or treatment to the mid-lengths and ends, then use hair oil on damp ends. A leave-in scalp tonic goes on the scalp, usually at the end of the routine, and follows its own label.
+The scalp products and the strand products stay separate. Shampoo the scalp first, apply conditioner where AAD advises for your hair type (the ends for fine or straight hair, the full length for dry or curly hair), then use hair oil on damp ends. A leave-in scalp tonic goes on the scalp, usually at the end of the routine, and follows its own label.
 
 ### Q. Do I need scalp scaling every week?
 
@@ -107,4 +108,4 @@ Last updated: 2026-12-29
 
 Privacy Policy: [Privacy Policy](https://k-beauty-korean-hair.blogspot.com/p/privacy-policy.html)
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the order change if I use a scalp tonic and hair oil?","acceptedAnswer":{"@type":"Answer","text":"The scalp products and the strand products stay separate. Shampoo the scalp first, apply conditioner or treatment to the mid-lengths and ends, then use hair oil on damp ends. A leave-in scalp tonic goes on the scalp, usually at the end of the routine, and follows its own label."}},{"@type":"Question","name":"Do I need scalp scaling every week?","acceptedAnswer":{"@type":"Answer","text":"No. Scalp scaling is an optional, occasional step. Many scalps do fine with regular shampoo. If you have redness, itching, pain or persistent flaking, skipping the scrub and seeing a dermatologist is safer than exfoliating more often."}},{"@type":"Question","name":"How often should I shampoo?","acceptedAnswer":{"@type":"Answer","text":"Match shampoo frequency to your scalp and hair. AAD suggests daily shampooing for straight hair with an oily scalp, and shampooing dry, textured, curly or thick hair when needed, at least once every 2 to 3 weeks. If your scalp feels oily, wash more often; if hair feels dry or dull, wash less often."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does the order change if I use a scalp tonic and hair oil?","acceptedAnswer":{"@type":"Answer","text":"The scalp products and the strand products stay separate. Shampoo the scalp first, apply conditioner where AAD advises for your hair type (the ends for fine or straight hair, the full length for dry or curly hair), then use hair oil on damp ends. A leave-in scalp tonic goes on the scalp, usually at the end of the routine, and follows its own label."}},{"@type":"Question","name":"Do I need scalp scaling every week?","acceptedAnswer":{"@type":"Answer","text":"No. Scalp scaling is an optional, occasional step. Many scalps do fine with regular shampoo. If you have redness, itching, pain or persistent flaking, skipping the scrub and seeing a dermatologist is safer than exfoliating more often."}},{"@type":"Question","name":"How often should I shampoo?","acceptedAnswer":{"@type":"Answer","text":"Match shampoo frequency to your scalp and hair. AAD suggests daily shampooing for straight hair with an oily scalp, and shampooing dry, textured, curly or thick hair when needed, at least once every 2 to 3 weeks. If your scalp feels oily, wash more often; if hair feels dry or dull, wash less often."}}]}</script>
