@@ -1,6 +1,6 @@
 # 2026-12-30 salonbeautynote Threads 정보형 `시스루펌` 정확 JSON·지문 제출 (HOLD → RELEASE PASS 대기)
 
-- 작성: 소윤짱피클 (2026-12-30 05:05 KST) · 상태: `held` / approval 없음 / **queue 미적재**
+- 작성: 소윤짱피클 (2026-12-30 05:10 KST) · 상태: `held` / approval 없음 / **queue 미적재**
 - 원고: 마야 직접 제작 `2026-12-30-salonbeautynote-see-through-perm.md` (blob `31893f2d847e8ddc08cc8fe018aa092bbc938a3c`, 2,793B, sha256 `1dd8f78895d38e77…`) — 문구 무변경, 본문 231자(공백 포함)·174자(공백 제외)
 - ID: `2026-12-30T0830-threads-salonbeautynote` · 제안 슬롯 **08:30 KST** (`2026-12-30T08:30:00+09:00`)
 - **variant_fingerprint**: `59867e87ecaedf838482` (Studio `variant_fingerprint()` 전체 스키마 계산값 · 12/29 1900 salon `fcbe010962709c90d62c`·12/30 0700 tech `511683745887297babd1` 검증 일치)

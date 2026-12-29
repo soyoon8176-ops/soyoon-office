@@ -1,11 +1,11 @@
-# 2026-12-30 kculturenote KC01 교정본 검수 제출 — JSON/TXT/DataLab XLSX 3건/6 PNG 규격 확인
+# 2026-12-30 kculturenote KC01 교정본 검수 제출 — 정확 JSON/TXT · DataLab XLSX 3건 · 1080 표준 출력 6장
 
-- 작성: 소윤짱피클 (2026-12-30 05:05 KST) · 상태: **review_pending / approval null / queue 미적재**
+- 작성: 소윤짱피클 (2026-12-30 05:10 KST) · 상태: **review_pending / approval null / queue 미적재**
 - 원고 ID: `2026-12-30T1030-naver-kculturenote-01` · 슬롯 `10:30` KST · 목적 검색형 · 카테고리 `생활경제·정책` · 제목 33자
 - 제목: **연말정산 1월 15일 개통, 19일 동의와 22일 자료 차이** (제목 후보 2안 중 B 선정)
 - 태그 5개: `연말정산간소화`, `2026년귀속연말정산`, `홈택스`, `연말정산일괄제공`, `연말정산일정`
 - **fingerprint(variant_fingerprint)**: `9afd7f7aebe32dcf5e9b` = sha256(title + body_html)[:20]
-- JSON: `kculturenote/review/2026-12-30/2026-12-30T1030-naver-kculturenote-01.json` — 11,588B — sha256 `5b9fc4308561c054a15caac60e26bcfbe19c354a706b013efb9de4b745924784`
+- JSON: `kculturenote/review/2026-12-30/2026-12-30T1030-naver-kculturenote-01.json` — 11,783B — sha256 `7e910f6740eb2a78959f1c27bae8209e4bc8187ff9e5aded6f48b2b57157f23b`
 - TXT: `kculturenote/review/2026-12-30/2026-12-30T1030-naver-kculturenote-01.txt` — sha256 `68f332b3aba996a6b9675d3f9812e0bc93cccb7d17c42db07d071bc76d5539ea` (= body_text_sha256)
 - body_html sha256: `6bd8ef252fdc0bc9fe1044c3908eb915cad5b76e001032a9b10fc76c3f6a3906` · body_plain_chars `1441` · backslash 0 · 가운뎃점 0 · 앵커 2개(국세청 공식)
 
@@ -25,13 +25,24 @@
 
 - 원자료 열 그대로의 소수: batch1 12/28 9.99715 · 12/21~27 4.79237 · 12/15~27 4.91161 / batch2 53.0321 · 23.8944 · 21.2445 / batch3 23.54804 · 10.6099 · 9.4333 (배치 내 상대값, 배치 간 비교 금지).
 
-## 6 PNG 규격·육안 확인 (재생성 0 · 원본 그대로)
-- 출처: `hyungwook3/pickle-publish-queue` 브랜치 `review/2026-12-30-kc01-maya-thumb` `3a06b81` `queue/review/maya-2026-12-30/kc01-assets/` — 이 폴더 `kc01-assets/`에 바이트 동일 복사(+`manifest.json`).
-- **1080 규격 여부: 아님.** 대표 2안 `01-thumb.png`·`01-thumb-alt.png`는 **1254×1254 PNG(1:1)**, 본문 `02-calendar`·`03-documents`·`04-laptop`·`05-summary`는 **1122×1402 PNG(4:5)**. 1080×1080 JPEG가 아니므로 **큐 적재 전 1080 JPG 리사이즈/변환 필요(재생성 아님)**.
+## 이미지 6장 — 원본 PNG 확인 → 1080 표준 출력 완료 (재생성 0)
+- 원본 출처: `hyungwook3/pickle-publish-queue` 브랜치 `review/2026-12-30-kc01-maya-thumb` `3a06b81` `queue/review/maya-2026-12-30/kc01-assets/` — `kc01-assets/`에 PNG 바이트 동일 보관.
+- 원본 규격: 대표 2안 `01-thumb.png`·`01-thumb-alt.png` **1254×1254 PNG(1:1)**, 본문 `02-calendar`·`03-documents`·`04-laptop`·`05-summary` **1122×1402 PNG(4:5)** → 마야 22:21 지시("기존 정상 출력 경로로 규격 1080×1080 / 1080×1350")대로 **리사이즈만** 해서 1080 JPG 출력(재생성·내용 수정 0).
 - 선택 대표안: `01-thumb.png` — 문구 `연말정산 / 1월 일정 / 19일 동의 22일 자료`(제목 B와 일치). 대안 `01-thumb-alt.png` — `연말정산 / 1월 15일 개통 / 19일 동의 마감`.
 - 본문 4장: 달력(02) · 책상 서류(03) · 노트북·파일(04, 빈 화면이라 홈택스 UI 재현 없음) · 단일 체크 카드(05, `14일 회사 명단 등록 / 15일 간소화 서비스 개통 / 19일 근로자 동의 마감 / 20일 회사 자료 내려받기 / 22일 추가 반영 최종자료`).
-- 공통: 전 6장 우하단 `AI 활용` 배지, 텍스트 겹침/잘림 0, 가운뎃점 0, 로고·개인정보 0, 육안 가독성 OK.
-- JSON `images`는 12/29 관례대로 최종 큐 경로 5장(`queue/images/2026-12-30/naver-2026-12-30-1030-01-thumb.jpg`, `…-02-calendar.jpg`, `…-03-documents.jpg`, `…-04-laptop.jpg`, `…-05-summary.jpg`)으로 기재, `review_images`는 원본 PNG 5장(대표 1 + 본문 4) URL을 `kc01-assets/`로 기재.
+- 공통 육안: 전 6장 우하단 `AI 활용` 배지 유지, 텍스트 겹침/잘림 0, 가운뎃점 0, 로고·개인정보 0. 110px·180px 썸네일 축소에서도 문구 판독 OK(180px 배지 판독 OK), `mobile-preview-1030.jpg`(390×124 3타일) OK. 미리보기: `kc01-assets/01-thumb-110.png`·`01-thumb-180.png`·`01-thumb-alt-110.png`·`01-thumb-alt-180.png`·`mobile-preview-1030.jpg`.
+- 1080 출력 파일(`kculturenote/img/2026-12-30/`, JSON `review_images`·`images`와 동일 이름):
+
+| 파일 | 크기 | 용량 | sha256 |
+|---|---|---|---|
+| `naver-2026-12-30-1030-01-thumb.jpg` | 1080×1080 | 270,810B | `53d5d4c2fa61c57b9c512f03ab6ff84130f5fa771d5fcfce2a5f60868cb6860e` |
+| `naver-2026-12-30-1030-01-thumb-alt.jpg` | 1080×1080 | 216,670B | `6df12d53d4f3c760491128fbf13b5afd5868a2baa07a35e31df749fd31b642ee` |
+| `naver-2026-12-30-1030-02-calendar.jpg` | 1080×1350 | 398,190B | `859826af35fd7b8a01f666fdae706132ab164e87ff1f80e2dd2c6540cb5af055` |
+| `naver-2026-12-30-1030-03-documents.jpg` | 1080×1350 | 302,066B | `74a6c6b24f8a534ce5d5fa9df2ceb4b23a6a1388d90fc442eebe06d115fa9248` |
+| `naver-2026-12-30-1030-04-laptop.jpg` | 1080×1350 | 297,202B | `3aef1b926a838f19fef86b17294efe7597b2db0a4bb9b0b77cb5fd3f305c0262` |
+| `naver-2026-12-30-1030-05-summary.jpg` | 1080×1350 | 348,754B | `0aaae4a8331e66f68487d5012b8c03a4de6badebc5310fe68a0adce0c9532bd2` |
+
+- JSON `images`: `queue/images/2026-12-30/` 최종 큐 경로 5장(선택 대표 + 본문 4장). 대안 대표는 `…-01-thumb-alt.jpg`로 같은 폴더 보관.
 
 ## 중복·재게시 확인
 - 7일(12/23~29) kculturenote 게시: `연말정산 간소화 개통·일괄제공 일정` 0건.
@@ -40,5 +51,4 @@
 
 ## 남은 것
 1. 마야 최종 PASS(원문·지문) → 검수 경로 → 정상 `queue/naver/` 적재·PC/API 예약 수신 ID 확인.
-2. 큐 적재 전 6 PNG → 1080 JPG 변환(재생성 금지) 및 모바일 축소 가독성 확인.
-3. 발행 직전 국세청 최신 공지 재확인.
+2. 발행 직전 국세청 최신 공지 재확인.

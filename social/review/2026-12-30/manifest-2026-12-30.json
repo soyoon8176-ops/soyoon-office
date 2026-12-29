@@ -1,6 +1,6 @@
 {
  "schema": "soyoon-review-submission/v1",
- "created_at_kst": "2026-12-30T05:05:00+09:00",
+ "created_at_kst": "2026-12-30T05:10:00+09:00",
  "date": "2026-12-30",
  "team": "소윤짱",
  "source_mds": {
@@ -40,11 +40,44 @@
    "approval": null,
    "json_path": "kculturenote/review/2026-12-30/2026-12-30T1030-naver-kculturenote-01.json",
    "txt_path": "kculturenote/review/2026-12-30/2026-12-30T1030-naver-kculturenote-01.txt",
-   "json_sha256": "5b9fc4308561c054a15caac60e26bcfbe19c354a706b013efb9de4b745924784",
+   "json_sha256": "7e910f6740eb2a78959f1c27bae8209e4bc8187ff9e5aded6f48b2b57157f23b",
    "txt_sha256": "68f332b3aba996a6b9675d3f9812e0bc93cccb7d17c42db07d071bc76d5539ea",
    "body_html_sha256": "6bd8ef252fdc0bc9fe1044c3908eb915cad5b76e001032a9b10fc76c3f6a3906",
    "body_text_sha256": "68f332b3aba996a6b9675d3f9812e0bc93cccb7d17c42db07d071bc76d5539ea",
    "body_plain_chars": 1441,
+   "images_dir": "kculturenote/img/2026-12-30/",
+   "review_images": [
+    {
+     "file": "naver-2026-12-30-1030-01-thumb.jpg",
+     "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1030-01-thumb.jpg",
+     "bytes": 270810,
+     "sha256": "53d5d4c2fa61c57b9c512f03ab6ff84130f5fa771d5fcfce2a5f60868cb6860e"
+    },
+    {
+     "file": "naver-2026-12-30-1030-02-calendar.jpg",
+     "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1030-02-calendar.jpg",
+     "bytes": 398190,
+     "sha256": "859826af35fd7b8a01f666fdae706132ab164e87ff1f80e2dd2c6540cb5af055"
+    },
+    {
+     "file": "naver-2026-12-30-1030-03-documents.jpg",
+     "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1030-03-documents.jpg",
+     "bytes": 302066,
+     "sha256": "74a6c6b24f8a534ce5d5fa9df2ceb4b23a6a1388d90fc442eebe06d115fa9248"
+    },
+    {
+     "file": "naver-2026-12-30-1030-04-laptop.jpg",
+     "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1030-04-laptop.jpg",
+     "bytes": 297202,
+     "sha256": "3aef1b926a838f19fef86b17294efe7597b2db0a4bb9b0b77cb5fd3f305c0262"
+    },
+    {
+     "file": "naver-2026-12-30-1030-05-summary.jpg",
+     "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1030-05-summary.jpg",
+     "bytes": 348754,
+     "sha256": "0aaae4a8331e66f68487d5012b8c03a4de6badebc5310fe68a0adce0c9532bd2"
+    }
+   ],
    "queue_loaded": false
   },
   {
