@@ -1,4 +1,4 @@
-# Galbijjim: Korean Braised Short Ribs for New Year, Sauce Ratio and Simmer Time
+# Galbijjim for New Year: 4:4:2 Sauce Ratio and Simmer Time
 
 Galbijjim is a Korean braised short rib dish traditionally served on holiday tables.
 
@@ -58,7 +58,7 @@ The USDA sets 145°F (62.8°C) as the minimum safe internal temperature for beef
 - Skim the fat. The Korean Food Promotion Institute recommends letting the boiled ribs cool and removing the fat before cooking them in the sauce, which keeps the dish from feeling overly greasy.
 - Keep the heat gentle. A hard boil can make the meat tough. A medium-low simmer tenderizes the ribs without breaking them apart.
 - Add water in small amounts if the pot runs dry. Thicker short ribs take longer and may need an extra 15 to 30 minutes.
-- Make it a day ahead if you are serving guests. Cool the finished dish and skim the fat that rises, then refrigerate it within 2 hours of cooking (1 hour if the room is above 90°F). Before serving, reheat leftovers to 165°F (74°C) as measured with a food thermometer, and use them within 3 to 4 days. The flavor deepens overnight.
+- Make it a day ahead if you are serving guests. Cool the finished dish and skim the fat that rises. Divide the food into shallow containers and refrigerate it quickly, within 2 hours of cooking (1 hour if the room is above 90°F), so it reaches 40°F (4°C) or below. Before serving, reheat leftovers to 165°F (74°C) as measured with a food thermometer, and use them within 3 to 4 days. The flavor deepens overnight.
 - Adjust sweetness and salt at the end. The sauce reduces and gets saltier as it thickens, so taste before adding more soy sauce.
 
 <img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b10-2.jpg" alt="Bowl of galbijjim garnished with jujubes and pine nuts on a Korean holiday table" width="1200" height="675" style="max-width:96vw;height:auto"/>
@@ -70,7 +70,7 @@ AI-assisted image of a fictional holiday table; not a real restaurant or product
 - [ ] Soaked the ribs in cold water in the refrigerator for 30 minutes to 1 hour, without rinsing under running water
 - [ ] Kept raw meat and its bowl away from other foods, and washed hands, bowls and utensils with hot soapy water
 - [ ] Checked the beef reached 145°F (62.8°C) with a food thermometer and rested it 3 minutes
-- [ ] If made ahead, refrigerated within 2 hours and reheated to 165°F (74°C)
+- [ ] If made ahead, divided into shallow containers, refrigerated within 2 hours to 40°F (4°C) or below, and reheated to 165°F (74°C)
 - [ ] Parboiled the ribs and skimmed off the foam
 - [ ] Let the broth cool and skimmed off the fat
 - [ ] Mixed the sauce at 4 spoons soy sauce, 4 spoons pear juice, 2 spoons sugar per kg
@@ -92,7 +92,7 @@ If it is too salty, add a little water or unsalted broth and serve the sauce on 
 
 ### Q. Can I make galbijjim the day before, and how should I store and reheat it?
 
-Yes. Cook it, cool it and refrigerate it within 2 hours of cooking (1 hour if the temperature is above 90°F), then reheat it to 165°F (74°C) before serving. Keep leftovers in the refrigerator for 3 to 4 days.
+Yes. Cook it, cool it, divide it into shallow containers and refrigerate it quickly, within 2 hours of cooking (1 hour if the temperature is above 90°F), to 40°F (4°C) or below. Before serving, reheat it to 165°F (74°C) and keep leftovers in the refrigerator for 3 to 4 days.
 
 ## Related posts
 
@@ -115,4 +115,4 @@ Last updated: 2026-12-29
 
 Privacy Policy: [Privacy Policy](https://k-food-home-cooking.blogspot.com/p/privacy-policy.html)
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I make galbijjim with pork ribs or other cuts?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Korean Food Promotion Institute says beef shanks, brisket or oxtail can be used instead of ribs, and the Korea Tourism Organization notes that galbijjim can be made with beef or pork ribs. Cooking time will differ with the cut. Use a food thermometer to confirm the beef reaches the USDA minimum of 145°F (62.8°C) with a 3-minute rest, and keep simmering until the meat is fork-tender."}},{"@type":"Question","name":"How long does galbijjim take to make?","acceptedAnswer":{"@type":"Answer","text":"Plan for about two hours. That includes 30 minutes of soaking, 10 to 30 minutes of parboiling, 40 minutes of braising and another 15 minutes after the vegetables go in. Thicker ribs need more time, so start early if you are cooking for a holiday meal."}},{"@type":"Question","name":"How do I fix galbijjim that is too salty or too tough?","acceptedAnswer":{"@type":"Answer","text":"If it is too salty, add a little water or unsalted broth and serve the sauce on the side rather than reducing it further. If the meat is tough, add about a cup of water and simmer for another 15 to 30 minutes, then check again with a skewer."}},{"@type":"Question","name":"Can I make galbijjim the day before, and how should I store and reheat it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Cook it, cool it and refrigerate it within 2 hours of cooking (1 hour if the temperature is above 90°F), then reheat it to 165°F (74°C) before serving. Keep leftovers in the refrigerator for 3 to 4 days."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can I make galbijjim with pork ribs or other cuts?","acceptedAnswer":{"@type":"Answer","text":"Yes. The Korean Food Promotion Institute says beef shanks, brisket or oxtail can be used instead of ribs, and the Korea Tourism Organization notes that galbijjim can be made with beef or pork ribs. Cooking time will differ with the cut. Use a food thermometer to confirm the beef reaches the USDA minimum of 145°F (62.8°C) with a 3-minute rest, and keep simmering until the meat is fork-tender."}},{"@type":"Question","name":"How long does galbijjim take to make?","acceptedAnswer":{"@type":"Answer","text":"Plan for about two hours. That includes 30 minutes of soaking, 10 to 30 minutes of parboiling, 40 minutes of braising and another 15 minutes after the vegetables go in. Thicker ribs need more time, so start early if you are cooking for a holiday meal."}},{"@type":"Question","name":"How do I fix galbijjim that is too salty or too tough?","acceptedAnswer":{"@type":"Answer","text":"If it is too salty, add a little water or unsalted broth and serve the sauce on the side rather than reducing it further. If the meat is tough, add about a cup of water and simmer for another 15 to 30 minutes, then check again with a skewer."}},{"@type":"Question","name":"Can I make galbijjim the day before, and how should I store and reheat it?","acceptedAnswer":{"@type":"Answer","text":"Yes. Cook it, cool it, divide it into shallow containers and refrigerate it quickly, within 2 hours of cooking (1 hour if the temperature is above 90°F), to 40°F (4°C) or below. Before serving, reheat it to 165°F (74°C) and keep leftovers in the refrigerator for 3 to 4 days."}}]}</script>

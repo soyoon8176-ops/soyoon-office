@@ -1,12 +1,12 @@
-# First Sunrise of 2027 in Korea: Times, Best Spots and How to Plan
+# First Sunrise 2027 in Korea: Mainland Times and Best Spots
 
 Korea's first sunrise of 2027 is at 7:26 a.m. at Dokdo and 7:31 a.m. at Ganjeolgot.
 
 The Korea Astronomy and Space Science Institute (KASI) released the sunset times for December 31, 2026, and the sunrise times for January 1, 2027, on December 28. Dokdo is first by five minutes; on the mainland, Ganjeolgot and Bangeojin in Ulsan are the earliest. The times are calculated at sea level, so a hill or a mountain summit sees the sun a little earlier. If you are planning a New Year morning on the east coast, check the local festival status first: Pohang canceled its Homigot festival on December 28 because of the severe weather forecast.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-1.jpg" alt="People in winter coats watching the sunrise over the East Sea from a paved viewing deck behind a metal safety railing" width="1200" height="675" style="max-width:96vw;height:auto"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-1.jpg" alt="AI-assisted illustration of people in winter coats watching the sunrise over the East Sea from a fictional paved viewing deck behind a metal safety railing" width="1200" height="675" style="max-width:96vw;height:auto"/>
 
-Watching the sunrise from a railed viewing deck on Korea's east coast (fictional scene).
+AI-assisted illustration of a fictional railed viewing deck on Korea's east coast; not a real place or event.
 
 ## 2027 first sunrise times in Korea
 
