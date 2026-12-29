@@ -184,6 +184,11 @@
   {
    "file": "mobile-preview-1230.jpg",
    "note": "390×124 3타일 미리보기(대표·대안·05 카드) 판독 OK"
+  },
+  {
+   "file": "kc02-assets/readability-sheet-110-180.png",
+   "note": "110·180px 실제 픽셀 배치 판독 시트(선택 대표·대안, 기존 110/180 PNG 그대로 — 재생성 0)"
   }
- ]
+ ],
+ "revision_note": "2026-12-30 07:05 KST 마야 06:47 지시 보강 재제출 — JPG·PNG 바이트 무변경, readability-sheet-110-180.png만 추가"
 }
