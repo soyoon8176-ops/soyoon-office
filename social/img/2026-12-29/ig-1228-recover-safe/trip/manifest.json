@@ -1,0 +1,127 @@
+{
+ "id": "ig-1228-recover-safe-trip",
+ "type": "ig_carousel_safe_cut_recovery_submission",
+ "status": "review_pending",
+ "approval": null,
+ "queue_written": false,
+ "published": false,
+ "created_at_kst": "2026-12-29T11:30:00+09:00",
+ "account": "tripbudgetnote",
+ "handle": "tripbudgetnote",
+ "character": "다인",
+ "topic": "수하물 무게 초과 요금 피하는 확인 순서",
+ "source": {
+  "repo": "hyungwook3/pickle-publish-queue",
+  "commit": "6cb9d6c096024f81be7df1d27520cebe9611d316",
+  "commit_short": "6cb9d6c",
+  "dir": "queue/video_incoming/carousel-2026-12-28-1224",
+  "submitted_slack_thread_ts": "1798428965.773269",
+  "maya_review_ts": "1798429280.267549",
+  "maya_hold_ts": "1798444378.422199",
+  "maya_reissue_ts": "1798510545.041559"
+ },
+ "recovery_basis": "마야 12/28 12:41 검수 지적 + 16:52 HOLD 5컷(trip3·salon3·home1/2/4) + 12/29 11:15:45 지시. 위험컷·HOLD 컷 제외, 안전한 기존 슬라이드만 바이트 그대로 회수, 캡션만 최소 안전 수정. 재생성 0회.",
+ "kept_slides": [
+  {
+   "order": 1,
+   "source_slide": 1,
+   "file": "tripbudgetnote-1.jpg",
+   "page_badge": "01/04",
+   "title": "공항에서 짐 무게로 추가 요금 내기 싫다면",
+   "bytes": 318214,
+   "sha256": "5ffff7c00479375dbe49935fbf692945013b648723a261739b778160abb43ff7",
+   "source_manifest_sha256": "5ffff7c00479375dbe49935fbf692945013b648723a261739b778160abb43ff7",
+   "byte_identical_to_original": true,
+   "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-1.jpg",
+   "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-1.jpg",
+   "note": "원본 6cb9d6c 바이트 그대로 보존(재생성 0회, 수정·크롭·번호 제거 없음)"
+  },
+  {
+   "order": 2,
+   "source_slide": 2,
+   "file": "tripbudgetnote-2.jpg",
+   "page_badge": "02/04",
+   "title": "허용 무게는 항공편마다 달라요",
+   "bytes": 306793,
+   "sha256": "1f733c526d6c95ab20276ee18a5bf83db42d9c191ddede120d054665bc2160db",
+   "source_manifest_sha256": "1f733c526d6c95ab20276ee18a5bf83db42d9c191ddede120d054665bc2160db",
+   "byte_identical_to_original": true,
+   "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-2.jpg",
+   "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-2.jpg",
+   "note": "원본 6cb9d6c 바이트 그대로 보존(재생성 0회, 수정·크롭·번호 제거 없음)"
+  },
+  {
+   "order": 3,
+   "source_slide": 4,
+   "file": "tripbudgetnote-4.jpg",
+   "page_badge": "04/04",
+   "title": "출발 전에 한 번 더 확인하세요",
+   "bytes": 357219,
+   "sha256": "119b7df8f5dcc0758876fa33660daf1c0d06d5bfe4221cf2ac0bdc229aa46adc",
+   "source_manifest_sha256": "119b7df8f5dcc0758876fa33660daf1c0d06d5bfe4221cf2ac0bdc229aa46adc",
+   "byte_identical_to_original": true,
+   "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-4.jpg",
+   "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-4.jpg",
+   "note": "원본 6cb9d6c 바이트 그대로 보존(재생성 0회, 수정·크롭·번호 제거 없음)"
+  }
+ ],
+ "excluded_slides": [
+  {
+   "source_slide": 3,
+   "file": "tripbudgetnote-3.jpg",
+   "sha256": "903dc691241a3b8cdb8c6b620d8e94b4b6af82dc7d4e097990cb3c3f4d04075d",
+   "bytes": 335305,
+   "page_badge": "03/04",
+   "category": "위험컷(부정확 실측 장면)",
+   "reason": "마야 12/28 12:41 검수: 캐리어 바퀴가 체중계 측정판 밖에 있어 부정확한 실측 장면 → 재렌더 지시. 16:52 HOLD·큐 투입 금지(마야 직접 대체 인수). 12/29 11:15:45 기존 위험컷 원본 재사용 금지.",
+   "maya_quote": "trip 3번: 캐리어 바퀴가 체중계 측정판 밖에 있어 부정확한 실측 장면. 모든 바퀴가 큰 저울 위에 있거나 휴대용 수하물저울로 정상 측정 장면 교체. 1·2·4 유지"
+  }
+ ],
+ "kept_count": 3,
+ "excluded_count": 1,
+ "caption": {
+  "file": "caption.txt",
+  "bytes": 846,
+  "sha256": "5e2fcdd0b07c3f7c9763864a5f8402f61e1bcf359bed51af6fb906210247267f",
+  "original_sha256": "e63f7c492823dc08e038f7aab1fc890ea274dffd6dba8a974b8a676ad6aa47ce",
+  "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/caption.txt",
+  "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/trip/caption.txt",
+  "changes": [
+   {
+    "type": "remove",
+    "original": "2. 집에서 캐리어 무게 재보기",
+    "reason": "제외된 3번 컷(집에서 체중계로 캐리어 무게 재기)과 직접 연결되는 문장이라 제거 후 목록 번호 재정렬(구 3번 → 새 2번)"
+   },
+   {
+    "type": "replace",
+    "original": "허용 무게와 초과 요금은 항공사·항공편·운임 조건마다 다를 수 있으니, 예약 화면과 항공사 안내를 기준으로 확인해 주세요.",
+    "new": "위탁 수하물과 기내 반입 수하물의 허용 무게·개수·크기, 반입 제한 품목은 항공사·항공편·운임 조건마다 다를 수 있으니, 예약 화면과 항공사 안내를 기준으로 확인해 주세요.",
+    "reason": "마야 12:41 지적: 캡션에 허용 개수·무게·크기 및 기내 제한도 조건대로 명시"
+   },
+   {
+    "type": "add",
+    "text": "출처 IATA 수하물 규정 안내 <https://www.iata.org/en/programs/ops-infra/baggage/passenger-baggage-rules/>",
+    "reason": "마야 12:41 제시 공식 근거(IATA passenger baggage rules)"
+   }
+  ]
+ },
+ "numbering_check": {
+  "page_badge_embedded_in_image": true,
+  "kept_page_badges": [
+   "01/04",
+   "02/04",
+   "04/04"
+  ],
+  "consistent_sequence": false,
+  "detail": "이미지 우상단에 01/04/02/04/04/04 가 박혀 있음(원본 총장수 표기 /04 유지). 제외컷 때문에 번호·총장수가 3장 시퀀스와 불일치.",
+  "note": "재생성 0회·파일 바이트 보존 원칙상 번호·총장수를 고칠 수 없음. 번호 재표기 또는 대체컷 제작은 마야 판정/일반 Chat 경로 필요."
+ },
+ "environment_limit": "클라우드 환경에서 ChatGPT 일반 Chat 직접 접속 불가 → 안전 대체 장면·문구 생성(프롬프트 투척) 불가. 기존 안전컷 바이트 보존 회수만 수행(재생성 0회).",
+ "proposed_slot_kst": "2026-12-29T13:00:00+09:00",
+ "slot_note": "12/29 queue/instagram 적재 0건(빈 슬롯) 기준 제안. 8-19-3 최소 1시간 간격·다른 계정 슬롯과 충돌 없음 확인 필요, 마야 확정 시각으로 대체.",
+ "candidate_variant_fingerprint": "0d04887a2ba1df9db877",
+ "fingerprint_basis": "Studio variant_fingerprint(queue 스키마: platform/account/caption/images(GitHub Pages URL)/hashtags/tags/publish_at/is_ai) — 제안 슬롯 기준 후보. 슬롯 확정 시 publish_at 반영 재계산 필요.",
+ "sufficient_for_carousel": true,
+ "raw_base_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip",
+ "pages_base_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/trip"
+}

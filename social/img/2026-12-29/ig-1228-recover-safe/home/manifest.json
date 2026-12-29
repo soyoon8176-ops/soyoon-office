@@ -1,0 +1,117 @@
+{
+ "id": "ig-1228-recover-safe-home",
+ "type": "ig_carousel_safe_cut_recovery_submission",
+ "status": "review_pending",
+ "approval": null,
+ "queue_written": false,
+ "published": false,
+ "created_at_kst": "2026-12-29T11:30:00+09:00",
+ "account": "home.curate.kr",
+ "handle": "home.curate.kr",
+ "character": "채원",
+ "topic": "욕실 거울 김서림",
+ "source": {
+  "repo": "hyungwook3/pickle-publish-queue",
+  "commit": "6cb9d6c096024f81be7df1d27520cebe9611d316",
+  "commit_short": "6cb9d6c",
+  "dir": "queue/video_incoming/carousel-2026-12-28-1224",
+  "submitted_slack_thread_ts": "1798428965.773269",
+  "maya_review_ts": "1798429280.267549",
+  "maya_hold_ts": "1798444378.422199",
+  "maya_reissue_ts": "1798510545.041559"
+ },
+ "recovery_basis": "마야 12/28 12:41 검수 지적 + 16:52 HOLD 5컷(trip3·salon3·home1/2/4) + 12/29 11:15:45 지시. 위험컷·HOLD 컷 제외, 안전한 기존 슬라이드만 바이트 그대로 회수, 캡션만 최소 안전 수정. 재생성 0회.",
+ "kept_slides": [
+  {
+   "order": 1,
+   "source_slide": 3,
+   "file": "home.curate.kr-3.jpg",
+   "page_badge": "03/04",
+   "title": "거울은 마른 천으로 한 방향으로 닦으세요",
+   "bytes": 270550,
+   "sha256": "b5032a4854f551b37c78d0343d07d415cebd230dab5eefd0f10eff3ff8ba7883",
+   "source_manifest_sha256": "b5032a4854f551b37c78d0343d07d415cebd230dab5eefd0f10eff3ff8ba7883",
+   "byte_identical_to_original": true,
+   "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/home/home.curate.kr-3.jpg",
+   "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/home/home.curate.kr-3.jpg",
+   "note": "원본 6cb9d6c 바이트 그대로 보존(재생성 0회, 수정·크롭·번호 제거 없음)"
+  }
+ ],
+ "excluded_slides": [
+  {
+   "source_slide": 1,
+   "file": "home.curate.kr-1.jpg",
+   "sha256": "3bb402b8cb510630db927b80a2addf8512c62b851e0af72f95ca45c3f39ac24d",
+   "bytes": 330261,
+   "page_badge": "01/04",
+   "category": "HOLD(문구 지적)",
+   "reason": "마야 12/28 12:41 지적: 1번 \"온도차 줄이기\" 설명을 실제 설명과 맞춰 정리 지시. 16:52 HOLD 5컷(trip3·salon3·home1/2/4)에 포함, 큐 투입 금지.",
+   "maya_quote": "home 4번: 습한 욕실 세면대 옆 코드 드라이어 장면 삭제, 환풍기 작동 점검 장면 교체. 2번 욕실문 개방 일괄 권고 대신 '샤워 중 환풍기, 끝난 뒤 외부로 환기' 및 창/환풍 구조 조건, 1번 온도차 줄이기는 실제 설명과 맞춰 정리."
+  },
+  {
+   "source_slide": 2,
+   "file": "home.curate.kr-2.jpg",
+   "sha256": "1b2097f1ea5ec8c18c596be52b28e7a294b25bf75465b7ba2ca7d6e6d8b4493c",
+   "bytes": 280441,
+   "page_badge": "02/04",
+   "category": "HOLD(문구 지적)",
+   "reason": "마야 12/28 12:41 지적: 2번 \"욕실문 개방 일괄 권고\" 대신 '샤워 중 환풍기, 끝난 뒤 외부로 환기' + 창/환풍 구조 조건으로 문구 교체 지시. 이미지에 박힌 문구를 재생성 없이 고칠 수 없어 제외. 16:52 HOLD 5컷 포함.",
+   "maya_quote": "2번 욕실문 개방 일괄 권고 대신 '샤워 중 환풍기, 끝난 뒤 외부로 환기' 및 창/환풍 구조 조건"
+  },
+  {
+   "source_slide": 4,
+   "file": "home.curate.kr-4.jpg",
+   "sha256": "148e995f68fb0f15587be23ec8e5888e1bd1720e0057ed607c8619f843d73141",
+   "bytes": 314021,
+   "page_badge": "04/04",
+   "category": "위험컷(젖은 세면대 옆 전기제품)",
+   "reason": "마야 12/28 12:41 검수: 습한 욕실 세면대 옆 코드 드라이어 장면 → 삭제·환풍기 작동 점검 장면 교체 지시. 16:52 HOLD·큐 투입 금지(마야 직접 대체 인수). 12/29 11:15:45 기존 위험컷 원본 재사용 금지.",
+   "maya_quote": "home 4번: 습한 욕실 세면대 옆 코드 드라이어 장면 삭제, 환풍기 작동 점검 장면 교체."
+  }
+ ],
+ "kept_count": 1,
+ "excluded_count": 3,
+ "caption": {
+  "file": "caption.txt",
+  "bytes": 952,
+  "sha256": "079e00dcae024de7d182b5331fb69afc227dae82a74e02b62686dbce8c82ef2a",
+  "original_sha256": "ce4f5afb31ca75ef45324012e58f27291bcb4982a117ca66c5d48f01362fcc74",
+  "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/home/caption.txt",
+  "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/home/caption.txt",
+  "changes": [
+   {
+    "type": "replace",
+    "original": "샤워 전부터 환풍기를 켜고, 끝난 뒤에도 한동안 켜두기.\\n욕실 문은 조금 열어두고, 거울은 마른 천으로 한 방향으로 닦기.",
+    "new": "샤워 중에는 환풍기를 켜고, 샤워가 끝난 뒤에는 창이나 환풍기로 외부로 환기하기.\\n거울은 마른 천으로 한 방향으로 닦기.",
+    "reason": "마야 12:41 지적: 욕실문 개방 일괄 권고 대신 '샤워 중 환풍기, 끝난 뒤 외부로 환기'로 교체"
+   },
+   {
+    "type": "add",
+    "text": "창·환풍기 구조는 집마다 다를 수 있으니, 사용 중인 욕실 구조에 맞게 환기해 주세요.",
+    "reason": "마야 12:41 지적: 창/환풍 구조 조건 명시"
+   },
+   {
+    "type": "add",
+    "text": "출처 Croydon Council 결로·곰팡이 안내 <https://www.croydon.gov.uk/housing/information-council-tenants/home-maintenance-safety-and-improvements/condensation-damp-and-mould>",
+    "reason": "마야 12:41 제시 공식 근거(Croydon condensation guide)"
+   }
+  ]
+ },
+ "numbering_check": {
+  "page_badge_embedded_in_image": true,
+  "kept_page_badges": [
+   "03/04"
+  ],
+  "consistent_sequence": false,
+  "detail": "이미지 우상단에 03/04 가 박혀 있음(원본 총장수 표기 /04 유지). 제외컷 때문에 번호·총장수가 3장 시퀀스와 불일치.",
+  "note": "재생성 0회·파일 바이트 보존 원칙상 번호·총장수를 고칠 수 없음. 번호 재표기 또는 대체컷 제작은 마야 판정/일반 Chat 경로 필요."
+ },
+ "environment_limit": "클라우드 환경에서 ChatGPT 일반 Chat 직접 접속 불가 → 안전 대체 장면·문구 생성(프롬프트 투척) 불가. 기존 안전컷 바이트 보존 회수만 수행(재생성 0회).",
+ "proposed_slot_kst": "2026-12-29T16:00:00+09:00",
+ "slot_note": "안전컷 1장(03/04)뿐이라 4장 캐러셀로는 부족. 1·2·4 대체컷 확보·승인 전에는 이 슬롯도 확정 불가.",
+ "candidate_variant_fingerprint": "3964a4949dcc292f4eab",
+ "fingerprint_basis": "Studio variant_fingerprint(queue 스키마: platform/account/caption/images(GitHub Pages URL)/hashtags/tags/publish_at/is_ai) — 제안 슬롯 기준 후보. 슬롯 확정 시 publish_at 반영 재계산 필요.",
+ "sufficient_for_carousel": false,
+ "raw_base_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/home",
+ "pages_base_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/home"
+}

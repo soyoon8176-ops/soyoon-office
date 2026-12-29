@@ -1,0 +1,104 @@
+{
+ "id": "2026-12-29-ig-1228-recover-safe",
+ "type": "ig_carousel_safe_cut_recovery_submission",
+ "status": "review_pending",
+ "approval": null,
+ "queue_written": false,
+ "published": false,
+ "created_at_kst": "2026-12-29T11:30:00+09:00",
+ "source_commit": "6cb9d6c",
+ "source_commit_full": "6cb9d6c096024f81be7df1d27520cebe9611d316",
+ "source_dir": "queue/video_incoming/carousel-2026-12-28-1224",
+ "instruction": {
+  "maya_2026_12_28_1241_review_ts": "1798429280.267549",
+  "maya_2026_12_28_1652_hold_ts": "1798444378.422199",
+  "maya_2026_12_29_111545_ts": "1798510545.041559",
+  "quote_111545": "trip/salon/home 3세트는 어제 마야 수정 실물의 저장 승인이 미완료되어 현재 실제 배치 파일·지문은 없습니다. 기존 위험컷(수하물 저울, 밀착 드라이기, 젖은 세면대 옆 전기제품) 원본은 재사용 금지. 소윤짱피클은 기존 안전한 승인 가능한 사진/캡션만 회수해 해당 컷을 제외 또는 일반 Chat에 안전 대체 장면·문구 요청, 정확 수정본을 12:00까지 먼저 제출하고 마야 검수 즉시 오늘 빈 슬롯 예약·공개 확인."
+ },
+ "counts": {
+  "trip": {
+   "kept": 3,
+   "excluded": 1
+  },
+  "salon": {
+   "kept": 3,
+   "excluded": 1
+  },
+  "home": {
+   "kept": 1,
+   "excluded": 3
+  }
+ },
+ "sets": {
+  "trip": {
+   "account": "tripbudgetnote",
+   "kept_count": 3,
+   "excluded_count": 1,
+   "kept": [
+    "trip/tripbudgetnote-1.jpg",
+    "trip/tripbudgetnote-2.jpg",
+    "trip/tripbudgetnote-4.jpg"
+   ],
+   "excluded": [
+    "tripbudgetnote-3.jpg"
+   ],
+   "kept_page_badges": [
+    "01/04",
+    "02/04",
+    "04/04"
+   ],
+   "caption_sha256": "5e2fcdd0b07c3f7c9763864a5f8402f61e1bcf359bed51af6fb906210247267f",
+   "caption_raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/caption.txt",
+   "candidate_variant_fingerprint": "0d04887a2ba1df9db877",
+   "proposed_slot_kst": "2026-12-29T13:00:00+09:00",
+   "manifest_raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/manifest.json",
+   "sufficient_for_carousel": true
+  },
+  "salon": {
+   "account": "salonbeautynote",
+   "kept_count": 3,
+   "excluded_count": 1,
+   "kept": [
+    "salon/salonbeautynote-1.jpg",
+    "salon/salonbeautynote-2.jpg",
+    "salon/salonbeautynote-4.jpg"
+   ],
+   "excluded": [
+    "salonbeautynote-3.jpg"
+   ],
+   "kept_page_badges": [
+    "01/04",
+    "02/04",
+    "04/04"
+   ],
+   "caption_sha256": "8169ae6f24fc2fe9e93cb2c0e5d4d9f1f4f46a4a6c38b65202bac6b04b6faabf",
+   "caption_raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/salon/caption.txt",
+   "candidate_variant_fingerprint": "388024a7b1bb12db2278",
+   "proposed_slot_kst": "2026-12-29T14:30:00+09:00",
+   "manifest_raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/salon/manifest.json",
+   "sufficient_for_carousel": true
+  },
+  "home": {
+   "account": "home.curate.kr",
+   "kept_count": 1,
+   "excluded_count": 3,
+   "kept": [
+    "home/home.curate.kr-3.jpg"
+   ],
+   "excluded": [
+    "home.curate.kr-1.jpg",
+    "home.curate.kr-2.jpg",
+    "home.curate.kr-4.jpg"
+   ],
+   "kept_page_badges": [
+    "03/04"
+   ],
+   "caption_sha256": "079e00dcae024de7d182b5331fb69afc227dae82a74e02b62686dbce8c82ef2a",
+   "caption_raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/home/caption.txt",
+   "candidate_variant_fingerprint": "3964a4949dcc292f4eab",
+   "proposed_slot_kst": "2026-12-29T16:00:00+09:00",
+   "manifest_raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/home/manifest.json",
+   "sufficient_for_carousel": false
+  }
+ }
+}
