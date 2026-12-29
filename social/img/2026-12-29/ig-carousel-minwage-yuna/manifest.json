@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-29-ig-carousel-minwage-yuna",
+ "request_id": "2026-12-26T0905-shorts-02-pickle",
+ "type": "ig_carousel_review_submission",
+ "status": "review_pending",
+ "approval": null,
+ "queue_written": false,
+ "published": false,
+ "title": "2027 최저시급 10,700원 — 1월부터 달라지는 것 (유나, 인스타 캐러셀 5장 전환)",
+ "created_at_kst": "2026-12-29T11:18:00+09:00",
+ "authorization": "주인님 2026-12-29 10:56~57 직접 정정(#블로그-유튜브 thread 1798506124.543679): 누적 영상 4편 MP4 추가 생성/립싱크 중단 → 기존 캐러셀 대체 기준(2-2-6)으로 11:15까지 첫 실물. 마야 10:59 응답(1798509626.387229) 동일 전환.",
+ "account": "soyoon8176",
+ "spec": {
+  "canvas": "1080x1350 (4:5)",
+  "slides": 5,
+  "safe_margin": {
+   "x0": 60,
+   "x1": 1020,
+   "y0": 80,
+   "y1": 1270
+  },
+  "ig_badge_free_zone": "x>840, y<180 비움(overlay alpha 0 검증)",
+  "ai_label": "AI 활용(좌하단 pill)",
+  "page": "01/05~05/05(우하단 pill)",
+  "affiliate_links": 0,
+  "single_color_text_card": false
+ },
+ "fixed_character": {
+  "name": "유나",
+  "v3_sheet_sha256": "a47cb931f5fdc9977900c828d0b2c2bdabdc225e40b2cc5de0061a135e410993",
+  "anchor": "2026-12-29-minwage-yuna-cut1-anchor-916.png (SHA-256 fea2980cab9ee65f9013e85e55e6103a0b09c09b364c2fcc6d22ac42910d27a0, 756x1344)"
+ },
+ "generation": {
+  "images_calls_total": 4,
+  "note": "슬라이드 1 = 기존 앵커(2026-12-29 10:24 images --edit 1회 산출) 4:5 크롭. 슬라이드 2~5 = 같은 앵커를 --edit 참조로 4장 병렬 생성(2026-12-29 11:07 KST). 추가 영상/MP4/립싱크 0회. 클라우드 환경에서 ChatGPT 일반 Chat 직접 접속 불가 → Pickle images로 최소 생성(주인님 10:56~57 지침의 \"실제 한도 소진 때만 피클 이미지 예외\"에 해당)."
+ },
+ "slides": [
+  {
+   "n": 1,
+   "page": "01/05",
+   "title": [
+    "2027년 최저시급,",
+    "10,700원이에요"
+   ],
+   "sub": [
+    "2027년 1월 1일부터 적용",
+    "올해 10,320원보다 380원(3.7%) 올라요"
+   ],
+   "source": "anchor 4:5 top crop"
+  },
+  {
+   "n": 2,
+   "page": "02/05",
+   "title": [
+    "380원(3.7%) 올랐어요"
+   ],
+   "sub": [
+    "올해 10,320원보다 380원 인상",
+    "3년 만에 다시 3%대로 왔어요"
+   ],
+   "scene": "스마트폰 화면을 손가락으로 가리키며 설명"
+  },
+  {
+   "n": 3,
+   "page": "03/05",
+   "title": [
+    "월 2,236,300원이에요"
+   ],
+   "sub": [
+    "주 40시간 기준 · 월 209시간, 주휴수당 포함 세전",
+    "하루 8시간이면 85,600원이에요"
+   ],
+   "scene": "계산기·수첩 앞에서 계산"
+  },
+  {
+   "n": 4,
+   "page": "04/05",
+   "title": [
+    "업종별 차등 없이 적용"
+   ],
+   "sub": [
+    "원칙 적용 · 법정 수습 감액·인가 적용제외는 별도 확인",
+    "적게 주면 3년 이하 징역 또는 2천만 원 이하 벌금"
+   ],
+   "scene": "고개 기울여 조건 확인 제스처"
+  },
+  {
+   "n": 5,
+   "page": "05/05",
+   "title": [
+    "1월 급여명세서부터 확인"
+   ],
+   "sub": [
+    "고용노동부 최저임금 모의계산기 · 상담·신고 1350",
+    "내 시급이 맞는지 궁금하면 댓글로 물어보세요"
+   ],
+   "scene": "엄지 척 격려 미소"
+  }
+ ],
+ "sources": [
+  "https://www.minimumwage.go.kr/ (최저임금위원회 결정현황: 2027.1.1~12.31 시간급 10,700원·일급 85,600원·월급 2,236,300원(209시간)·인상률 3.7%(380원))",
+  "고용노동부 고시 제2026-60호(2026.8.5)",
+  "https://www.law.go.kr/법령/최저임금법 제5·6·7·28조",
+  "요청 JSON revision 2 (2026-12-26T0905-shorts-02-pickle)"
+ ],
+ "unverified": [
+  "전 슬라이드 문구·수치 육안 검수 필요",
+  "4~5장 문구는 2-2-6 오버레이 자동 검증(세이프영역·IG존 alpha 0) 통과, 마야 최종 검수 대기"
+ ],
+ "files": {
+  "out/soyoon8176-1.jpg": {
+   "bytes": 500627,
+   "sha256": "2f0c5ff60f8b142fe11e312f52d5e0094eb8e1215393be6db3dc97be315cc8a8",
+   "fingerprint": "2f0c5ff60f8b142fe11e"
+  },
+  "out/soyoon8176-2.jpg": {
+   "bytes": 492995,
+   "sha256": "190c30016679938e2b9a1cb66989805b1e1d28d1abae8d43d3afb1e9a48528c2",
+   "fingerprint": "190c30016679938e2b9a"
+  },
+  "out/soyoon8176-3.jpg": {
+   "bytes": 546268,
+   "sha256": "83aece69d6c69f7658b002d20b0d40fc9c2aac1642fdbd495120d202b0b510e7",
+   "fingerprint": "83aece69d6c69f7658b0"
+  },
+  "out/soyoon8176-4.jpg": {
+   "bytes": 547032,
+   "sha256": "6b59bb34a32cf75b7074279db059b16cf91fd71f8499245b1cffe28433aaf30c",
+   "fingerprint": "6b59bb34a32cf75b7074"
+  },
+  "out/soyoon8176-5.jpg": {
+   "bytes": 520025,
+   "sha256": "e33a19eedb12ea74523a5bd5d599fc4ca2a07208128e9d705c36b1e8409d732a",
+   "fingerprint": "e33a19eedb12ea74523a"
+  },
+  "out/soyoon8176-contact.jpg": {
+   "bytes": 335543,
+   "sha256": "162ed7b8068eedfe80d9ed789b5914931fd821baaf5320053d1242620a4dc7b3"
+  },
+  "caption.txt": {
+   "bytes": 1721,
+   "sha256": "d081b7d8dce17cbaabe4ddb884f907f4d8581ab69f4f5aa52518d6a9281b1a22"
+  },
+  "build/overlay_config.json": {
+   "bytes": 3820,
+   "sha256": "56ef5d8497bbb3b4ba5750ee6939788e675cf54f1a9899ab646f1547962d56f0"
+  }
+ },
+ "next": "마야 PASS 후에만 queue/ig 적재·예약. 나머지 3편(빈티지펌·강진~광주·잔머리펌) 순차 캐러셀 전환 예정."
+}
