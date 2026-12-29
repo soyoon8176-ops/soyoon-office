@@ -26,7 +26,7 @@
    "slot_kst": "10:30",
    "publish_at": "2026-12-30T10:30:00+09:00",
    "title": "연말정산 1월 15일 개통, 19일 동의와 22일 자료 차이",
-   "category": "생활경제·정책",
+   "category": "생활·가전 꿀팁",
    "tags": [
     "연말정산간소화",
     "2026년귀속연말정산",
@@ -34,13 +34,13 @@
     "연말정산일괄제공",
     "연말정산일정"
    ],
-   "fingerprint": "9afd7f7aebe32dcf5e9b",
+   "fingerprint": "ad8bcfcfa9e95a30cab5",
    "status": "review_pending",
    "review_status": "pending_maya_review",
    "approval": null,
    "json_path": "kculturenote/review/2026-12-30/2026-12-30T1030-naver-kculturenote-01.json",
    "txt_path": "kculturenote/review/2026-12-30/2026-12-30T1030-naver-kculturenote-01.txt",
-   "json_sha256": "7e910f6740eb2a78959f1c27bae8209e4bc8187ff9e5aded6f48b2b57157f23b",
+   "json_sha256": "b68accad5b39c79284df700f395a92e89da389a293dd655506466a78683ce7a4",
    "txt_sha256": "68f332b3aba996a6b9675d3f9812e0bc93cccb7d17c42db07d071bc76d5539ea",
    "body_html_sha256": "6bd8ef252fdc0bc9fe1044c3908eb915cad5b76e001032a9b10fc76c3f6a3906",
    "body_text_sha256": "68f332b3aba996a6b9675d3f9812e0bc93cccb7d17c42db07d071bc76d5539ea",
@@ -78,7 +78,23 @@
      "sha256": "0aaae4a8331e66f68487d5012b8c03a4de6badebc5310fe68a0adce0c9532bd2"
     }
    ],
-   "queue_loaded": false
+   "queue_loaded": false,
+   "canonical": {
+    "team": "소윤짱",
+    "is_ai": true,
+    "privacy": "public",
+    "visibility": "전체공개",
+    "category": "생활·가전 꿀팁",
+    "category_no": 1,
+    "category1": "생활·가전 꿀팁",
+    "category2": "IT·디지털 활용",
+    "category3": "건강·수면·관리",
+    "category_alias": "생활경제·정책",
+    "topic": "비즈니스·경제",
+    "topic_no": 33,
+    "fingerprint": "ad8bcfcfa9e95a30cab5",
+    "source_mapping": "2026-12-29 17:03:34 KST 마야 #블로그-유튜브: KC05 국민연금(생활경제·정책 원고) 실제 예약 = 생활·가전 꿀팁1 / 공식 비즈니스·경제33"
+   }
   },
   {
    "kind": "threads_info",

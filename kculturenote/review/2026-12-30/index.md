@@ -1,11 +1,11 @@
 # 2026-12-30 kculturenote KC01 교정본 검수 제출 — 정확 JSON/TXT · DataLab XLSX 3건 · 1080 표준 출력 6장
 
 - 작성: 소윤짱피클 (2026-12-30 05:10 KST) · 상태: **review_pending / approval null / queue 미적재**
-- 원고 ID: `2026-12-30T1030-naver-kculturenote-01` · 슬롯 `10:30` KST · 목적 검색형 · 카테고리 `생활경제·정책` · 제목 33자
+- 원고 ID: `2026-12-30T1030-naver-kculturenote-01` · 슬롯 `10:30` KST · 목적 검색형 · 카테고리 `생활·가전 꿀팁`(category1, categoryNo 1) · 공식 주제 `비즈니스·경제`(33) · 제목 33자
 - 제목: **연말정산 1월 15일 개통, 19일 동의와 22일 자료 차이** (제목 후보 2안 중 B 선정)
 - 태그 5개: `연말정산간소화`, `2026년귀속연말정산`, `홈택스`, `연말정산일괄제공`, `연말정산일정`
-- **fingerprint(variant_fingerprint)**: `9afd7f7aebe32dcf5e9b` = sha256(title + body_html)[:20]
-- JSON: `kculturenote/review/2026-12-30/2026-12-30T1030-naver-kculturenote-01.json` — 11,783B — sha256 `7e910f6740eb2a78959f1c27bae8209e4bc8187ff9e5aded6f48b2b57157f23b`
+- **Studio variant_fingerprint**: `ad8bcfcfa9e95a30cab5` (실제 Studio `variant_fingerprint()` 재계산 — team `소윤짱`·is_ai `true`·privacy `public`(전체공개)·category `생활·가전 꿀팁`·topic `비즈니스·경제`33 포함. 이전 제출값 `9afd7f7aebe32dcf5e9b`는 sha256(title+body_html)[:20]로 대체됨. team/is_ai/공개 없는 상태의 Studio 지문은 `54811d4954b6659ee8fa`<br>· 매핑 근거: 2026-12-29 17:03:34 KST 마야 #블로그-유튜브 — KC05 국민연금(생활경제·정책 원고) 실제 예약 카테고리 `생활·가전 꿀팁`1 / 공식 주제 `비즈니스·경제`33
+- JSON: `kculturenote/review/2026-12-30/2026-12-30T1030-naver-kculturenote-01.json` — 12,174B — sha256 `b68accad5b39c79284df700f395a92e89da389a293dd655506466a78683ce7a4` (canonical: team `소윤짱` · is_ai `true` · privacy `public`/visibility `전체공개` · category1 `생활·가전 꿀팁`/categoryNo 1 · category2 `IT·디지털 활용` · category3 `건강·수면·관리` · topic `비즈니스·경제`33 · title·body_html·tags·이미지 5장 100% 동일)
 - TXT: `kculturenote/review/2026-12-30/2026-12-30T1030-naver-kculturenote-01.txt` — sha256 `68f332b3aba996a6b9675d3f9812e0bc93cccb7d17c42db07d071bc76d5539ea` (= body_text_sha256)
 - body_html sha256: `6bd8ef252fdc0bc9fe1044c3908eb915cad5b76e001032a9b10fc76c3f6a3906` · body_plain_chars `1441` · backslash 0 · 가운뎃점 0 · 앵커 2개(국세청 공식)
 
