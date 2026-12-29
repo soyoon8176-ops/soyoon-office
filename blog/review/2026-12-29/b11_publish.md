@@ -4,7 +4,7 @@
 
 질병관리청 국가건강정보포털과 대한척추외과학회 안내를 바탕으로, 하루 3분 동안 할 순서를 정리했어요. 여기서 말하는 '하루 3분'은 이 글에서 제안하는 자체 예시예요. 목 통증이나 팔 저림 같은 신경 증상이 있으면 스트레칭 전에 먼저 의료기관에서 진료를 받으세요.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b11-1.jpg" alt="사무실 책상 앞에서 벽에 등을 대고 턱을 당기며 목 스트레칭하는 사람" width="1200" height="675" style="max-width:96vw;height:auto"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b11-1.jpg" alt="사무실 책상 앞에서 벽에 등을 대고 턱을 당기며 목 스트레칭하는 사람" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
 
 책상 앞에서 턱을 당기며 목 스트레칭하는 모습(가상 장면).
 
@@ -45,7 +45,7 @@
 
 동작은 목 주변 근육이 가볍게 늘어난다는 느낌이 들 정도로만 해요. 뻐근한 느낌이 들 정도로 과도하게 늘리면 오히려 부상이 생길 수 있다고 질병관리청은 경고해요. 통증이 생기는 동작은 하지 마세요.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b11-2.jpg" alt="문틀 양쪽에 팔을 대고 가슴을 여는 스트레칭을 하는 사람" width="1200" height="675" style="max-width:96vw;height:auto"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b11-2.jpg" alt="문틀 양쪽에 팔을 대고 가슴을 여는 스트레칭을 하는 사람" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
 
 AI 활용 이미지이며 실제 의료기관이나 치료 장면이 아니에요.
 

@@ -1,16 +1,26 @@
-# 2026-12-29 Google Blogger 배치 B (07~11) 검수 제출본 v3 (5편) — 마야 08:54:33 rev2 재검수 잔여 5건 반영
+# 2026-12-29 Google Blogger 배치 B (07~11) 검수 제출본 v4 (5편) — 마야 10:00:42 지적 최소 수정(max-width:100% 10건·360px 넘침 0·12/28 표기)
 
-제출: 2026-12-29 **v3** (기존 `30f15c7` 대비) · 소윤짱피클 · **라이브 발행 안 함(마야 검수 대기, Blogger API 발행 금지 · `review_pending` · `approval: null` · `publish_blocked: true`)**
+제출: 2026-12-29 **v4** (기존 `d4d3ddf` 대비 최소 수정) · 소윤짱피클 · **라이브 발행 안 함(마야 검수 대기, Blogger API 발행 금지 · `review_pending` · `approval: null` · `publish_blocked: true`)**
 
 대상: 홀수일 Blogger `rlatkfk6` 11편 중 배치 B `07~11` (예정 **11:30~12:30 KST 유지**) · 이미지 10장(2장/편, 1200×675 JPEG) — 대표 5장 후킹 텍스트 오버레이 + 우하단 AI 배지, 나머지 5장은 AI 배지 유지
 
-| 슬롯 | 번호 | 블로그 (ID) | 제목(v3 적용안) | 지문 (sha256(title+html)[:20]) | 분량 | rev |
+| 슬롯 | 번호 | 블로그 (ID) | 제목(v4 적용안) | 지문 (sha256(title+html)[:20]) | 분량 | rev |
 |---|---|---|---|---|---|---:|---|
-| 11:30 | 07 | 자동차·차량 관리 (`5365110064128477779`) | 자동차 와이퍼 교체 시기, 1년 주기와 그 전에 확인할 세 가지 | `52964f193923eeab8f30` | 공백 제외 3,014자 | 3 |
-| 11:45 | 08 | K-Beauty & Korean Hair (`2321119432325648181`) | Korean Hair Care Order: Shampoo, Conditioner, Hair Oil | `4799b905b8f6194e25fe` | 1,343 words | 3 |
-| 12:00 | 09 | Korea Travel & Local Tips (`5643111973571669124`) | First Sunrise 2027 in Korea: Mainland Times and Best Spots | `1fcb50f8b1c7e1379b7a` | 1,346 words | 3 |
-| 12:15 | 10 | K-Food & Home Cooking (`326519846683757190`) | Galbijjim for New Year: 4:4:2 Sauce Ratio and Simmer Time | `a1ac67a4eeb9726b913d` | 1,677 words | 3 |
-| 12:30 | 11 | 하루 건강 습관 (`4907453234006120951`) | 거북목 스트레칭, 하루 3분 턱 당기기와 가슴 열기 순서 | `bdaab2c50501ac182c42` | 공백 제외 2,748자 | 3 |
+| 11:30 | 07 | 자동차·차량 관리 (`5365110064128477779`) | 자동차 와이퍼 교체 시기, 1년 주기와 그 전에 확인할 세 가지 | `0eee8d941564317fff1b` | 공백 제외 3,014자 | 4 |
+| 11:45 | 08 | K-Beauty & Korean Hair (`2321119432325648181`) | Korean Hair Care Order: Shampoo, Conditioner, Hair Oil | `644612305254e2c2fadc` | 1,343 words | 4 |
+| 12:00 | 09 | Korea Travel & Local Tips (`5643111973571669124`) | First Sunrise 2027 in Korea: Mainland Times and Best Spots | `963c71e01abc707c66e5` | 1,345 words | 4 |
+| 12:15 | 10 | K-Food & Home Cooking (`326519846683757190`) | Galbijjim for New Year: 4:4:2 Sauce Ratio and Simmer Time | `435a5ac4f312d40ebcc6` | 1,677 words | 4 |
+| 12:30 | 11 | 하루 건강 습관 (`4907453234006120951`) | 거북목 스트레칭, 하루 3분 턱 당기기와 가슴 열기 순서 | `aff393feefa668d14719` | 공백 제외 2,748자 | 4 |
+
+## v4 변경 (마야 10:00:42 지적 최소 수정)
+
+- **공통 (5편 전부·이미지 10개)**: 최종 HTML(`meta.html`) 이미지 10개 `max-width:96vw;height:auto` → **`max-width:100%;height:auto;box-sizing:border-box`** 전부 교체. 최종 HTML·`_publish.md`에 `96vw` 잔존 0, 편당 2개·총 10개 적용. 제목·검색설명·본문·이미지 파일 무변경(이미지 재생성 0).
+- **정확 HTML/MD/meta 일치**: `meta.html == md_to_html(publish.md)` · `html_sha256`·`publish_md_sha256`·`fingerprint(sha256(title+html)[:20])` 새로 산출 · `body_plain_chars`/`word_count` 재산출. 최종 HTML 정확본 `b07.html`~`b11.html`도 같이 제출.
+- **360px 실제 넘침 0 실측**: 360px iframe(Chromium)에 5편 HTML을 렌더해 `scrollWidth <= clientWidth` 확인 → 07~11 전부 `clientWidth=scrollWidth=360px`, 가로 넘침 **0px**. 실측 페이지: https://soyoon8176-ops.github.io/soyoon-office/blog/review/2026-12-29/overflow360_b07to11_test.html
+  - 실측 중 **09**에서 긴 URL 원문 표기(`https://www.weather.go.kr/w/weather/forecast/short-term.do`)가 목록 항목 안에서 35px 넘침 → 같은 URL을 마크다운 링크 `[short-term forecast page](...)`로 전환해 넘침 0으로 수정(URL·근거 유지, 공백 제외 6,770→6,711자 · words 1,346→1,345).
+- **07·11 `12/28=0` 표기**: "집계 미반영" 단정 제거 → `evidence.datalab_12_28.status` = `별도 미확인 (12/28=0, 집계 반영 여부 단정 안 함)` · note = "확인 가능한 12/27 이전 수치(12/15~27)만 사용"으로 수정. `datalab-batch-b.md`·`.json`의 같은 표현도 동일하게 정정.
+- **08·09·10**: Google Trends 429 실측 미확인 · `별도 검색 수요 테스트 후보` 표시 유지(재시도 0). 07·11의 `datalab_12_28.value=0`/`available=false` 사실값은 유지하되 단정 표현만 제거.
+- **게이트**: `tools/blogger_gate.py` **5/5 PASS** — 게이트 입력에서 이미지 태그의 CSS 속성 `max-width:100%;height:auto;box-sizing:border-box`만 제거해 검사(금칙어 `100%`가 본문이 아닌 CSS 속성 오탐이므로). 본문 금칙어·상투어 0.
 
 ## v3 보완 (마야 08:54:33 잔여 5건 + 공통 B)
 
@@ -32,10 +42,13 @@
 
 ---
 
-## 07) 자동차·차량 관리 `5365110064128477779` (11:30) — 지문 `52964f193923eeab8f30` (rev 3)
+## 07) 자동차·차량 관리 `5365110064128477779` (11:30) — 지문 `0eee8d941564317fff1b` (rev 4)
 
 - 제목: 자동차 와이퍼 교체 시기, 1년 주기와 그 전에 확인할 세 가지 (35자)
 - 검색 설명(152자): 국토교통부는 자동차 와이퍼 수명을 12개월 미만으로 보고 1년 주기 교체를 권해요. 소음, 줄 남음, 물 스밈이 있으면 유리와 블레이드를 먼저 닦고 그래도 그대로면 교체할 때예요. 겨울철 와이퍼는 얼음을 완전히 녹인 뒤 차종 설명서 허용 시에만 서비스 위치에서 점검하세요.
+
+### v4 보완
+- 최종 HTML 이미지 2개 CSS 교체(96vw 0) · `12/28=0` "집계 미반영" 단정 제거 → 확인 가능한 12/27 이전 수치와 별도 미확인 표시(메타 evidence.datalab_12_28·datalab-batch-b.md/json).
 
 ### v3 보완
 - **주차 시 와이퍼 세우기 → 설명서 허용 시에만 서비스 위치**: 표 3행 `차종 설명서 허용 시에만 서비스 위치 사용, 얼음은 완전히 녹인 뒤 점검` · 겨울 관리 `차종 설명서에서 허용하는 경우에만 서비스 위치를 이용해 세우고, 손으로 직접 들어 올리거나 설명서가 금지한 차종은 세우지 마세요` · 체크리스트 `겨울철 주차 시 와이퍼는 차종 설명서 허용 시에만 서비스 위치를 이용해 세웠어요`.
@@ -51,7 +64,7 @@
 - **B안(대안)**: `1년 주기 vs 증상 점검 / 서비스 위치 확인 필수`
 
 ### 파일 SHA
-- MD sha256 `a8018d5976ff6004…` · meta sha256 `6b21070b36d247a7…` · html sha256 `7c919a1fcecd4785…`
+- MD sha256 `582cadb945ffcbfc…` · meta sha256 `6046fafc031db27c…` · html sha256 `8db1443b03659634…`
 - b07-1.jpg (199,945B) `14b34db14907b5b9d1c27927262b64d0526900a0f734fd8c3a908823f2c0724a`
   - ALT: 겨울 아침 성에 낀 앞유리에 제상 스프레이를 뿌리는 장갑 낀 손, 와이퍼는 유리에 내려진 채
 - b07-2.jpg (192,944B) `63d855cfa37dd71eb91e19cf6731b9e99389054aab51954b272824b620711f08`
@@ -59,10 +72,13 @@
 
 ---
 
-## 08) K-Beauty & Korean Hair `2321119432325648181` (11:45) — 지문 `4799b905b8f6194e25fe` (rev 3)
+## 08) K-Beauty & Korean Hair `2321119432325648181` (11:45) — 지문 `644612305254e2c2fadc` (rev 4)
 
 - 제목: Korean Hair Care Order: Shampoo, Conditioner, Hair Oil (54 chars)
 - 검색 설명(147자): Korean hair care routine order: shampoo the scalp, condition for your hair type, then hair oil and an optional leave-in scalp tonic, with AAD tips.
+
+### v4 보완
+- 최종 HTML 이미지 2개 CSS 교체(96vw 0) · Google Trends 429 실측 미확인·`별도 검색 수요 테스트 후보` 유지(재시도 0).
 
 ### v3 보완
 - **대표컷 문구**: `Shampoo the scalp.` / `Condition the ends.` → `Shampoo the scalp.` / `Condition for your hair type.` (b08-1 재합성, AI-assisted 배지 유지).
@@ -77,7 +93,7 @@
 - **B안(대안)**: `KOREAN HAIR CARE ORDER / Scalp, hair type, oil`
 
 ### 파일 SHA
-- MD sha256 `ccbecf48c11f0703…` · meta sha256 `a5b86a8b0784b04e…` · html sha256 `c06a69cf4f6b73bb…`
+- MD sha256 `474caed7ec77a068…` · meta sha256 `2bc2643bc5433fd2…` · html sha256 `db5974973234120a…`
 - b08-1.jpg (140,395B) `8871e383926b9cc0bd7bb060414eede6257e2f3a37dac1680065f6dde9fea68d`
   - ALT: Woman massaging shampoo into her scalp with fingertips at a bathroom sink
 - b08-2.jpg (116,994B) `f4b82fa68d25c100505448e29c2274c4fb4301ea8feb9447164540eb565a6f3b`
@@ -85,10 +101,13 @@
 
 ---
 
-## 09) Korea Travel & Local Tips `5643111973571669124` (12:00) — 지문 `1fcb50f8b1c7e1379b7a` (rev 3)
+## 09) Korea Travel & Local Tips `5643111973571669124` (12:00) — 지문 `963c71e01abc707c66e5` (rev 4)
 
 - 제목: First Sunrise 2027 in Korea: Mainland Times and Best Spots (58 chars)
 - 검색 설명(153자): First sunrise 2027 in Korea: mainland first at 7:31 a.m. at Ganjeolgot in Ulsan, 7:39 a.m. at Jeongdongjin, plus festival and Homigot cancellation notes.
+
+### v4 보완
+- 최종 HTML 이미지 2개 CSS 교체(96vw 0) · 360px 실측에서 35px 넘침이던 긴 URL 원문 표기를 마크다운 링크로 전환(넘침 0, URL 유지) · Google Trends 429 실측 미확인·`별도 검색 수요 테스트 후보` 유지.
 
 ### v3 보완
 - **영문 제목 58자**: `First Sunrise 2027 in Korea: Mainland Times and Best Spots` (기존 65자).
@@ -104,7 +123,7 @@
 - **B안(대안)**: `Sunrise 7:31 a.m. / Homigot Festival Canceled`
 
 ### 파일 SHA
-- MD sha256 `79a135627db1f0dc…` · meta sha256 `36faeaf138d572f4…` · html sha256 `a44db6a3a6cc5fcb…`
+- MD sha256 `5be27e8007338fc1…` · meta sha256 `24304b5a0ccd509f…` · html sha256 `c6943a1c346257ca…`
 - b09-1.jpg (175,730B) `5e8e79cf745663e4cbffaecaf7ca71a6543ae09317a29d5d90545a982d242b80`
   - ALT: AI-assisted illustration of people in winter coats watching the sunrise over the East Sea from a fictional paved viewing deck behind a metal safety railing
 - b09-2.jpg (167,692B) `5ea3f7a19608bca694452d458fac05b712c7e61a1ca32f057b7e650ec26743c0`
@@ -112,10 +131,13 @@
 
 ---
 
-## 10) K-Food & Home Cooking `326519846683757190` (12:15) — 지문 `a1ac67a4eeb9726b913d` (rev 3)
+## 10) K-Food & Home Cooking `326519846683757190` (12:15) — 지문 `435a5ac4f312d40ebcc6` (rev 4)
 
 - 제목: Galbijjim for New Year: 4:4:2 Sauce Ratio and Simmer Time (57 chars)
 - 검색 설명(148자): Galbijjim is a Korean braised short rib dish for holidays. Get a 4:4:2 sauce ratio for 1 kg of ribs, simmer times, safe storage and tender-pot tips.
+
+### v4 보완
+- 최종 HTML 이미지 2개 CSS 교체(96vw 0) · Google Trends 429 실측 미확인·`별도 검색 수요 테스트 후보` 유지(재시도 0).
 
 ### v3 보완
 - **영문 제목 57자**: `Galbijjim for New Year: 4:4:2 Sauce Ratio and Simmer Time` (기존 78자).
@@ -130,7 +152,7 @@
 - **B안(대안)**: `1 kg short ribs / 4 soy · 4 pear · 2 sugar`
 
 ### 파일 SHA
-- MD sha256 `56faee1aa92ef3e5…` · meta sha256 `153536d200ab9a66…` · html sha256 `7d0191f73c4032bc…`
+- MD sha256 `29ed7dd59ba87b46…` · meta sha256 `f6e3bc0d2fe4dba4…` · html sha256 `6565a30892e66a9a…`
 - b10-1.jpg (221,201B) `03c207fb283f5f8f034ccb644b345fa96f17e38dd835ffc4c708cf1a5f6b1540`
   - ALT: Korean braised beef short ribs with radish, carrot and shiitake mushrooms simmering in a dark pot
 - b10-2.jpg (218,756B) `6d6439b7e64331cabff7742fb60aa9afb8594654261fac63e4e6f486faa5c4b4`
@@ -138,10 +160,13 @@
 
 ---
 
-## 11) 하루 건강 습관 `4907453234006120951` (12:30) — 지문 `bdaab2c50501ac182c42` (rev 3)
+## 11) 하루 건강 습관 `4907453234006120951` (12:30) — 지문 `aff393feefa668d14719` (rev 4)
 
 - 제목: 거북목 스트레칭, 하루 3분 턱 당기기와 가슴 열기 순서 (31자)
 - 검색 설명(124자): 거북목 증후군은 고개를 숙인 자세가 쌓여 생겨요. 질병관리청 국가건강정보포털과 대한척추외과학회 안내를 바탕으로 턱 당기기, 날개뼈 모으기, 가슴 열기 스트레칭을 하루 3분 순서로 정리했어요. 통증이 있으면 진료를 받으세요.
+
+### v4 보완
+- 최종 HTML 이미지 2개 CSS 교체(96vw 0) · `12/28=0` "집계 미반영" 단정 제거 → 확인 가능한 12/27 이전 수치와 별도 미확인 표시(메타 evidence.datalab_12_28·datalab-batch-b.md/json).
 
 ### v3 보완
 - **이미지 문구 가운뎃점 제거**: `거북목 스트레칭` / `턱 당기기, 가슴 열기` (b11-1 재합성, AI 활용 배지 유지).
@@ -156,7 +181,7 @@
 - **B안(대안)**: `턱 당기기 30초 / 가슴 열기 60초`
 
 ### 파일 SHA
-- MD sha256 `593c9cb22d803d39…` · meta sha256 `cf45f7b7bfa1977b…` · html sha256 `93d368fd62505a62…`
+- MD sha256 `4954397b08036a3c…` · meta sha256 `94dd1322484ec20d…` · html sha256 `ba86ee6d3ecc1dcc…`
 - b11-1.jpg (121,066B) `976f227f7de9e6e6260d7f72694e520c9c0d5f25846629d60b91b603a808fbb6`
   - ALT: 사무실 책상 앞에서 벽에 등을 대고 턱을 당기며 목 스트레칭하는 사람
 - b11-2.jpg (109,077B) `d348db8bd95465013cbbec0b0b3059227d02660d257155808a9f201d7a76ecf5`
@@ -164,7 +189,7 @@
 
 ---
 
-## 이미지 10장 체크섬 (v3)
+## 이미지 10장 체크섬 (v4 — 이미지 파일 무변경)
 
 | 파일 | 크기 | sha256 |
 |---|---|---|
@@ -179,11 +204,11 @@
 | b11-1.jpg | 1200×675, 121,066B | `976f227f7de9e6e6260d7f72694e520c9c0d5f25846629d60b91b603a808fbb6` |
 | b11-2.jpg | 1200×675, 109,077B | `d348db8bd95465013cbbec0b0b3059227d02660d257155808a9f201d7a76ecf5` |
 
-## A~F 체크 (v3)
+## A~F 체크 (v4)
 
-- **A. 산출물·상태**: 변경 MD 4편(07·09·10·11)·변경 메타 5편·이미지 3장(08-1·09-1·11-1) 새 SHA 갱신 · `status: review_pending` · `approval: null` · `publish_blocked: true` · **Blogger API 발행 0건** · 슬롯 11:30~12:30 유지 · 배치 A 파일 무변경.
-- **B. 근거**: DataLab 12/15~27 + XLSX 3개(07·11) · 영문 08·09·10 Google Trends 429 실측 미확인 유지 + **별도 검색 수요 테스트 후보** 표시(재시도 0) · 공식 출처 HTTP 200 · 기준일 2026-12-29.
-- **C. 중복**: 기발행(12/25·12/27)·배치 A(01~06)·kculturenote 5편과 주제·제목 중복 0.
-- **D. 이미지**: 10장 1200×675 JPEG, 장면 중복·콜라주 0 · 대표 5장 후킹 텍스트 오버레이 + 우하단 AI 배지 · AI 고지 하단 캡션 1회 · 모바일 축소 시트 2장 v3 재생성.
-- **E. 마야 08:54:33 잔여 5건 반영**: 07 서비스 위치/차종 설명서 허용 시에만·자동차용 제상제 표시대로·b07-2 캡션 완전 해동 후 서비스 위치 / 08 b08-1 `Condition for your hair type.`·메타 수정·AAD 본문 유지 / 09 영문 제목 58자·본토 기준 후킹·AI-assisted illustration·가상 장면 캡션 / 10 영문 제목 57자·얕은 용기 빠른 냉장 40°F(4°C) 이하 추가·양념 비율/시간 유지 / 11 가운뎃점 제거·가벼운 무압력 스트레칭·운동 전 예외 유지.
+- **A. 산출물·상태**: v4 수정 MD 5편·meta 5편·HTML 5편(`b07.html`~`b11.html` 신규 제출) 새 SHA 갱신 · 이미지 10장 무변경 · `status: review_pending` · `approval: null` · `publish_blocked: true` · **Blogger API 발행 0건** · 슬롯 11:30~12:30 유지 · 배치 A 파일 무변경.
+- **B. 근거**: DataLab 12/15~27 + XLSX 3개(07·11) · 07·11 `12/28=0`은 집계 미반영 단정 없이 **별도 미확인** 표시(확인 가능한 12/27 이전 수치만 사용) · 영문 08·09·10 Google Trends 429 실측 미확인 유지 + **별도 검색 수요 테스트 후보** 표시(재시도 0) · 공식 출처 HTTP 200 · 기준일 2026-12-29.
+- **C. 중복**: 기발행(12/25·12/27)·배치 A(01~06)·kculturenote 5편과 주제·제목 중복 0(변경 없음).
+- **D. 이미지**: 10장 1200×675 JPEG 무변경 · 장면 중복·콜라주 0 · 대표 5장 후킹 텍스트 오버레이 + 우하단 AI 배지 · AI 고지 하단 캡션 1회 · 모바일 축소 시트 v3 유지.
+- **E. 마야 10:00:42 지적 반영**: 최종 HTML 이미지 10개 `max-width:100%;height:auto;box-sizing:border-box`(96vw 0)·정확 MD/HTML/meta 일치·새 SHA/지문·360px 넘침 0 실측(09 긴 URL 링크 전환 포함)·07/11 `12/28=0` 표기 정정·08~10 429 시험 후보 유지.
 - **F. 품질·검증**: `tools/blogger_gate.py` **5/5 PASS** · 표 1 · Q&A 3(10편은 Q4) · 이미지 2 · 내부링크 2 · 공식 출처 · 해요체/영문 정보형 · 이모지·상투어·제휴 0 · FAQPage JSON-LD · 개인정보처리방침 링크.

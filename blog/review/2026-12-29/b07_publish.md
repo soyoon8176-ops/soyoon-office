@@ -4,7 +4,7 @@
 
 다만 닦임이 나쁘거나 소음이 나면 주기와 상관없이 먼저 점검하고, 그래도 그대로면 교체하는 것이 순서예요.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b07-1.jpg" alt="겨울 아침 성에 낀 앞유리에 제상 스프레이를 뿌리는 장갑 낀 손, 와이퍼는 유리에 내려진 채" width="1200" height="675" style="max-width:96vw;height:auto"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b07-1.jpg" alt="겨울 아침 성에 낀 앞유리에 제상 스프레이를 뿌리는 장갑 낀 손, 와이퍼는 유리에 내려진 채" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
 
 겨울 아침 앞유리 성에에 자동차용 제상제를 제품 표시대로 뿌려 녹이는 모습(가상 장면).
 
@@ -48,7 +48,7 @@
 - 오래 세워 두는 차는 일주일에 두 번 정도 와이퍼를 작동해 보세요. 설명서는 장기간 작동하지 않으면 블레이드가 변형돼 떨림과 소음이 생길 수 있다고 해요.
 - 겨울에는 동계 워셔액을 쓰고, 워셔액 없이 와이퍼를 계속 작동하지 마세요. 설명서에 따르면 과부하로 약 10초 동안 와이퍼가 멈출 수 있는데, 이는 고장이 아니라 모터 보호 기능이에요.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b07-2.jpg" alt="얼음을 완전히 해동한 뒤 차종 설명서의 서비스 위치에서 와이퍼 암 아래 유리 위에 수건을 받쳐 둔 채 새 와이퍼 블레이드를 끼우는 손" width="1200" height="675" style="max-width:96vw;height:auto"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b07-2.jpg" alt="얼음을 완전히 해동한 뒤 차종 설명서의 서비스 위치에서 와이퍼 암 아래 유리 위에 수건을 받쳐 둔 채 새 와이퍼 블레이드를 끼우는 손" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
 
 얼음을 완전히 해동한 뒤 차종 설명서의 서비스 위치에서 작업하는 모습(가상 장면). AI 활용 이미지이며 실제 차량이나 제품이 아니에요.
 

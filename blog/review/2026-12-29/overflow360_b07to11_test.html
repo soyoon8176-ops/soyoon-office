@@ -1,0 +1,10 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>2026-12-29 배치 B v4 360px 넘침 실측</title></head>
+<body><h1>2026-12-29 배치 B (07~11) v4 — 360px 본문 컨테이너 가로 넘침 실측</h1>
+<div id="out">running...</div><div id="frames"></div>
+<script>
+const seqs=['07','08','09','10','11']; const res={}; window.__done=false;
+(async()=>{ for (const s of seqs){ await new Promise(r=>{ const f=document.createElement('iframe'); f.style.width='360px'; f.style.height='900px'; f.style.border='0'; f.id='f'+s; f.src='b'+s+'.html';
+ f.onload=()=>{ setTimeout(()=>{ try{ const d=f.contentDocument; const w=d.documentElement; const imgs=[...d.querySelectorAll('img')].map(i=>Math.round(i.getBoundingClientRect().right)); res[s]={clientWidth:w.clientWidth, scrollWidth:w.scrollWidth, bodyScrollWidth:d.body.scrollWidth, overflow:Math.max(0,w.scrollWidth-w.clientWidth), imgsRight:imgs}; }catch(e){ res[s]={error:String(e)}; } r(); },400); };
+ document.getElementById('frames').appendChild(f); }); }
+ document.getElementById('out').textContent=JSON.stringify(res); window.__res=res; window.__done=true; })();
+</script></body></html>

@@ -4,7 +4,7 @@ Korea's first sunrise of 2027 is at 7:26 a.m. at Dokdo and 7:31 a.m. at Ganjeolg
 
 The Korea Astronomy and Space Science Institute (KASI) released the sunset times for December 31, 2026, and the sunrise times for January 1, 2027, on December 28. Dokdo is first by five minutes; on the mainland, Ganjeolgot and Bangeojin in Ulsan are the earliest. The times are calculated at sea level, so a hill or a mountain summit sees the sun a little earlier. If you are planning a New Year morning on the east coast, check the local festival status first: Pohang canceled its Homigot festival on December 28 because of the severe weather forecast.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-1.jpg" alt="AI-assisted illustration of people in winter coats watching the sunrise over the East Sea from a fictional paved viewing deck behind a metal safety railing" width="1200" height="675" style="max-width:96vw;height:auto"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-1.jpg" alt="AI-assisted illustration of people in winter coats watching the sunrise over the East Sea from a fictional paved viewing deck behind a metal safety railing" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
 
 AI-assisted illustration of a fictional railed viewing deck on Korea's east coast; not a real place or event.
 
@@ -55,14 +55,14 @@ Seongsan Ilchulbong on Jeju sees the sun at 7:36 a.m., and Haeundae Beach in Bus
 
 ## How to plan the trip
 
-1. Confirm the sunrise time for your exact spot and check the forecast and weather warnings one to two days ahead on the Korea Meteorological Administration's short-term forecast page (https://www.weather.go.kr/w/weather/forecast/short-term.do; checked December 29, 2026, 08:40 KST). Forecasts change, so check again before you leave.
+1. Confirm the sunrise time for your exact spot and check the forecast and weather warnings one to two days ahead on the Korea Meteorological Administration's [short-term forecast page](https://www.weather.go.kr/w/weather/forecast/short-term.do) (checked December 29, 2026, 08:40 KST). Forecasts change, so check again before you leave.
 2. Check whether the local festival is still on. Pohang's cancellation shows how quickly a forecast can change an event.
 3. Decide how you will arrive. For Jeongdongjin, the train station is steps from the beach; for Ganjeolgot, check shuttle and road control notices.
 4. Leave extra time for traffic and parking, and expect to walk in the dark.
 5. Dress for wind chill. Late-December mornings on the east coast are usually below freezing and windy, so check the forecast for your spot and wear layers, gloves, a hat and warm shoes.
 6. Arrive at least 30 minutes before the published time. The sky begins to brighten well before sunrise, and the best viewing spots fill early.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-2.jpg" alt="People in winter coats watching the first sunrise of the new year over the sea from a Korean beach" width="1200" height="675" style="max-width:96vw;height:auto"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-2.jpg" alt="People in winter coats watching the first sunrise of the new year over the sea from a Korean beach" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
 
 AI-assisted image of a fictional beach scene; not a real event or location.
 

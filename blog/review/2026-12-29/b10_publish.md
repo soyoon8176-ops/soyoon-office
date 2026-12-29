@@ -4,7 +4,7 @@ Galbijjim is a Korean braised short rib dish traditionally served on holiday tab
 
 Families often make it for Seollal and Chuseok, and it makes a rich centerpiece for New Year's Day as well. The Korean Food Promotion Institute describes it as a sweet-savory braised beef rib stew cooked slowly with radish, carrot, mushrooms, chestnuts and jujubes. The recipe below uses its proportions as a base, with a simple sauce ratio you can remember: 4 spoons of soy sauce, 4 spoons of pear juice and 2 spoons of sugar for every kilogram of beef short ribs. It also covers the USDA food-safety temperature, how tenderness differs from safety, and how to store and reheat the dish if you make it a day ahead.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b10-1.jpg" alt="Korean braised beef short ribs with radish, carrot and shiitake mushrooms simmering in a dark pot" width="1200" height="675" style="max-width:96vw;height:auto"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b10-1.jpg" alt="Korean braised beef short ribs with radish, carrot and shiitake mushrooms simmering in a dark pot" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
 
 Braised short ribs with radish, carrot and shiitake mushrooms in a pot (fictional scene).
 
@@ -61,7 +61,7 @@ The USDA sets 145°F (62.8°C) as the minimum safe internal temperature for beef
 - Make it a day ahead if you are serving guests. Cool the finished dish and skim the fat that rises. Divide the food into shallow containers and refrigerate it quickly, within 2 hours of cooking (1 hour if the room is above 90°F), so it reaches 40°F (4°C) or below. Before serving, reheat leftovers to 165°F (74°C) as measured with a food thermometer, and use them within 3 to 4 days. The flavor deepens overnight.
 - Adjust sweetness and salt at the end. The sauce reduces and gets saltier as it thickens, so taste before adding more soy sauce.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b10-2.jpg" alt="Bowl of galbijjim garnished with jujubes and pine nuts on a Korean holiday table" width="1200" height="675" style="max-width:96vw;height:auto"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b10-2.jpg" alt="Bowl of galbijjim garnished with jujubes and pine nuts on a Korean holiday table" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
 
 AI-assisted image of a fictional holiday table; not a real restaurant or product.
 

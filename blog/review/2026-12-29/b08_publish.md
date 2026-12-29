@@ -4,7 +4,7 @@ A Korean hair care routine runs in one order: shampoo, condition, then hair oil.
 
 More fully, Korean hair care treats the scalp and the hair strands as two separate jobs. Cleanse the scalp with shampoo, condition according to your hair type (the ends for fine or straight hair, the full length for dry or curly hair), then finish with a light hair oil and, if you use one, a leave-in scalp tonic. Dermatologists at the American Academy of Dermatology (AAD) give the same advice: shampoo belongs on the scalp, and conditioner belongs on the hair.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b08-1.jpg" alt="Woman massaging shampoo into her scalp with fingertips at a bathroom sink" width="1200" height="675" style="max-width:96vw;height:auto"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b08-1.jpg" alt="Woman massaging shampoo into her scalp with fingertips at a bathroom sink" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
 
 Massaging shampoo into the scalp at a bathroom sink (fictional scene).
 
@@ -63,7 +63,7 @@ Dry without excessive heat or friction. AAD advises wrapping your hair in a towe
 - Sensitive or irritated scalp: skip scalp scaling, choose gentle products and avoid abrasive scrubs.
 - Fine hair: use a light conditioner on the ends and keep heavy masks away from the roots.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b08-2.jpg" alt="Bathroom shelf with shampoo, conditioner, hair oil and a scalp tonic bottle" width="1200" height="675" style="max-width:96vw;height:auto"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b08-2.jpg" alt="Bathroom shelf with shampoo, conditioner, hair oil and a scalp tonic bottle" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
 
 AI-assisted image of a fictional bathroom shelf; not a real brand or product.
 
