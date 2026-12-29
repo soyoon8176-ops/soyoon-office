@@ -81,22 +81,16 @@
  "excluded_count": 1,
  "caption": {
   "file": "caption.txt",
-  "bytes": 1073,
-  "sha256": "8169ae6f24fc2fe9e93cb2c0e5d4d9f1f4f46a4a6c38b65202bac6b04b6faabf",
+  "bytes": 1113,
+  "sha256": "918efbba7d17007d6db794df89c02316503337f10742f7f72761c72ff9f32615",
   "original_sha256": "56591443ca11df3a125933550e0fb64be49294794e287ee0ec60d882cf6905d7",
   "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/salon/caption.txt",
   "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/salon/caption.txt",
   "changes": [
    {
-    "type": "replace",
-    "original": "모자에 눌린 정수리는 벗은 직후 손가락으로 뿌리를 들어 올리고, 반대 방향으로 넘겨 말리거나 가르마 방향을 바꿔보는 방법도 있습니다.",
-    "new": "모자에 눌린 정수리는 벗은 직후 손가락으로 뿌리를 들어 올리고, 가르마 방향을 바꿔보는 방법도 있습니다.",
-    "reason": "제외된 3번 컷 문구(반대 방향으로 넘겨 말리기)와 연결되는 표현 제거"
-   },
-   {
     "type": "add",
     "text": "드라이기를 쓴다면 건조한 곳에서 충분한 거리를 두고 낮은 온도로 움직이며 말려 주세요.",
-    "reason": "마야 12:41 지적: 캡션에 충분한 거리·낮은 온도로 움직여 사용 조건 명시"
+    "reason": "마야 12:41 지적: 캡션에 충분한 거리·낮은 온도로 움직여 사용 조건 명시(원래 캡션에는 없던 문장 추가, 기존 문장은 유지)"
    },
    {
     "type": "add",
@@ -119,7 +113,7 @@
  "environment_limit": "클라우드 환경에서 ChatGPT 일반 Chat 직접 접속 불가 → 안전 대체 장면·문구 생성(프롬프트 투척) 불가. 기존 안전컷 바이트 보존 회수만 수행(재생성 0회).",
  "proposed_slot_kst": "2026-12-29T14:30:00+09:00",
  "slot_note": "12/29 queue/instagram 적재 0건(빈 슬롯) 기준 제안. 8-19-3 최소 1시간 간격·다른 계정 슬롯과 충돌 없음 확인 필요, 마야 확정 시각으로 대체.",
- "candidate_variant_fingerprint": "388024a7b1bb12db2278",
+ "candidate_variant_fingerprint": "02b2098b6a64a664c28d",
  "fingerprint_basis": "Studio variant_fingerprint(queue 스키마: platform/account/caption/images(GitHub Pages URL)/hashtags/tags/publish_at/is_ai) — 제안 슬롯 기준 후보. 슬롯 확정 시 publish_at 반영 재계산 필요.",
  "sufficient_for_carousel": true,
  "raw_base_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/salon",
