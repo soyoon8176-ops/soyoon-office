@@ -1,0 +1,285 @@
+{
+  "id": "2026-12-29-minwage-yuna-cut1-v2-planb-review",
+  "request_id": "2026-12-26T0905-shorts-02-pickle",
+  "type": "video_review_submission_revision",
+  "revision": "v2 — 후편집만(ASS·배지·훅·WAV·v3 비교) · AI 재생성 0회",
+  "status": "review_pending",
+  "approval": null,
+  "queue_written": false,
+  "published": false,
+  "created_at_kst": "2026-12-29T10:58:38+09:00",
+  "created_by": "소윤짱 피클 (handoff 🎬-플랜b-영상-1호-v2-후편집-wav-v3-비교-제출-재생성0 · scheduled_action 📡-슬랙-마야-지시-실시간-감시)",
+  "supersedes": {
+    "v1_mp4": {
+      "repo_path": "reels/review/2026-12-29/2026-12-29-minwage-yuna-cut1-final-10s.mp4",
+      "sha256": "ca80bd267a9a5dc245de98bb31b74f3800b6fdc01da3ae846e4c1439c96a77de",
+      "fingerprint": "ca80bd267a9a5dc245de",
+      "size_bytes": 5564930
+    },
+    "v1_slack_ts": "1798507992.954469",
+    "v1_note": "v1 파일은 그대로 보존(삭제·덮어쓰기 없음). v2는 v1과 별도 파일명으로 추가."
+  },
+  "maya_request": {
+    "slack_ts": "1798508050.683469",
+    "at_kst": "2026-12-29 10:34:10",
+    "from": "hyungwook1213-dot(마야)",
+    "thread": "#블로그-유튜브 1798506182.210129",
+    "items": [
+      "1) AI 배지 문구 'AI 캐릭터 유나' → 'AI 활용' (이름 제거, 세이프존 x≥96·y≥288 유지)",
+      "2) 첫 2초 핵심 훅 강화 — 원본 0~2초 구간 상단/중앙 세이프존 안에 고대비 훅 자막 추가(공식 수치, 얼굴·입·배지 가림 0), 0.5s/1.5s 프레임 육안 확인",
+      "3) 최종 MP4에서 16kHz mono PCM s16le WAV 추출 → GitHub same folder → Raw HTTP 200. 로컬 STT 미설치로 기계 받아쓰기 미검증 정직 명시(RMS만으로 발음 확정 금지)",
+      "4) 유나 v3 원본 시트(a47cb931…) vs 앵커/2.5s·5.0s 프레임 좌우 비교 이미지 1장 — 시트 SHA 확인 결과 보고 포함"
+    ],
+    "maya_verdict_v1": "v1에 대해 예비 통과(안전영역·장면/표정 변화·자막 수치) · 단 10초뿐이라 1편 완성 아님 · 음성 문장/립싱크·v3 얼굴 대조 미확인 · 최종 PASS/발행 금지 · 추가 제작은 음성 확인+첫 컷 수정본 지문 제출 후",
+    "current_record": "1컷 예비 검수 보완 제출 · 완성 0/4 유지 · 최종 PASS 아님"
+  },
+  "regen_count": {
+    "videos_calls": 0,
+    "images_calls": 0,
+    "speech_calls": 0,
+    "note": "AI 영상·이미지 재생성 0회. v2는 ① 로컬 ffmpeg로 원본 클립(minwage-yuna-cut1-raw-10s.mp4, v1과 동일 소스) 재렌더(ASS만 교체) ② v1 MP4의 오디오 스트림 무재인코딩 복사(-c:a copy) ③ WAV 추출 ④ PIL 비교·검증 시트 생성. 전부 로컬 비용 0."
+  },
+  "changes_in_v2": {
+    "1_badge": {
+      "before": "AI 캐릭터 유나 (v1, 박스 x 102–296·y 294–349)",
+      "after": "AI 활용",
+      "style": "Noto Sans CJK KR 44 Bold · BorderStyle 3(검은 박스) Outline 6 · Alignment 7(top-left) · MarginL 108 / MarginV 300 · 전 구간 0.00–9.97s",
+      "measured_box_px": {
+        "x1": 102,
+        "y1": 294,
+        "x2": 203,
+        "y2": 349
+      },
+      "safe_zone_check": "PASS x≥96·y≥288 (v1과 동일 기준) · 이름(유나) 제거 확인",
+      "publish_note": "게시 시 플랫폼 AI 영상·음성 고지 ON + 캡션 'AI 활용 영상·음성입니다.' 유지(요청 JSON 원문)"
+    },
+    "2_hook": {
+      "added": true,
+      "text_lines": [
+        "2027 최저시급",
+        "10,700원"
+      ],
+      "official_figures": "2027 최저시급 10,700원(2026년 10,320원 대비 +380원, 3.7%) — 고용노동부 고시 제2026-60호·최저임금위원회 결정 기준, 마야 10:34 확인 링크(https://m.korea.kr/briefing/pressReleaseView.do?newsId=156773394)와 동일 수치. 대본 1행 '이천이십칠 년 최저시급, 만 칠백 원이에요'·요청 subtitle 원문과 일치.",
+      "time": "0.00–2.00s (\\fad(100,150) 페이드 인/아웃 → 0.5s·1.5s 프레임 모두 완전 노출, 1.95s 프레임에서 페이드아웃 확인)",
+      "style": "Noto Sans CJK KR Bold 74(1행 흰색) / 92(2행 노란색 #FFE800) · 검은 박스 BorderStyle 3 Outline 12 · Alignment 5(middle center) · \\pos(540,1000)",
+      "measured_box_px": {
+        "x1": 370,
+        "x2": 709,
+        "y1": 905,
+        "y2": 1094,
+        "width": 340,
+        "height": 190
+      },
+      "safe_zone_check": "PASS x 370–709 ⊂ [96,888] · y 905–1094 ⊂ [288,1248] — 좌96·우192·상288·하672 침범 0",
+      "face_mouth_badge_overlap": "0 — 훅 박스 상단 y=905가 턱선(≈850~870) 아래이고 얼굴·입·배지(y 294–349)와 겹침 없음. 0.05/0.15/0.30/0.70/1.00/1.20/1.80/1.95/1.99s 9프레임 몽타주 육안 확인(얼굴 가림 0). v1 자막 1행(1.15–4.05s, y 1133–1226)과도 39px 간격으로 픽셀 겹침 0.",
+      "subtitle_relationship": "기존 자막 3장은 v1과 동일 시간·문구 그대로 '추가'. 1.15–2.00s 구간에는 훅(위)·1행 자막(아래)이 함께 표시(헤드라인+자막 구조)."
+    },
+    "3_wav": {
+      "command": "ffmpeg -i minwage-yuna-cut1-v2-10s.mp4 -vn -acodec pcm_s16le -ar 16000 -ac 1 2026-12-29-minwage-yuna-cut1-v2-voice-16k-mono.wav",
+      "source": "v2 최종 MP4의 실제 오디오 트랙(AAC 48k stereo → 16k mono PCM s16le 디코드)",
+      "format": {
+        "codec": "pcm_s16le",
+        "sample_rate": 16000,
+        "channels": 1,
+        "bits_per_sample": 16,
+        "frames": 160427,
+        "duration_s": 10.0266875,
+        "size_bytes": 320932
+      },
+      "peak_dbfs": -1.47,
+      "rms_dbfs_by_span": {
+        "0-1.2s 도입": -46.23,
+        "1.2-4.0s 행1": -16.0,
+        "4.0-4.6s 호흡": -40.71,
+        "4.6-7.5s 행2": -16.9,
+        "7.5-8.0s 호흡2": -36.04,
+        "8.0-9.7s 행3": -17.58,
+        "9.7-10.1s 끝": -38.54
+      },
+      "speech_segments_gt_-35dB_0.1s": [
+        [
+          1.2,
+          2.8
+        ],
+        [
+          2.9,
+          4.1
+        ],
+        [
+          4.6,
+          7.6
+        ],
+        [
+          8.0,
+          9.8
+        ]
+      ],
+      "honest_limit": "로컬 STT 미설치(whisper·faster_whisper·vosk 파이썬 모듈 없음, CLI 없음) — 기계 받아쓰기 미검증. 위 RMS·구간 길이는 음성 활동 증거일 뿐 발음·문장 확정이 아님. 실제 문장·립싱크 일치는 재생 청취·STT 대조 필요."
+    },
+    "4_v3_compare": {
+      "v3_sheet_source": "tmp-office/shorts-handoff-1226/extracted/soyoon8176-yuna-character-sheet-v3.webp (로컬 사본 work/video-1229-minwage/yuna-v3-sheet-source.webp)",
+      "v3_sheet_sha256": "a47cb931f5fdc9977900c828d0b2c2bdabdc225e40b2cc5de0061a135e410993",
+      "v3_sheet_sha256_first8": "a47cb931",
+      "sha_match": true,
+      "sha_note": "a47cb931… 요청 값과 앞 8자리 일치 · 원본 경로 파일과 로컬 사본 SHA-256 완전 동일 · 1408×1760 RGB 4컷 시트",
+      "compare_image": "2026-12-29-minwage-yuna-cut1-v2-v3-face-compare.jpg (2400×1520)",
+      "layout": "상단 좌: v3 원본 4컷 시트 전체 ↔ 우: 앵커(v1과 동일 파일)·v2 MP4 2.5s 프레임·v2 MP4 5.0s 프레임을 같은 높이(900px)로 나란히. 하단: 얼굴 확대 6컷(v3 정면·미소·말하는 컷 / 앵커 / 2.5s / 5.0s). 헤더에 v3 시트 SHA-256 전체·앞 8자리 일치 문구 표기.",
+      "note": "얼굴 동일성 최종 판단은 마야 육안 대조 몫 — 시트는 대조용 증거 이미지."
+    }
+  },
+  "generation": {
+    "regenerated": false,
+    "note": "v1 이후 videos/images/speech 호출 0회(재생성 금지 준수). 로컬 ffmpeg·PIL만 사용."
+  },
+  "final_file": {
+    "repo_path": "reels/review/2026-12-29/2026-12-29-minwage-yuna-cut1-v2.mp4",
+    "size_bytes": 5527833,
+    "sha256": "664208226d8d89c51ced45018909f6bfb895ea72e14b8817d31e771d36ff753f",
+    "md5": "5a5866dc5ce690ac31a6a93885afadaf",
+    "fingerprint": "664208226d8d89c51ced",
+    "fingerprint_rule": "sha256(MP4 bytes)[:20]",
+    "container_duration_s": 10.1,
+    "video": {
+      "codec": "h264",
+      "profile": "High",
+      "width": 1080,
+      "height": 1920,
+      "fps": "30/1",
+      "pix_fmt": "yuv420p",
+      "frames": 300,
+      "duration_s": 10.0,
+      "bit_rate": 4252719
+    },
+    "audio": {
+      "codec": "aac",
+      "profile": "LC",
+      "sample_rate": 48000,
+      "channels": 2,
+      "bit_rate": 159217,
+      "duration_s": 10.1,
+      "pcm_md5": "0fa4270fcd53e9c0e329574ae888d31d"
+    },
+    "audio_identical_to_v1": true,
+    "audio_note": "v1 최종 MP4의 오디오 AAC 스트림을 그대로 복사(-c:a copy) — 디코드 PCM MD5가 v1과 완전 동일(0fa4270fcd53e9c0e329574ae888d31d). 음성 재생성·재인코딩 0. BGM 없음(voice_only_no_bgm).",
+    "loudness": {
+      "integrated_lufs": -14.2,
+      "lra_lu": 2.2,
+      "true_peak_dbfs": -1.5,
+      "measure": "ffmpeg ebur128(peak=true) on v2 MP4"
+    },
+    "post_processing": "ffmpeg n9.0.2: raw 클립(720×1280 24fps) → scale=1080:1920(lanczos) · fps=30 · setsar=1 · ass=subs_v2.ass:fontsdir=/usr/share/fonts/pickle-hwp · format=yuv420p → libx264 crf19 preset medium profile high + 오디오 v1 스트림 copy(-map 1:a -c:a copy) +faststart. 로컬 비용 0."
+  },
+  "subtitles": {
+    "mode": "post_edit_reviewed_korean",
+    "file": "reels/review/2026-12-29/2026-12-29-minwage-yuna-cut1-v2-subs.ass",
+    "font": "Noto Sans CJK KR (fontsdir /usr/share/fonts/pickle-hwp, 여기서는 NotoSansCJKkr-Regular.ttf를 libass가 Bold로 합성)",
+    "cards": [
+      {
+        "start_s": 1.15,
+        "end_s": 4.05,
+        "text": "2027년 최저시급,\\n10,700원이에요",
+        "unchanged_from_v1": true
+      },
+      {
+        "start_s": 4.55,
+        "end_s": 7.6,
+        "text": "올해 10,320원보다\\n380원 올랐어요",
+        "unchanged_from_v1": true
+      },
+      {
+        "start_s": 7.95,
+        "end_s": 9.8,
+        "text": "3.7%\\n인상이에요",
+        "unchanged_from_v1": true
+      }
+    ],
+    "hook_event": {
+      "start_s": 0.0,
+      "end_s": 2.0,
+      "text": "2027 최저시급\\n10,700원",
+      "added_in_v2": true
+    },
+    "measured_text_rows": {
+      "card1_rows_y": "1133–1226 (v1 1135–1236과 동일 배치)",
+      "hook_box_y": "905–1094"
+    },
+    "layout_check": "자막 x≈189–637 (좌96·우888 안) · 하단 y 1226 < 1248(하단 672px UI 자리) — PASS"
+  },
+  "badge": {
+    "text": "AI 활용",
+    "time": "0.00–9.97s 전 구간",
+    "measured_box_px": {
+      "x1": 102,
+      "y1": 294,
+      "x2": 203,
+      "y2": 349
+    },
+    "safe_zone_check": "PASS (x≥96·y≥288)"
+  },
+  "safe_area_check": {
+    "safe_zone_px": {
+      "top": 288,
+      "bottom": 672,
+      "left": 96,
+      "right": 192,
+      "usable": "x 96–888 · y 288–1248"
+    },
+    "hook_inside": true,
+    "badge_inside": true,
+    "subtitle_inside": true,
+    "face_head_top_y": "≈330 (상단 288 아래, v1과 동일)",
+    "result": "PASS — 훅 박스(370–709, 905–1094)·배지(102–203, 294–349)·자막(≈189–637, 1133–1226) 모두 세이프존 안, 얼굴·입·배지 가림 0"
+  },
+  "visual_check": {
+    "frames_0_2s": "0.05/0.15/0.30/0.70/1.00/1.20/1.80/1.95/1.99s 9프레임 몽타주 — 훅 2줄(흰색+노란색) 박스가 0.05~1.80s 완전 노출, 1.95s부터 페이드아웃, 얼굴·입 가림 0",
+    "frames_requested": "0.5s·1.5s 프레임 — v2_check_0.5.jpg / v2_check_1.5.jpg 및 hook-check 이미지로 육안 확인(0.5s: 훅만, 1.5s: 훅 + 자막 1행)",
+    "4x4_sheet": "16타일(0.15~9.85s) — v2 전체 구간 배지 'AI 활용'·훅(0.15/0.80/1.45s 타일)·자막 3장 확인. 같은 얼굴·헤어·베이지 꽈배기 니트·카페 창가·입 움직임 유지(v1과 동일 원본 클립).",
+    "known_limits": "정지 프레임 기준 — 립싱크 완전 일치·발음은 재생 청취 필요. 손가락 일부 프레임 뭉개짐 가능(v1과 동일)."
+  },
+  "files": {
+    "final_mp4": {
+      "repo_path": "reels/review/2026-12-29/2026-12-29-minwage-yuna-cut1-v2.mp4",
+      "size_bytes": 5527833,
+      "sha256": "664208226d8d89c51ced45018909f6bfb895ea72e14b8817d31e771d36ff753f"
+    },
+    "sheet_4x4": {
+      "repo_path": "reels/review/2026-12-29/2026-12-29-minwage-yuna-cut1-v2-4x4-sheet.jpg",
+      "size_bytes": 591700,
+      "sha256": "ab448409290d40da382bbba3ca92b7349c7e4f64fc901bebc57d06d28b416a02"
+    },
+    "voice_wav": {
+      "repo_path": "reels/review/2026-12-29/2026-12-29-minwage-yuna-cut1-v2-voice-16k-mono.wav",
+      "size_bytes": 320932,
+      "sha256": "e4eb94c83e167646c0538a0b5cdea4c0636c02351067f6e191ce6ba918350b9e"
+    },
+    "v3_face_compare": {
+      "repo_path": "reels/review/2026-12-29/2026-12-29-minwage-yuna-cut1-v2-v3-face-compare.jpg",
+      "size_bytes": 855200,
+      "sha256": "9b0bb7d3cac7e86867df9a55e0e55e26e3c008fd43269a7262de8b20290c872c"
+    },
+    "hook_check": {
+      "repo_path": "reels/review/2026-12-29/2026-12-29-minwage-yuna-cut1-v2-hook-check-0.5s-1.5s.jpg",
+      "size_bytes": 239312,
+      "sha256": "39063a1a15f04f0356716cddb2af048c8f905dac4a3e8bf41894b8c3c25dfd87"
+    },
+    "subs_ass": {
+      "repo_path": "reels/review/2026-12-29/2026-12-29-minwage-yuna-cut1-v2-subs.ass",
+      "size_bytes": 1225,
+      "sha256": "3730cd248d330db7a8cdc276f478e2f1e11e1540e511e2da84f8b7dcfeb54b03"
+    }
+  },
+  "unverified": [
+    "로컬 STT 미설치(whisper·faster_whisper·vosk 없음) — 발화 문장 기계 받아쓰기 미확인. WAV RMS/구간 길이는 음성 활동 증거일 뿐 발음·문장 확정 아님.",
+    "립싱크 완전 일치·실제 발음은 재생·청취 확인 필요.",
+    "유나 v3 얼굴 최종 일치 판단은 마야 육안 대조(비교 시트 제공) 몫 — 생성 모델 특성상 100% 동일 보장 없음.",
+    "훅·배지·자막 픽셀 실측은 JPEG 프레임(v2_check_0.5/1.5) 기준 ±수px 오차 가능."
+  ],
+  "policy_notes": [
+    "AI 생성 영상·음성 — v1과 같은 원본 클립·음성(재생성 0). 게시 시 AI 장면·AI 목소리 고지 ON + 캡션 'AI 활용 영상·음성입니다.' 필요.",
+    "배지 'AI 활용' — 이름(유나) 제거, 세이프존 안.",
+    "자막은 후편집(post_edit_reviewed_korean) — 기존 3장 원문 유지, 첫 2초 훅만 추가.",
+    "BGM 없음(voice_only_no_bgm).",
+    "큐 적재·예약·발행·승인 0 — review_pending. queue/ 파일 수정 없음."
+  ],
+  "next_after_review": "마야가 음성(WAV) 확인 + 첫 컷 수정본(v2) 지문 확인 후 PASS 시 ① 이 편 나머지 컷(4~22행) ② 나머지 3편 순차 진행 — 별도 지시 전까지 추가 제작·발행 없음."
+}
