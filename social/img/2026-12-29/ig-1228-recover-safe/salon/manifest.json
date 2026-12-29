@@ -26,43 +26,49 @@
    "order": 1,
    "source_slide": 1,
    "file": "salonbeautynote-1.jpg",
-   "page_badge": "01/04",
+   "page_badge": "01/03",
    "title": "모자만 벗으면 머리가 납작해지나요",
-   "bytes": 343552,
-   "sha256": "5c4f818fefde3f2d174bdd588afeccde2411cd74558e9c63a1c5a9695b6c12d0",
+   "bytes": 339940,
+   "sha256": "fbd357a783c24bc86ab4cadf54e76f873f680d6acee4e3fa0202adbe82914458",
    "source_manifest_sha256": "5c4f818fefde3f2d174bdd588afeccde2411cd74558e9c63a1c5a9695b6c12d0",
-   "byte_identical_to_original": true,
+   "byte_identical_to_original": false,
    "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/salon/salonbeautynote-1.jpg",
    "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/salon/salonbeautynote-1.jpg",
-   "note": "원본 6cb9d6c 바이트 그대로 보존(재생성 0회, 수정·크롭·번호 제거 없음)"
+   "note": "원본 6cb9d6c 사진은 그대로 두고 우상단 번호 pill 텍스트만 01/03·02/03·03/03으로 후편집(재생성 0회). AI 고지(우하단 \"AI 이미지\") 유지.",
+   "source_slide_sha256": "5c4f818fefde3f2d174bdd588afeccde2411cd74558e9c63a1c5a9695b6c12d0",
+   "original_page_badge": "01/04"
   },
   {
    "order": 2,
    "source_slide": 2,
    "file": "salonbeautynote-2.jpg",
-   "page_badge": "02/04",
+   "page_badge": "02/03",
    "title": "정전기는 건조할 때 심해져요",
-   "bytes": 354852,
-   "sha256": "37bd1ec6abd9cd89ab4f7faa36a8a902b54ea7b31f0fc4c733cb32325b0a806c",
+   "bytes": 352183,
+   "sha256": "355bb9bbdccc51cc2aa13ee1086cc57d2c80b76644a43820160dfd9260c87142",
    "source_manifest_sha256": "37bd1ec6abd9cd89ab4f7faa36a8a902b54ea7b31f0fc4c733cb32325b0a806c",
-   "byte_identical_to_original": true,
+   "byte_identical_to_original": false,
    "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/salon/salonbeautynote-2.jpg",
    "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/salon/salonbeautynote-2.jpg",
-   "note": "원본 6cb9d6c 바이트 그대로 보존(재생성 0회, 수정·크롭·번호 제거 없음)"
+   "note": "원본 6cb9d6c 사진은 그대로 두고 우상단 번호 pill 텍스트만 01/03·02/03·03/03으로 후편집(재생성 0회). AI 고지(우하단 \"AI 이미지\") 유지.",
+   "source_slide_sha256": "37bd1ec6abd9cd89ab4f7faa36a8a902b54ea7b31f0fc4c733cb32325b0a806c",
+   "original_page_badge": "02/04"
   },
   {
    "order": 3,
    "source_slide": 4,
    "file": "salonbeautynote-4.jpg",
-   "page_badge": "04/04",
+   "page_badge": "03/03",
    "title": "모자 쓰기 전 한 번만 정리하세요",
-   "bytes": 318524,
-   "sha256": "b4bb41eead4d901c4e8a009566673105d539cb3cd5808beb5d08600cf3a94b65",
+   "bytes": 316436,
+   "sha256": "317742cce7d060e232b4d93c745b435abe26fefcc3ec5e51f9ece8f3824624e0",
    "source_manifest_sha256": "b4bb41eead4d901c4e8a009566673105d539cb3cd5808beb5d08600cf3a94b65",
-   "byte_identical_to_original": true,
+   "byte_identical_to_original": false,
    "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/salon/salonbeautynote-4.jpg",
    "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/salon/salonbeautynote-4.jpg",
-   "note": "원본 6cb9d6c 바이트 그대로 보존(재생성 0회, 수정·크롭·번호 제거 없음)"
+   "note": "원본 6cb9d6c 사진은 그대로 두고 우상단 번호 pill 텍스트만 01/03·02/03·03/03으로 후편집(재생성 0회). AI 고지(우하단 \"AI 이미지\") 유지.",
+   "source_slide_sha256": "b4bb41eead4d901c4e8a009566673105d539cb3cd5808beb5d08600cf3a94b65",
+   "original_page_badge": "04/04"
   }
  ],
  "excluded_slides": [
@@ -102,13 +108,13 @@
  "numbering_check": {
   "page_badge_embedded_in_image": true,
   "kept_page_badges": [
-   "01/04",
-   "02/04",
-   "04/04"
+   "01/03",
+   "02/03",
+   "03/03"
   ],
-  "consistent_sequence": false,
-  "detail": "이미지 우상단에 01/04/02/04/04/04 가 박혀 있음(원본 총장수 표기 /04 유지). 제외컷 때문에 번호·총장수가 3장 시퀀스와 불일치.",
-  "note": "재생성 0회·파일 바이트 보존 원칙상 번호·총장수를 고칠 수 없음. 번호 재표기 또는 대체컷 제작은 마야 판정/일반 Chat 경로 필요."
+  "consistent_sequence": true,
+  "detail": "우상단 pill 번호를 01/03 / 02/03 / 03/03으로 후편집해 3장 시퀀스와 일치.",
+  "note": "로컬 Pillow 텍스트 후편집(우상단 안전영역) — 사진 재생성 0회."
  },
  "environment_limit": "클라우드 환경에서 ChatGPT 일반 Chat 직접 접속 불가 → 안전 대체 장면·문구 생성(프롬프트 투척) 불가. 기존 안전컷 바이트 보존 회수만 수행(재생성 0회).",
  "proposed_slot_kst": "2026-12-29T14:30:00+09:00",
@@ -117,5 +123,25 @@
  "fingerprint_basis": "Studio variant_fingerprint(queue 스키마: platform/account/caption/images(GitHub Pages URL)/hashtags/tags/publish_at/is_ai) — 제안 슬롯 기준 후보. 슬롯 확정 시 publish_at 반영 재계산 필요.",
  "sufficient_for_carousel": true,
  "raw_base_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/salon",
- "pages_base_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/salon"
+ "pages_base_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/salon",
+ "post_edit": {
+  "method": "로컬 Pillow 후편집만(우상단 번호 pill 텍스트 지우고 재작성, 가운뎃점 글리프 제거). AI 이미지/영상 생성 0회, 원본 사진 재생성 0회.",
+  "authorization_ts": "1798511491.978589",
+  "authorization_quote": "기존 사진은 다시 생성하지 말고 번호만 01/03, 02/03, 03/03으로 기존 템플릿의 텍스트 후편집(우상단 안전영역) 또는 제거. 본문/기존 이미지의 가운뎃점은 쉼표·띄어쓰기로 교체하고, AI 고지는 유지하세요. trip ‘무거운 물건 나눠 담기’도 항공사 개수·크기·반입 제한 조건 우선.",
+  "ai_generation_calls": 0,
+  "page_badge": "기존 pill 디자인(위치·크기·검정/반투명 알약·흰 글씨) 유지, 숫자만 /04→/03 및 04→03 교체",
+  "image_text_changes": [
+   "01/03·02/03·03/03: 이미지 본문에 가운뎃점 없음(번호 pill만 교체)"
+  ],
+  "caption_changes": [
+   "캡션 변경 0(가운뎃점 0건, 본문 유지). AI 고지·AAD 출처 유지."
+  ]
+ },
+ "prev_revision": {
+  "candidate_variant_fingerprint": "02b2098b6a64a664c28d",
+  "caption_sha256": "918efbba7d17007d6db794df89c02316503337f10742f7f72761c72ff9f32615"
+ },
+ "revision": 2,
+ "updated_at_kst": "2026-12-29T11:47:00+09:00",
+ "supersedes_commit": "0c87719ecbcce0f1d332ff7a0c39f5a0db2d204c"
 }

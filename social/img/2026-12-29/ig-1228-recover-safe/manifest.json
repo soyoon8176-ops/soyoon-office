@@ -43,16 +43,21 @@
     "tripbudgetnote-3.jpg"
    ],
    "kept_page_badges": [
-    "01/04",
-    "02/04",
-    "04/04"
+    "01/03",
+    "02/03",
+    "03/03"
    ],
-   "caption_sha256": "75d7c04ae71d06caf7f9bea1789adac8ccc0a0871d6f9440b547c556c77ff0ae",
+   "caption_sha256": "000e84452b9ff408084565ad7a143c7d9ab450b6f1f739c71210365a82cc7bc5",
    "caption_raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/caption.txt",
-   "candidate_variant_fingerprint": "e932fc2c2c24ab32ea9d",
+   "candidate_variant_fingerprint": "5193e772c6d5d6fdf9a8",
    "proposed_slot_kst": "2026-12-29T13:00:00+09:00",
    "manifest_raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/manifest.json",
-   "sufficient_for_carousel": true
+   "sufficient_for_carousel": true,
+   "kept_sha256": {
+    "tripbudgetnote-1.jpg": "115a50e30356b68e6338928225424919a579e244baf6e8ea955d8fabeaab01a5",
+    "tripbudgetnote-2.jpg": "4d3c664cee150de5bebb03786256d61bf697429feb4fb5024988483d6f8857df",
+    "tripbudgetnote-4.jpg": "1ce8a08336e7d4d668943bd9fb7924e93208fa0f7ffd6936d3ec1cae0329e26e"
+   }
   },
   "salon": {
    "account": "salonbeautynote",
@@ -67,16 +72,21 @@
     "salonbeautynote-3.jpg"
    ],
    "kept_page_badges": [
-    "01/04",
-    "02/04",
-    "04/04"
+    "01/03",
+    "02/03",
+    "03/03"
    ],
    "caption_sha256": "918efbba7d17007d6db794df89c02316503337f10742f7f72761c72ff9f32615",
    "caption_raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/salon/caption.txt",
    "candidate_variant_fingerprint": "02b2098b6a64a664c28d",
    "proposed_slot_kst": "2026-12-29T14:30:00+09:00",
    "manifest_raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/salon/manifest.json",
-   "sufficient_for_carousel": true
+   "sufficient_for_carousel": true,
+   "kept_sha256": {
+    "salonbeautynote-1.jpg": "fbd357a783c24bc86ab4cadf54e76f873f680d6acee4e3fa0202adbe82914458",
+    "salonbeautynote-2.jpg": "355bb9bbdccc51cc2aa13ee1086cc57d2c80b76644a43820160dfd9260c87142",
+    "salonbeautynote-4.jpg": "317742cce7d060e232b4d93c745b435abe26fefcc3ec5e51f9ece8f3824624e0"
+   }
   },
   "home": {
    "account": "home.curate.kr",
@@ -98,7 +108,35 @@
    "candidate_variant_fingerprint": "3964a4949dcc292f4eab",
    "proposed_slot_kst": "2026-12-29T16:00:00+09:00",
    "manifest_raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/home/manifest.json",
-   "sufficient_for_carousel": false
+   "sufficient_for_carousel": false,
+   "needed_general_chat_cards": {
+    "status": "NEEDED_NOT_CREATED",
+    "count": 2,
+    "items": [
+     {
+      "order": "앞",
+      "topic": "① 김서림과 샤워 환기",
+      "note": "샤워 중 환풍기 켜기, 샤워 후 창·환풍기로 외부 환기"
+     },
+     {
+      "order": "뒤",
+      "topic": "② 환풍기 확인 및 외부 환기",
+      "note": "매일 반복되면 환풍기 작동 확인, 집 구조에 맞는 환기"
+     }
+    ],
+    "why": "일반 Chat 접근 불가(클라우드 환경) — 클라우드 images로 임의 생성 금지(마야 지시: 일반 Chat 접근 불가 자체를 플랜B 한도 소진으로 간주 금지). 위험 욕실 장면·기존 반려 카드 재사용 금지.",
+    "minimum_carousel": 3,
+    "current_safe_slides": 1,
+    "sufficient_for_carousel": false,
+    "note": "일반 Chat 가용 경로에서 텍스트 요약 카드 2장(① 김서림과 샤워 환기 / ② 환풍기 확인 및 외부 환기)을 받아 03/04 1장과 함께 최소 3장 구성·번호 일치 필요."
+   },
+   "kept_sha256": {
+    "home.curate.kr-3.jpg": "b5032a4854f551b37c78d0343d07d415cebd230dab5eefd0f10eff3ff8ba7883"
+   }
   }
- }
+ },
+ "revision": 2,
+ "updated_at_kst": "2026-12-29T11:47:00+09:00",
+ "supersedes_commit": "0c87719ecbcce0f1d332ff7a0c39f5a0db2d204c",
+ "post_edit_summary": "trip·salon 6장: 우상단 번호 pill 01/03·02/03·03/03 후편집 + 이미지 본문 가운뎃점 제거(trip 2곳) + trip 캡션 조건 문구·가운뎃점 교체. AI 생성 0회·사진 재생성 0회. home은 03/04 1장·캡션 그대로 유지, 일반 Chat 텍스트 카드 2장 필요 상태 기록."
 }

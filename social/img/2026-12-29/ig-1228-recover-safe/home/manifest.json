@@ -113,5 +113,29 @@
  "fingerprint_basis": "Studio variant_fingerprint(queue 스키마: platform/account/caption/images(GitHub Pages URL)/hashtags/tags/publish_at/is_ai) — 제안 슬롯 기준 후보. 슬롯 확정 시 publish_at 반영 재계산 필요.",
  "sufficient_for_carousel": false,
  "raw_base_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/home",
- "pages_base_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/home"
+ "pages_base_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/home",
+ "revision": 2,
+ "updated_at_kst": "2026-12-29T11:47:00+09:00",
+ "unchanged_in_v2": "마야 11:31:31 지시대로 안전한 03/04 1장(home.curate.kr-3.jpg)과 캡션을 그대로 유지(재사용·변경 0).",
+ "needed_general_chat_cards": {
+  "status": "NEEDED_NOT_CREATED",
+  "count": 2,
+  "items": [
+   {
+    "order": "앞",
+    "topic": "① 김서림과 샤워 환기",
+    "note": "샤워 중 환풍기 켜기, 샤워 후 창·환풍기로 외부 환기"
+   },
+   {
+    "order": "뒤",
+    "topic": "② 환풍기 확인 및 외부 환기",
+    "note": "매일 반복되면 환풍기 작동 확인, 집 구조에 맞는 환기"
+   }
+  ],
+  "why": "일반 Chat 접근 불가(클라우드 환경) — 클라우드 images로 임의 생성 금지(마야 지시: 일반 Chat 접근 불가 자체를 플랜B 한도 소진으로 간주 금지). 위험 욕실 장면·기존 반려 카드 재사용 금지.",
+  "minimum_carousel": 3,
+  "current_safe_slides": 1,
+  "sufficient_for_carousel": false,
+  "note": "일반 Chat 가용 경로에서 텍스트 요약 카드 2장(① 김서림과 샤워 환기 / ② 환풍기 확인 및 외부 환기)을 받아 03/04 1장과 함께 최소 3장 구성·번호 일치 필요."
+ }
 }

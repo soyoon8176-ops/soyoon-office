@@ -26,43 +26,49 @@
    "order": 1,
    "source_slide": 1,
    "file": "tripbudgetnote-1.jpg",
-   "page_badge": "01/04",
+   "page_badge": "01/03",
    "title": "공항에서 짐 무게로 추가 요금 내기 싫다면",
-   "bytes": 318214,
-   "sha256": "5ffff7c00479375dbe49935fbf692945013b648723a261739b778160abb43ff7",
+   "bytes": 313255,
+   "sha256": "115a50e30356b68e6338928225424919a579e244baf6e8ea955d8fabeaab01a5",
    "source_manifest_sha256": "5ffff7c00479375dbe49935fbf692945013b648723a261739b778160abb43ff7",
-   "byte_identical_to_original": true,
+   "byte_identical_to_original": false,
    "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-1.jpg",
    "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-1.jpg",
-   "note": "원본 6cb9d6c 바이트 그대로 보존(재생성 0회, 수정·크롭·번호 제거 없음)"
+   "note": "원본 6cb9d6c 사진은 그대로 두고 우상단 번호 pill 텍스트만 01/03·02/03·03/03으로 후편집(재생성 0회). AI 고지(우하단 \"AI 이미지\") 유지.",
+   "source_slide_sha256": "5ffff7c00479375dbe49935fbf692945013b648723a261739b778160abb43ff7",
+   "original_page_badge": "01/04"
   },
   {
    "order": 2,
    "source_slide": 2,
    "file": "tripbudgetnote-2.jpg",
-   "page_badge": "02/04",
+   "page_badge": "02/03",
    "title": "허용 무게는 항공편마다 달라요",
-   "bytes": 306793,
-   "sha256": "1f733c526d6c95ab20276ee18a5bf83db42d9c191ddede120d054665bc2160db",
+   "bytes": 302530,
+   "sha256": "4d3c664cee150de5bebb03786256d61bf697429feb4fb5024988483d6f8857df",
    "source_manifest_sha256": "1f733c526d6c95ab20276ee18a5bf83db42d9c191ddede120d054665bc2160db",
-   "byte_identical_to_original": true,
+   "byte_identical_to_original": false,
    "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-2.jpg",
    "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-2.jpg",
-   "note": "원본 6cb9d6c 바이트 그대로 보존(재생성 0회, 수정·크롭·번호 제거 없음)"
+   "note": "원본 6cb9d6c 사진은 그대로 두고 우상단 번호 pill 텍스트만 01/03·02/03·03/03으로 후편집(재생성 0회). AI 고지(우하단 \"AI 이미지\") 유지.",
+   "source_slide_sha256": "1f733c526d6c95ab20276ee18a5bf83db42d9c191ddede120d054665bc2160db",
+   "original_page_badge": "02/04"
   },
   {
    "order": 3,
    "source_slide": 4,
    "file": "tripbudgetnote-4.jpg",
-   "page_badge": "04/04",
+   "page_badge": "03/03",
    "title": "출발 전에 한 번 더 확인하세요",
-   "bytes": 357219,
-   "sha256": "119b7df8f5dcc0758876fa33660daf1c0d06d5bfe4221cf2ac0bdc229aa46adc",
+   "bytes": 352380,
+   "sha256": "1ce8a08336e7d4d668943bd9fb7924e93208fa0f7ffd6936d3ec1cae0329e26e",
    "source_manifest_sha256": "119b7df8f5dcc0758876fa33660daf1c0d06d5bfe4221cf2ac0bdc229aa46adc",
-   "byte_identical_to_original": true,
+   "byte_identical_to_original": false,
    "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-4.jpg",
    "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/trip/tripbudgetnote-4.jpg",
-   "note": "원본 6cb9d6c 바이트 그대로 보존(재생성 0회, 수정·크롭·번호 제거 없음)"
+   "note": "원본 6cb9d6c 사진은 그대로 두고 우상단 번호 pill 텍스트만 01/03·02/03·03/03으로 후편집(재생성 0회). AI 고지(우하단 \"AI 이미지\") 유지.",
+   "source_slide_sha256": "119b7df8f5dcc0758876fa33660daf1c0d06d5bfe4221cf2ac0bdc229aa46adc",
+   "original_page_badge": "04/04"
   }
  ],
  "excluded_slides": [
@@ -81,8 +87,8 @@
  "excluded_count": 1,
  "caption": {
   "file": "caption.txt",
-  "bytes": 886,
-  "sha256": "75d7c04ae71d06caf7f9bea1789adac8ccc0a0871d6f9440b547c556c77ff0ae",
+  "bytes": 943,
+  "sha256": "000e84452b9ff408084565ad7a143c7d9ab450b6f1f739c71210365a82cc7bc5",
   "original_sha256": "e63f7c492823dc08e038f7aab1fc890ea274dffd6dba8a974b8a676ad6aa47ce",
   "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip/caption.txt",
   "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/trip/caption.txt",
@@ -97,26 +103,61 @@
     "type": "add",
     "text": "출처 IATA 수하물 규정 안내 <https://www.iata.org/en/programs/ops-infra/baggage/passenger-baggage-rules/>",
     "reason": "마야 12:41 제시 공식 근거(IATA passenger baggage rules)"
+   },
+   {
+    "type": "replace",
+    "original": "3. 무거운 물건은 나눠 담고 여유 두기",
+    "new": "3. 무거운 물건은 나눠 담되, 항공사 개수, 크기, 반입 제한 조건을 우선 확인하기",
+    "reason": "마야 11:31:31 지시: trip \"무거운 물건 나눠 담기\"도 항공사 개수·크기·반입 제한 조건 우선"
+   },
+   {
+    "type": "replace",
+    "original": "허용 무게·개수·크기 … 항공사·항공편·운임 조건마다",
+    "new": "허용 무게, 개수, 크기 … 항공사, 항공편, 운임 조건마다",
+    "reason": "마야 11:31:31 지시: 본문 가운뎃점은 쉼표·띄어쓰기로 교체"
    }
   ]
  },
  "numbering_check": {
   "page_badge_embedded_in_image": true,
   "kept_page_badges": [
-   "01/04",
-   "02/04",
-   "04/04"
+   "01/03",
+   "02/03",
+   "03/03"
   ],
-  "consistent_sequence": false,
-  "detail": "이미지 우상단에 01/04/02/04/04/04 가 박혀 있음(원본 총장수 표기 /04 유지). 제외컷 때문에 번호·총장수가 3장 시퀀스와 불일치.",
-  "note": "재생성 0회·파일 바이트 보존 원칙상 번호·총장수를 고칠 수 없음. 번호 재표기 또는 대체컷 제작은 마야 판정/일반 Chat 경로 필요."
+  "consistent_sequence": true,
+  "detail": "우상단 pill 번호를 01/03 / 02/03 / 03/03으로 후편집해 3장 시퀀스와 일치.",
+  "note": "로컬 Pillow 텍스트 후편집(우상단 안전영역) — 사진 재생성 0회."
  },
  "environment_limit": "클라우드 환경에서 ChatGPT 일반 Chat 직접 접속 불가 → 안전 대체 장면·문구 생성(프롬프트 투척) 불가. 기존 안전컷 바이트 보존 회수만 수행(재생성 0회).",
  "proposed_slot_kst": "2026-12-29T13:00:00+09:00",
  "slot_note": "12/29 queue/instagram 적재 0건(빈 슬롯) 기준 제안. 8-19-3 최소 1시간 간격·다른 계정 슬롯과 충돌 없음 확인 필요, 마야 확정 시각으로 대체.",
- "candidate_variant_fingerprint": "e932fc2c2c24ab32ea9d",
+ "candidate_variant_fingerprint": "5193e772c6d5d6fdf9a8",
  "fingerprint_basis": "Studio variant_fingerprint(queue 스키마: platform/account/caption/images(GitHub Pages URL)/hashtags/tags/publish_at/is_ai) — 제안 슬롯 기준 후보. 슬롯 확정 시 publish_at 반영 재계산 필요.",
  "sufficient_for_carousel": true,
  "raw_base_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/trip",
- "pages_base_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/trip"
+ "pages_base_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/trip",
+ "post_edit": {
+  "method": "로컬 Pillow 후편집만(우상단 번호 pill 텍스트 지우고 재작성, 가운뎃점 글리프 제거). AI 이미지/영상 생성 0회, 원본 사진 재생성 0회.",
+  "authorization_ts": "1798511491.978589",
+  "authorization_quote": "기존 사진은 다시 생성하지 말고 번호만 01/03, 02/03, 03/03으로 기존 템플릿의 텍스트 후편집(우상단 안전영역) 또는 제거. 본문/기존 이미지의 가운뎃점은 쉼표·띄어쓰기로 교체하고, AI 고지는 유지하세요. trip ‘무거운 물건 나눠 담기’도 항공사 개수·크기·반입 제한 조건 우선.",
+  "ai_generation_calls": 0,
+  "page_badge": "기존 pill 디자인(위치·크기·검정/반투명 알약·흰 글씨) 유지, 숫자만 /04→/03 및 04→03 교체",
+  "image_text_changes": [
+   "02/03: \"위탁·기내 허용 무게 구분\" → \"위탁 기내 허용 무게 구분\" (가운뎃점을 띄어쓰기로 교체)",
+   "03/03(구 04/04): \"허용 무게·개수 재확인\" → \"허용 무게 개수 재확인\" (가운뎃점을 띄어쓰기로 교체)",
+   "01/03: 이미지 본문에 가운뎃점 없음(번호만 교체)"
+  ],
+  "caption_changes": [
+   "3항목: \"무거운 물건은 나눠 담고 여유 두기\" → \"무거운 물건은 나눠 담되, 항공사 개수, 크기, 반입 제한 조건을 우선 확인하기\"",
+   "가운뎃점 교체: \"허용 무게·개수·크기\" → \"허용 무게, 개수, 크기\" / \"항공사·항공편·운임 조건마다\" → \"항공사, 항공편, 운임 조건마다\""
+  ]
+ },
+ "prev_revision": {
+  "candidate_variant_fingerprint": "e932fc2c2c24ab32ea9d",
+  "caption_sha256": "75d7c04ae71d06caf7f9bea1789adac8ccc0a0871d6f9440b547c556c77ff0ae"
+ },
+ "revision": 2,
+ "updated_at_kst": "2026-12-29T11:47:00+09:00",
+ "supersedes_commit": "0c87719ecbcce0f1d332ff7a0c39f5a0db2d204c"
 }
