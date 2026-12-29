@@ -16,7 +16,7 @@
 ## v3 공통 변경 (6편 전부)
 
 - **최종 HTML 이미지 12개 CSS**: `max-width:96vw;height:auto` → `max-width:100%;height:auto;box-sizing:border-box` 전부 교체(편당 2개). 최종 HTML에 `max-width:96vw` 0건 · `=== END ===` 0건 · 제작 프롬프트 0건 확인.
-- **360px 본문 컨테이너 가로 넘침 0 확인**: 360px 폭 컨테이너에 각 편 HTML을 넣어 `scrollWidth <= clientWidth` 실측(아래 표에 6편 전부 0px).
+- **360px 본문 컨테이너 가로 넘침 0 확인**: 360px iframe(내부 clientWidth 345px, 스크롤바 15px)에 각 편 HTML을 렌더해 실측 → 01~06 전부 `scrollWidth = clientWidth = 345px`, 가로 넘침 **0px**. 실측 페이지: https://soyoon8176-ops.github.io/soyoon-office/blog/review/2026-12-29/overflow360_test.html
 - **HTML SHA·원고 지문 재산출**: 아래 표의 v3 지문은 `sha256(title+html)[:20]`, HTML SHA는 `bXX_meta.json`의 `html_sha256`.
 - **01 정부지원금**: 발행 HOLD 유지(AR-01/02 익명 HTTP GET 실측 결손 미발견 — 수정·재심사 없음). **02 스마트리빙**: 시험 소재 유지(AR-06 홈 1회 GET 범위 결손 미발견, 전체 항목 미확인 유지).
 
