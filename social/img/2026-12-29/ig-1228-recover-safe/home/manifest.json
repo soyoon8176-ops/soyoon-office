@@ -74,7 +74,7 @@
  "caption": {
   "file": "caption.txt",
   "bytes": 952,
-  "sha256": "079e00dcae024de7d182b5331fb69afc227dae82a74e02b62686dbce8c82ef2a",
+  "sha256": "59f2bc415800f603b5f50187d61a7b2bc2e350e222acb3f8466e4d6ec304c042",
   "original_sha256": "ce4f5afb31ca75ef45324012e58f27291bcb4982a117ca66c5d48f01362fcc74",
   "raw_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/home/caption.txt",
   "pages_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/home/caption.txt",
@@ -94,6 +94,12 @@
     "type": "add",
     "text": "출처 Croydon Council 결로·곰팡이 안내 <https://www.croydon.gov.uk/housing/information-council-tenants/home-maintenance-safety-and-improvements/condensation-damp-and-mould>",
     "reason": "마야 12:41 제시 공식 근거(Croydon condensation guide)"
+   },
+   {
+    "type": "replace",
+    "original": "창·환풍기 구조는 … / 결로·곰팡이 안내",
+    "new": "창, 환풍기 구조는 … / 결로, 곰팡이 안내",
+    "reason": "마야 11:43:10 지시(ts=1798512190.048629): 0c87719e 캡션 기준 가운뎃점만 제거, Croydon 출처·조건 유지"
    }
   ]
  },
@@ -109,14 +115,14 @@
  "environment_limit": "클라우드 환경에서 ChatGPT 일반 Chat 직접 접속 불가 → 안전 대체 장면·문구 생성(프롬프트 투척) 불가. 기존 안전컷 바이트 보존 회수만 수행(재생성 0회).",
  "proposed_slot_kst": "2026-12-29T16:00:00+09:00",
  "slot_note": "안전컷 1장(03/04)뿐이라 4장 캐러셀로는 부족. 1·2·4 대체컷 확보·승인 전에는 이 슬롯도 확정 불가.",
- "candidate_variant_fingerprint": "3964a4949dcc292f4eab",
+ "candidate_variant_fingerprint": "a4a98ea56ea3d2e432ad",
  "fingerprint_basis": "Studio variant_fingerprint(queue 스키마: platform/account/caption/images(GitHub Pages URL)/hashtags/tags/publish_at/is_ai) — 제안 슬롯 기준 후보. 슬롯 확정 시 publish_at 반영 재계산 필요.",
  "sufficient_for_carousel": false,
  "raw_base_url": "https://raw.githubusercontent.com/soyoon8176-ops/soyoon-office/main/social/img/2026-12-29/ig-1228-recover-safe/home",
  "pages_base_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-29/ig-1228-recover-safe/home",
  "revision": 2,
  "updated_at_kst": "2026-12-29T11:47:00+09:00",
- "unchanged_in_v2": "마야 11:31:31 지시대로 안전한 03/04 1장(home.curate.kr-3.jpg)과 캡션을 그대로 유지(재사용·변경 0).",
+ "unchanged_in_v2": "안전한 03/04 1장(home.curate.kr-3.jpg) 그대로 유지(재사용·변경 0). 캡션은 마야 11:43:10 지시로 가운뎃점만 제거.",
  "needed_general_chat_cards": {
   "status": "NEEDED_NOT_CREATED",
   "count": 2,
@@ -137,5 +143,18 @@
   "current_safe_slides": 1,
   "sufficient_for_carousel": false,
   "note": "일반 Chat 가용 경로에서 텍스트 요약 카드 2장(① 김서림과 샤워 환기 / ② 환풍기 확인 및 외부 환기)을 받아 03/04 1장과 함께 최소 3장 구성·번호 일치 필요."
+ },
+ "prev_revision": {
+  "candidate_variant_fingerprint": "3964a4949dcc292f4eab",
+  "caption_sha256": "079e00dcae024de7d182b5331fb69afc227dae82a74e02b62686dbce8c82ef2a"
+ },
+ "post_edit": {
+  "method": "home 이미지(home.curate.kr-3.jpg) 변경 0·원본 유지. 캡션 가운뎃점 2곳만 쉼표로 교체(마야 11:43:10).",
+  "image_changes": 0,
+  "caption_changes": [
+   "창·환풍기→창, 환풍기",
+   "결로·곰팡이→결로, 곰팡이"
+  ],
+  "ai_generation_calls": 0
  }
 }
