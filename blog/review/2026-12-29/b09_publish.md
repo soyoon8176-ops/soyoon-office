@@ -21,11 +21,11 @@ AI-assisted illustration of a fictional railed viewing deck on Korea's east coas
 | Seongsan Ilchulbong, Jeju | 7:36 a.m. | Eastern tip of Jeju |
 | Chuam, Donghae | 7:38 a.m. | East coast |
 | Jeongdongjin, Gangneung | 7:39 a.m. | Free festival at the beach |
-| Gyeongpodae, Gangneung | 7:40 a.m. | Part of the Gangneung event |
+| Gyeongpodae, Gangneung | 7:40 a.m. | KASI lists Gangneung Gyeongpodae; the festival venue is Gyeongpo Beach |
 | Seoul | 7:47 a.m. | City sunrise |
 | Incheon | 7:48 a.m. | West coast city |
 
-KASI calculates the times for an altitude of 0 meters. At 100 meters above sea level the sun appears about two minutes earlier, so a higher viewpoint moves the time forward. Clouds near the horizon can also delay the moment you actually see the sun.
+All times in the table above are the figures KASI released in its attached Table 1 on December 28, 2026. KASI calculates the times for an altitude of 0 meters. At 100 meters above sea level the sun appears about two minutes earlier, so a higher viewpoint moves the time forward. Clouds near the horizon can also delay the moment you actually see the sun.
 
 ## Ganjeolgot, Ulsan: earliest on the mainland
 
@@ -62,7 +62,7 @@ Seongsan Ilchulbong on Jeju sees the sun at 7:36 a.m., and Haeundae Beach in Bus
 5. Dress for wind chill. Late-December mornings on the east coast are usually below freezing and windy, so check the forecast for your spot and wear layers, gloves, a hat and warm shoes.
 6. Arrive at least 30 minutes before the published time. The sky begins to brighten well before sunrise, and the best viewing spots fill early.
 
-<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-2.jpg" alt="People in winter coats watching the first sunrise of the new year over the sea from a Korean beach" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
+<img src="https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-29/b09-2.jpg" alt="AI-assisted illustration of people in winter coats watching the first sunrise of the new year over the sea from a fictional Korean beach" width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/>
 
 AI-assisted image of a fictional beach scene; not a real event or location.
 
@@ -95,6 +95,7 @@ No. Both the Ganjeolgot Sunrise Festival in Ulsan and the Gangneung New Year eve
 ## Sources
 
 - [KASI: 2026년 12월 31일 일몰 및 2027년 1월 1일 일출시각 발표](https://astro.kasi.re.kr/kor/pageView/6460)
+- [KASI press release: 2026-12-31 sunset and 2027-01-01 sunrise times (attached Table 1)](https://www.kasi.re.kr/kor/post/newsMaterial/32527)
 - [KASI Cosmos Hub: sunrise and sunset times](https://astro.kasi.re.kr/kor/life/pageView/6)
 - [VisitKorea: Ganjeolgot Sunrise Festival](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=88928)
 - [Ministry of Culture, Sports and Tourism: Ganjeolgot Sunrise](https://www.mcst.go.kr/site/s_culture/festival/festivalView.jsp?pRo=-1&pSeq=13574)
