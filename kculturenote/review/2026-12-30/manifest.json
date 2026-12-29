@@ -279,17 +279,17 @@
     "손씻기",
     "질병관리청"
    ],
-   "fingerprint": "f8f1ad46c3306a66f354",
+   "fingerprint": "c0cec695fa3e9e362ffc",
    "status": "review_pending",
    "review_status": "pending_maya_review",
    "approval": null,
    "json_path": "kculturenote/review/2026-12-30/2026-12-30T1730-naver-kculturenote-04.json",
    "txt_path": "kculturenote/review/2026-12-30/2026-12-30T1730-naver-kculturenote-04.txt",
-   "json_sha256": "7864b13a3be9540ea4a11453592c6498afa7daf3c4e4b4f876727c0a81f7c1bb",
-   "txt_sha256": "e5df4bbaeec4a002922ddaa8c3ce662f6bd2b15182982ac97b9093a293566c76",
-   "body_html_sha256": "0f6f464f97cf623b22913a4b334122cebe44814f87790499fc6819ba290d3f2b",
-   "body_text_sha256": "e5df4bbaeec4a002922ddaa8c3ce662f6bd2b15182982ac97b9093a293566c76",
-   "body_plain_chars": 1269,
+   "json_sha256": "6ff7f48d42e334d7adba2caabab2937b1d70596d6812cbd0bcce03232e4d808d",
+   "txt_sha256": "1cfad8c9c0eac8f99e78514e4fa28e9f51740e060799500855315b42638060d4",
+   "body_html_sha256": "bce8cb2e18787d03f1323e57e306732587a2de99485fc925b5b559567eeafdba",
+   "body_text_sha256": "1cfad8c9c0eac8f99e78514e4fa28e9f51740e060799500855315b42638060d4",
+   "body_plain_chars": 1333,
    "images_dir": "kculturenote/img/2026-12-30/",
    "review_images": [
     {
@@ -337,11 +337,11 @@
     "category_alias": null,
     "topic": "건강·의학",
     "topic_no": 32,
-    "fingerprint": "f8f1ad46c3306a66f354",
+    "fingerprint": "c0cec695fa3e9e362ffc",
     "source_mapping": "12/29 KC04-alt 독감 실게시(224535459136) category3 건강·수면·관리 / 공식 topic 건강·의학, 12/28 04 저체온증 실게시(224534119726) category3·건강·의학 — 2026-12-30 m.blog.naver.com 직접 확인"
    },
-   "revision": 2,
-   "revised_at_kst": "2026-12-30T07:05:00+09:00"
+   "revision": 3,
+   "revised_at_kst": "2026-12-30T07:24:00+09:00"
   },
   {
    "kind": "naver_kculturenote",
@@ -579,5 +579,27 @@
     "korea.kr newsId=148977274"
    ]
   }
+ },
+ "kc04_r3_revision": {
+  "at_kst": "2026-12-30T07:24:00+09:00",
+  "source": "Slack #윤니크-전체 C0CTHGH5U5T thread 1798540258.934429 ts=1798582129.674119 (마야 07:08:49 KST 검수 메시지)",
+  "reason": "KC04 리더빌리티 PASS·2문장만 수정 지시: ① 소아 탈수/수분 섭취 문장 → 마야 지정 원문 그대로 교체 ② 조리·배식 자제에 '증상 소실 이후도 최소 48시간' 명시(비강제 어조). 기존 5 JPG 전부 무변경·재생성 0, 새 Studio variant_fingerprint 제출",
+  "items": {
+   "kc04": {
+    "old_chars": 1269,
+    "old_fingerprint": "f8f1ad46c3306a66f354",
+    "new_chars": 1333,
+    "new_fingerprint": "c0cec695fa3e9e362ffc",
+    "json_sha256": "6ff7f48d42e334d7adba2caabab2937b1d70596d6812cbd0bcce03232e4d808d",
+    "txt_sha256": "1cfad8c9c0eac8f99e78514e4fa28e9f51740e060799500855315b42638060d4",
+    "body_html_sha256": "bce8cb2e18787d03f1323e57e306732587a2de99485fc925b5b559567eeafdba",
+    "lines_changed": [
+     "구토와 설사가 있는 동안에는 물, 이온음료, 경구수분보충용액(ORS)을 조금씩 자주 마시게 하세요. → 아이가 마실 수 있다면 연령에 맞는 경구수분보충용액을 조금씩 자주, 증상·연령에 따라 의료진 안내를 따르세요. 이온음료는 경구수분보충용액을 대신하지 못하며, 소변량 감소·처짐 등 탈수 의심 시 지체 없이 진료받으세요.",
+     "증상이 있는 동안에는 조리와 배식을 맡지 않는 것도 중요합니다. → 조리와 배식은 증상이 있는 동안은 물론, 증상 소실 이후도 최소 48시간 맡지 않는 것이 좋습니다."
+    ]
+   }
+  },
+  "images_unchanged": "KC04 5 JPG SHA-256 100% 동일(재생성 0). kculturenote/img/2026-12-30/ 전체 무변경.",
+  "unchanged": "139건 중 123건 88.5% · 증상만으로 단정 진단 금지 · 48시간은 권고 기준(비강제) · 출처 앵커 3개 · 태그 5 · 카테고리 건강·수면·관리(3) · topic 건강·의학(32) · 17:30 KST · status review_pending · approval null · queue 미적재"
  }
 }
