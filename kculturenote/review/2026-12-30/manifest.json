@@ -89,7 +89,7 @@
    "status": "held",
    "approval": null,
    "json_path": "social/review/2026-12-30/2026-12-30T0830-threads-salonbeautynote.json",
-   "json_sha256": "cf1948bd1a95f6b187cdd2153549310e0e5b1aa798c99d59c39bd2fb00f08065",
+   "json_sha256": "9b122af81974f5abd1917a61db5ec2a65980406c8915f3ccb20c27c21bdff239",
    "body_text_sha256": "cf6cd386233b283b9929dd0e1a4f1e83e0be0334c1a480e839588104e4c008f6",
    "queue_loaded": false
   }
