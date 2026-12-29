@@ -1,0 +1,49 @@
+{
+ "id": "2026-12-30T1040-threads-tripbudgetnote",
+ "platform": "threads",
+ "account": "tripbudgetnote",
+ "handle": "tripbudgetnote",
+ "publish_at": "2026-12-30T10:40:00+09:00",
+ "body_text": "#광고 세시간전 제휴 링크를 통해 예약하시면 수수료를 받을 수 있습니다.\n\n부산 여행에서 영도에 묵으면 아침 동선이 달라져요.\n\n라발스호텔은 영도구 봉래나루로 82에 있어요. 트립닷컴 안내 기준 체크인 15시, 체크아웃 11시이고 조식을 운영해요.\n\n예약 전에는 조식 포함 여부, 날짜별 요금, 취소 조건을 같은 조건끼리 비교해 보세요.\n\n부산 여행, 해운대와 영도 중 어디에 묵고 싶으세요?\n\n#부산여행 #영도숙소",
+ "thread": [
+  "#광고 세시간전 제휴 링크를 통해 예약하시면 수수료를 받을 수 있습니다.\n\n부산 여행에서 영도에 묵으면 아침 동선이 달라져요.\n\n라발스호텔은 영도구 봉래나루로 82에 있어요. 트립닷컴 안내 기준 체크인 15시, 체크아웃 11시이고 조식을 운영해요.\n\n예약 전에는 조식 포함 여부, 날짜별 요금, 취소 조건을 같은 조건끼리 비교해 보세요.\n\n부산 여행, 해운대와 영도 중 어디에 묵고 싶으세요?\n\n#부산여행 #영도숙소",
+  "#광고 세시간전 제휴 링크를 통해 예약하시면 수수료를 받을 수 있습니다.\n\n라발스호텔 객실과 날짜별 예약 조건 확인하기\nhttps://3ha.in/r/1204538"
+ ],
+ "first_comment": "#광고 세시간전 제휴 링크를 통해 예약하시면 수수료를 받을 수 있습니다.\n\n라발스호텔 객실과 날짜별 예약 조건 확인하기\nhttps://3ha.in/r/1204538",
+ "images": [],
+ "hashtags": [
+  "부산여행",
+  "영도숙소"
+ ],
+ "tags": [
+  "부산여행",
+  "영도숙소",
+  "라발스호텔",
+  "영도호텔",
+  "부산숙소"
+ ],
+ "author": "소윤짱",
+ "team": "소윤짱",
+ "is_ai": false,
+ "status": "review_pending",
+ "attempts": 0,
+ "affiliate": {
+  "product_name": "라발스호텔",
+  "affiliate_url": "https://3ha.in/r/1204538",
+  "request_id": "20261229-213200-01",
+  "link_issued_at": "2026-12-29T22:00:56+09:00",
+  "link_checked_at": "2026-12-30T07:36:00+09:00",
+  "commission_rate": null,
+  "commission_rate_note": "상품별 실제 요율 미제공, 공개 숫자 없음.",
+  "landing_url": "https://kr.trip.com/hotels/busan-hotel-detail-31099521/lavalse-hotel",
+  "landing_http": 200,
+  "landing_title": "라발스호텔 후기, 가격 &amp; 예약, 부산 | 트립닷컴",
+  "landing_verified_at": "2026-12-30T07:36:00+09:00",
+  "landing_method": "curl -sIL/GET (일반 UA), 리다이렉트 추적 + HTML JSON-LD, SNS 로그인 없음",
+  "needs_click": false,
+  "note": "독립 랜딩 검증 완료. 실제 예약가·객실 재고·취소 조건은 날짜/인원에 따라 변동, 원고에 가격 단정 없음."
+ },
+ "note": "2026-12-30 07:35~07:38 KST 미게시 3ha 여행 링크 랜딩 검증(재발급 0·SNS 로그인 0). 3ha.in/r/1204538 → 302 → https://kr.trip.com/hotels/busan-hotel-detail-31099521/lavalse-hotel (HTTP 200). <title> 라발스호텔 후기, 가격 &amp; 예약, 부산 | 트립닷컴. 독립 GET HTML JSON-LD 일치: name 라발스호텔, address 부산광역시 영도구 봉래나루로 82, aggregateRating 8.9/10 · reviewCount 1440, hotelId 31099521. 발급기록: state/threehours_links.json affiliate_url https://3ha.in/r/1204538, issued_at 2026-12-29T22:00:56+09:00, request 20261229-213200-01. 7일 중복: 12/22~12/30 @tripbudgetnote Threads/IG 중앙 파일 33건 원문 대조 — 동일 호텔/상품명/hotelId/링크 0건. 인접 소재: 2026-12-23T1900-threads-tripbudgetnote '연말 부산 호캉스…파라다이스 호텔 부산'(다른 호텔, 7일 창 안) — 마야 중복 판단 필요. 슬롯: @tripbudgetnote 12/30 08:10 여수 해상케이블카(정보형, queued) 이후 +80분으로 ≥60분 충족(같은 계정 09:00/09:20은 tech·home 타 계정). 원글 제휴 URL 0·첫줄 #광고 고지, 직속 첫댓글 고지+정확 3ha 링크. approval null·status review_pending·queue 미적재(중앙 pickle-publish-queue 손대지 않음). 참고: 같은 링크로 go.vista.1(형욱팀) 후보 초안이 queue/review/affiliate-2026-12-29/에 HOLD로 존재 — 같은 링크는 두 계정 중 한 곳에서만 사용해야 함. 수요 DataLab 실측 없음(이 호텔 직접 수요 미측정) — Maya 판단 필요. 조식·수영장·체크인 정보는 07:36 트립닷컴 페이지 FAQ/JSON-LD 기준.",
+ "approval": null,
+ "queue_loaded": false
+}
