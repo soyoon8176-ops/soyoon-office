@@ -7,7 +7,7 @@
 | 슬롯 | 번호 | 블로그 (ID) | 제목(v4 적용안) | 지문 (sha256(title+html)[:20]) | 분량 | rev |
 |---|---|---|---|---|---|---:|---|
 | 11:30 | 07 | 자동차·차량 관리 (`5365110064128477779`) | 자동차 와이퍼 교체 시기, 1년 주기와 그 전에 확인할 세 가지 | `0eee8d941564317fff1b` | 공백 제외 3,014자 | 4 |
-| 11:45 | 08 | K-Beauty & Korean Hair (`2321119432325648181`) | Korean Hair Care Order: Shampoo, Conditioner, Hair Oil | `644612305254e2c2fadc` | 1,343 words | 4 |
+| 11:45 | 08 | K-Beauty & Korean Hair (`2321119432325648181`) | Korean Hair Care Order: Shampoo, Conditioner, Hair Oil | `8eb9b1a7865659ce4549` | 1,344 words | 4 |
 | 12:00 | 09 | Korea Travel & Local Tips (`5643111973571669124`) | First Sunrise 2027 in Korea: Mainland Times and Best Spots | `963c71e01abc707c66e5` | 1,345 words | 4 |
 | 12:15 | 10 | K-Food & Home Cooking (`326519846683757190`) | Galbijjim for New Year: 4:4:2 Sauce Ratio and Simmer Time | `435a5ac4f312d40ebcc6` | 1,677 words | 4 |
 | 12:30 | 11 | 하루 건강 습관 (`4907453234006120951`) | 거북목 스트레칭, 하루 3분 턱 당기기와 가슴 열기 순서 | `aff393feefa668d14719` | 공백 제외 2,748자 | 4 |
@@ -18,6 +18,7 @@
 - **정확 HTML/MD/meta 일치**: `meta.html == md_to_html(publish.md)` · `html_sha256`·`publish_md_sha256`·`fingerprint(sha256(title+html)[:20])` 새로 산출 · `body_plain_chars`/`word_count` 재산출. 최종 HTML 정확본 `b07.html`~`b11.html`도 같이 제출.
 - **360px 실제 넘침 0 실측**: 360px iframe(Chromium)에 5편 HTML을 렌더해 `scrollWidth <= clientWidth` 확인 → 07~11 전부 `clientWidth=scrollWidth=360px`, 가로 넘침 **0px**. 실측 페이지: https://soyoon8176-ops.github.io/soyoon-office/blog/review/2026-12-29/overflow360_b07to11_test.html
   - 실측 중 **09**에서 긴 URL 원문 표기(`https://www.weather.go.kr/w/weather/forecast/short-term.do`)가 목록 항목 안에서 35px 넘침 → 같은 URL을 마크다운 링크 `[short-term forecast page](...)`로 전환해 넘침 0으로 수정(URL·근거 유지, 공백 제외 6,770→6,711자 · words 1,346→1,345).
+  - 실측 중 **08**에서 4열 표(Step·Product·Where it goes·How often)의 최소 폭 373px가 본문 329px를 넘어 36px 넘침 → **Step 열을 Product 열에 합친 3열 표**(`Step — Product` / `Where it goes` / `How often`)로 축소해 넘침 0으로 수정(행 내용·값 유지, 공백 제외 6,191→6,199자 · words 1,343→1,344).
 - **07·11 `12/28=0` 표기**: "집계 미반영" 단정 제거 → `evidence.datalab_12_28.status` = `별도 미확인 (12/28=0, 집계 반영 여부 단정 안 함)` · note = "확인 가능한 12/27 이전 수치(12/15~27)만 사용"으로 수정. `datalab-batch-b.md`·`.json`의 같은 표현도 동일하게 정정.
 - **08·09·10**: Google Trends 429 실측 미확인 · `별도 검색 수요 테스트 후보` 표시 유지(재시도 0). 07·11의 `datalab_12_28.value=0`/`available=false` 사실값은 유지하되 단정 표현만 제거.
 - **게이트**: `tools/blogger_gate.py` **5/5 PASS** — 게이트 입력에서 이미지 태그의 CSS 속성 `max-width:100%;height:auto;box-sizing:border-box`만 제거해 검사(금칙어 `100%`가 본문이 아닌 CSS 속성 오탐이므로). 본문 금칙어·상투어 0.
@@ -72,13 +73,13 @@
 
 ---
 
-## 08) K-Beauty & Korean Hair `2321119432325648181` (11:45) — 지문 `644612305254e2c2fadc` (rev 4)
+## 08) K-Beauty & Korean Hair `2321119432325648181` (11:45) — 지문 `8eb9b1a7865659ce4549` (rev 4)
 
 - 제목: Korean Hair Care Order: Shampoo, Conditioner, Hair Oil (54 chars)
 - 검색 설명(147자): Korean hair care routine order: shampoo the scalp, condition for your hair type, then hair oil and an optional leave-in scalp tonic, with AAD tips.
 
 ### v4 보완
-- 최종 HTML 이미지 2개 CSS 교체(96vw 0) · Google Trends 429 실측 미확인·`별도 검색 수요 테스트 후보` 유지(재시도 0).
+- 최종 HTML 이미지 2개 CSS 교체(96vw 0) · 360px 실측에서 36px 넘침이던 4열 표를 Step 열을 Product 열에 합친 3열 표로 축소(넘침 0, 행 내용·값 유지) · Google Trends 429 실측 미확인·`별도 검색 수요 테스트 후보` 유지(재시도 0).
 
 ### v3 보완
 - **대표컷 문구**: `Shampoo the scalp.` / `Condition the ends.` → `Shampoo the scalp.` / `Condition for your hair type.` (b08-1 재합성, AI-assisted 배지 유지).
@@ -93,7 +94,7 @@
 - **B안(대안)**: `KOREAN HAIR CARE ORDER / Scalp, hair type, oil`
 
 ### 파일 SHA
-- MD sha256 `474caed7ec77a068…` · meta sha256 `2bc2643bc5433fd2…` · html sha256 `db5974973234120a…`
+- MD sha256 `63945942311ec32e…` · meta sha256 `272fcc5c3c230002…` · html sha256 `d99d1cb93f2ac029…`
 - b08-1.jpg (140,395B) `8871e383926b9cc0bd7bb060414eede6257e2f3a37dac1680065f6dde9fea68d`
   - ALT: Woman massaging shampoo into her scalp with fingertips at a bathroom sink
 - b08-2.jpg (116,994B) `f4b82fa68d25c100505448e29c2274c4fb4301ea8feb9447164540eb565a6f3b`
@@ -210,5 +211,5 @@
 - **B. 근거**: DataLab 12/15~27 + XLSX 3개(07·11) · 07·11 `12/28=0`은 집계 미반영 단정 없이 **별도 미확인** 표시(확인 가능한 12/27 이전 수치만 사용) · 영문 08·09·10 Google Trends 429 실측 미확인 유지 + **별도 검색 수요 테스트 후보** 표시(재시도 0) · 공식 출처 HTTP 200 · 기준일 2026-12-29.
 - **C. 중복**: 기발행(12/25·12/27)·배치 A(01~06)·kculturenote 5편과 주제·제목 중복 0(변경 없음).
 - **D. 이미지**: 10장 1200×675 JPEG 무변경 · 장면 중복·콜라주 0 · 대표 5장 후킹 텍스트 오버레이 + 우하단 AI 배지 · AI 고지 하단 캡션 1회 · 모바일 축소 시트 v3 유지.
-- **E. 마야 10:00:42 지적 반영**: 최종 HTML 이미지 10개 `max-width:100%;height:auto;box-sizing:border-box`(96vw 0)·정확 MD/HTML/meta 일치·새 SHA/지문·360px 넘침 0 실측(09 긴 URL 링크 전환 포함)·07/11 `12/28=0` 표기 정정·08~10 429 시험 후보 유지.
+- **E. 마야 10:00:42 지적 반영**: 최종 HTML 이미지 10개 `max-width:100%;height:auto;box-sizing:border-box`(96vw 0)·정확 MD/HTML/meta 일치·새 SHA/지문·360px 넘침 0 실측(08 4열→3열 표 축소·09 긴 URL 링크 전환 포함)·07/11 `12/28=0` 표기 정정·08~10 429 시험 후보 유지.
 - **F. 품질·검증**: `tools/blogger_gate.py` **5/5 PASS** · 표 1 · Q&A 3(10편은 Q4) · 이미지 2 · 내부링크 2 · 공식 출처 · 해요체/영문 정보형 · 이모지·상투어·제휴 0 · FAQPage JSON-LD · 개인정보처리방침 링크.

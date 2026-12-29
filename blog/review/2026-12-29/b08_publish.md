@@ -10,15 +10,15 @@ Massaging shampoo into the scalp at a bathroom sink (fictional scene).
 
 ## The Korean hair care order at a glance
 
-| Step | Product | Where it goes | How often |
-|---|---|---|---|
-| 1 | Scalp scaler or exfoliating treatment (optional) | Scalp skin | Occasionally, not every wash |
-| 2 | Shampoo | Scalp | Based on how oily or dirty your hair gets |
-| 3 | Conditioner | Ends for fine or straight hair; full length for dry or curly hair (AAD) | After every shampoo |
-| 4 | Hair mask or protein treatment | Mid-lengths and ends unless the label says otherwise | Follow the product's recommended frequency |
-| 5 | Hair oil or serum | Damp ends | A small amount after washing |
-| 6 | Scalp tonic or essence (optional) | Scalp skin, left in | Follow the label |
-| 7 | Drying | Scalp first, then lengths | After every wash |
+| Step — Product | Where it goes | How often |
+|---|---|---|
+| 1. Scalp scaler or exfoliating treatment (optional) | Scalp skin | Occasionally, not every wash |
+| 2. Shampoo | Scalp | Based on how oily or dirty your hair gets |
+| 3. Conditioner | Ends for fine or straight hair; full length for dry or curly hair (AAD) | After every shampoo |
+| 4. Hair mask or protein treatment | Mid-lengths and ends unless the label says otherwise | Follow the product's recommended frequency |
+| 5. Hair oil or serum | Damp ends | A small amount after washing |
+| 6. Scalp tonic or essence (optional) | Scalp skin, left in | Follow the label |
+| 7. Drying | Scalp first, then lengths | After every wash |
 
 ## Step 1: Scalp scaling is optional
 
