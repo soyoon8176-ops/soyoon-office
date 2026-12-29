@@ -1,0 +1,189 @@
+{
+ "schema": "soyoon-kc04-assets-manifest/v1",
+ "date": "2026-12-30",
+ "source": {
+  "repo": "hyungwook3/pickle-publish-queue",
+  "branch": "review/2026-12-30-kc04-maya-images",
+  "commit": "0ca338b581c0e31e627344029a80cfb1fdc98fe7",
+  "path": "queue/review/maya-2026-12-30/kc04-assets/",
+  "note": "마야 지시대로 재생성 0. 원본 PNG는 ppq 브랜치에 그대로 보관(47MB 중복 복사 생략, sha256 기록). 1080 JPG만 이 리포에 저장."
+ },
+ "spec_check": {
+  "source_png": "대표 2안 1254×1254(1:1) · 본문 4장 1122×1402(4:5) PNG",
+  "converted_1080": "대표 2안 1080×1080 JPEG(quality 92, Lanczos) · 본문 4장 1080×1350 JPEG — kculturenote/img/2026-12-30/ 에 저장",
+  "conforms_1080_after_conversion": true,
+  "action": "기존 정상 출력 경로로 규격 변환 완료(재생성 없음). 대표는 01-thumb 채택(제목 A와 문구 일치).",
+  "readability": "110px·180px 썸네일 문구 판독 OK(육안), 180px 'AI 활용' 배지 판독 OK, 390×124 3타일 mobile-preview 판독 OK."
+ },
+ "common_visual_check": "전 6장 원본 육안: 텍스트 겹침·잘림 0, 가운뎃점·금지 부호 0, 읽히는 로고·개인정보 0, 전 장 'AI 활용' 배지 있음(02-rest·03-washing·04-towels·04-gift·02-family·03-newborn-calendar·04-documents는 배지가 소형 — 마야 원본 그대로).",
+ "assets": [
+  {
+   "file": "01-thumb-alt.png",
+   "bytes": 1859231,
+   "sha256": "197060c377c182629d2f11e0b7af38242a08f2e956f05e00921fbe079007d452",
+   "width": 1254,
+   "height": 1254,
+   "format": "PNG",
+   "role": "thumbnail_option_alt",
+   "selected": false,
+   "visual_note": "문구 '노로바이러스 / 가족 내 전파 / 손씻기와 등원 기준', 우하단 'AI 활용' 배지. 가독성 OK.",
+   "source_path": "queue/review/maya-2026-12-30/kc04-assets/01-thumb-alt.png"
+  },
+  {
+   "file": "01-thumb.png",
+   "bytes": 2083132,
+   "sha256": "8ce2b36a244936306fb6bbb14d4a490febe94ececa35ae8f439efadf559689ee",
+   "width": 1254,
+   "height": 1254,
+   "format": "PNG",
+   "role": "thumbnail_option_selected",
+   "selected": true,
+   "visual_note": "문구 '노로바이러스 등원은 언제? / 증상 없어진 뒤 48시간 권고', 우하단 'AI 활용' 배지. 가독성 OK.",
+   "source_path": "queue/review/maya-2026-12-30/kc04-assets/01-thumb.png"
+  },
+  {
+   "file": "02-rest.png",
+   "bytes": 2417163,
+   "sha256": "19899d59d07e5c45a74d21854bd13b222bf1b4d6e33c58918e267962df954a06",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "물컵을 건네는 엄마와 담요를 덮은 아이, 소형 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc04-assets/02-rest.png"
+  },
+  {
+   "file": "03-washing.png",
+   "bytes": 2063194,
+   "sha256": "0c6480c2f274b543d5be9983dd0449d6f44075f96a6ce48e67e1afe1de92628e",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "비누로 손을 씻는 장면, 소형 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc04-assets/03-washing.png"
+  },
+  {
+   "file": "04-towels.png",
+   "bytes": 2203201,
+   "sha256": "8417bbd9b718446adf7d11ad29732ae46a9acb71eb9b96a2cefefff85f52dccd",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "선반 위 수건 두 장과 타월 걸이, 소형 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc04-assets/04-towels.png"
+  },
+  {
+   "file": "05-summary.png",
+   "bytes": 986062,
+   "sha256": "25e6de6c9e7d3451e8bc63af391717df44ea24fb31137a6f104f5851f9f36af7",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "summary_card",
+   "selected": false,
+   "visual_note": "'가족 내 전파 줄이기' 카드 — 흐르는 물과 비누로 30초 이상 손 씻기 / 환자 수건은 따로 사용 / 증상 소실 후 최소 48시간 등원 자제 권고 / 탈수 의심 시 진료 / 기관 복귀 기준도 함께 확인. 본문 조건과 일치.",
+   "source_path": "queue/review/maya-2026-12-30/kc04-assets/05-summary.png"
+  }
+ ],
+ "converted_1080": [
+  {
+   "file": "naver-2026-12-30-1730-01-thumb.jpg",
+   "from": "01-thumb.png",
+   "bytes": 261118,
+   "sha256": "b3d3877ad3fee4da00811d603f0d64be18d01d60cd42677a1925d63e4860e58e",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1730-01-thumb.jpg",
+   "role": "thumbnail_selected",
+   "selected": true
+  },
+  {
+   "file": "naver-2026-12-30-1730-01-thumb-alt.jpg",
+   "from": "01-thumb-alt.png",
+   "bytes": 218224,
+   "sha256": "161dcba3d89a33831bfcef0178f51cbdd908e91a5edf843f10aa30524faa7d38",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1730-01-thumb-alt.jpg",
+   "role": "thumbnail_alt",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1730-02-rest.jpg",
+   "from": "02-rest.png",
+   "bytes": 324643,
+   "sha256": "91fcf71766978350e147c5a7fe59e7bb012468c055e35a3520c37f46456f4af1",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1730-02-rest.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1730-03-washing.jpg",
+   "from": "03-washing.png",
+   "bytes": 244148,
+   "sha256": "a8c66f6b31f7758ad3a0ae50e68d5340077656a34b047e5e35d6cabd81196133",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1730-03-washing.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1730-04-towels.jpg",
+   "from": "04-towels.png",
+   "bytes": 277040,
+   "sha256": "ad18250f03be182280a29b3fc8b8c6aad14ee4fa3fe6a9ab0c993645dfb0744a",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1730-04-towels.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1730-05-summary.jpg",
+   "from": "05-summary.png",
+   "bytes": 173076,
+   "sha256": "fea6ce3baed12b2056128cd3f2c6b36da5e3cbeeef0e1124109e23d89a5a18b0",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1730-05-summary.jpg",
+   "role": "summary_card",
+   "selected": false
+  }
+ ],
+ "previews": [
+  {
+   "file": "kc04-assets/01-thumb-110.png",
+   "note": "110px 축소 — 문구 판독 OK"
+  },
+  {
+   "file": "kc04-assets/01-thumb-180.png",
+   "note": "180px 축소 — 문구·AI 활용 배지 판독 OK"
+  },
+  {
+   "file": "kc04-assets/01-thumb-alt-110.png",
+   "note": "110px 대안 — 문구 판독 OK"
+  },
+  {
+   "file": "kc04-assets/01-thumb-alt-180.png",
+   "note": "180px 대안 — 문구·AI 활용 배지 판독 OK"
+  },
+  {
+   "file": "mobile-preview-1730.jpg",
+   "note": "390×124 3타일 미리보기(대표·대안·05 카드) 판독 OK"
+  }
+ ]
+}

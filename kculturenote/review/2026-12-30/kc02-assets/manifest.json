@@ -1,0 +1,189 @@
+{
+ "schema": "soyoon-kc02-assets-manifest/v1",
+ "date": "2026-12-30",
+ "source": {
+  "repo": "hyungwook3/pickle-publish-queue",
+  "branch": "review/2026-12-30-kc02-maya-images",
+  "commit": "0c2fc57cab9cf720f07eb34323007027ca516097",
+  "path": "queue/review/maya-2026-12-30/kc02-assets/",
+  "note": "마야 지시대로 재생성 0. 원본 PNG는 ppq 브랜치에 그대로 보관(47MB 중복 복사 생략, sha256 기록). 1080 JPG만 이 리포에 저장."
+ },
+ "spec_check": {
+  "source_png": "대표 2안 1254×1254(1:1) · 본문 4장 1122×1402(4:5) PNG",
+  "converted_1080": "대표 2안 1080×1080 JPEG(quality 92, Lanczos) · 본문 4장 1080×1350 JPEG — kculturenote/img/2026-12-30/ 에 저장",
+  "conforms_1080_after_conversion": true,
+  "action": "기존 정상 출력 경로로 규격 변환 완료(재생성 없음). 대표는 01-thumb 채택(제목 A와 문구 일치).",
+  "readability": "110px·180px 썸네일 문구 판독 OK(육안), 180px 'AI 활용' 배지 판독 OK, 390×124 3타일 mobile-preview 판독 OK."
+ },
+ "common_visual_check": "전 6장 원본 육안: 텍스트 겹침·잘림 0, 가운뎃점·금지 부호 0, 읽히는 로고·개인정보 0, 전 장 'AI 활용' 배지 있음(02-rest·03-washing·04-towels·04-gift·02-family·03-newborn-calendar·04-documents는 배지가 소형 — 마야 원본 그대로).",
+ "assets": [
+  {
+   "file": "01-thumb-alt.png",
+   "bytes": 1775987,
+   "sha256": "6ce94be5cb9e13dc64d9314569dc0d2cdb56a6fd7a966fc62b16b0fc4b434794",
+   "width": 1254,
+   "height": 1254,
+   "format": "PNG",
+   "role": "thumbnail_option_alt",
+   "selected": false,
+   "visual_note": "문구 '서울 교통비 / 기후동행패스 / 단기권과 뭐가 다를까?', 우하단 'AI 활용' 배지. 가독성 OK.",
+   "source_path": "queue/review/maya-2026-12-30/kc02-assets/01-thumb-alt.png"
+  },
+  {
+   "file": "01-thumb.png",
+   "bytes": 2202672,
+   "sha256": "165477c7897ddbda24ab0f9167d92202730fe7802e9c01b38c3d9ef3e6807be7",
+   "width": 1254,
+   "height": 1254,
+   "format": "PNG",
+   "role": "thumbnail_option_selected",
+   "selected": true,
+   "visual_note": "문구 '기후동행카드 / 30일권 종료 / 패스와 단기권 차이', 우하단 'AI 활용' 배지. 가독성 OK.",
+   "source_path": "queue/review/maya-2026-12-30/kc02-assets/01-thumb.png"
+  },
+  {
+   "file": "02-commuter.png",
+   "bytes": 2219373,
+   "sha256": "6d526b2f7e0db572bd94ebbd363b131bdf79517e168ed86ce777040138788bbf",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "지하철 통로를 걷는 통근자들(뒷모습), 문구 없음, 우하단 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc02-assets/02-commuter.png"
+  },
+  {
+   "file": "03-card.png",
+   "bytes": 2033938,
+   "sha256": "be7700621107b63854f4ba16533fb4b0fc5c07edd9a550d8f12e550f20e4d3ea",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "개찰구에 카드를 대는 손(빈 카드, 실제 카드 디자인 아님), 우하단 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc02-assets/03-card.png"
+  },
+  {
+   "file": "04-traveler.png",
+   "bytes": 2287006,
+   "sha256": "bd429e524035c8f4aee13972fc76a92dc7bdbce3980b1165d5d42b8208c657e6",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "버스 정류장에 캐리어를 두고 앉은 여성, 우하단 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc02-assets/04-traveler.png"
+  },
+  {
+   "file": "05-summary.png",
+   "bytes": 1155275,
+   "sha256": "45b03ad585cd623775e804495988957efb5f332023d251f2a12cfaeab8d99c9e",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "summary_card",
+   "selected": false,
+   "visual_note": "기후동행패스 vs 단기권 요약 카드 — 서울 거주 만 13세 이상·이용 실적에 따른 환급 / 1,2,3,5,7일권·충전 당일부터 사용 / 이용 범위와 제외 구간 확인. 본문 조건과 일치.",
+   "source_path": "queue/review/maya-2026-12-30/kc02-assets/05-summary.png"
+  }
+ ],
+ "converted_1080": [
+  {
+   "file": "naver-2026-12-30-1230-01-thumb.jpg",
+   "from": "01-thumb.png",
+   "bytes": 310962,
+   "sha256": "a375608ffde3b0ad18aafd3aab2d6ff1c801ae0a5b9ee0c753a7a3b0dfe16174",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1230-01-thumb.jpg",
+   "role": "thumbnail_selected",
+   "selected": true
+  },
+  {
+   "file": "naver-2026-12-30-1230-01-thumb-alt.jpg",
+   "from": "01-thumb-alt.png",
+   "bytes": 235678,
+   "sha256": "063be23d06b1fd949cbe75ea8334ceef0ff6e54941ab7ce1aeb1ea93119430e5",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1230-01-thumb-alt.jpg",
+   "role": "thumbnail_alt",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1230-02-commuter.jpg",
+   "from": "02-commuter.png",
+   "bytes": 277940,
+   "sha256": "7ae21bf3864b84a373e6d7d97bd67c1a679abb5fd3733328decc238673be806d",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1230-02-commuter.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1230-03-card.jpg",
+   "from": "03-card.png",
+   "bytes": 219113,
+   "sha256": "71cabe84dff4f0d2b24424367032f9b8106bf7262956366ff5835ce4855753d0",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1230-03-card.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1230-04-traveler.jpg",
+   "from": "04-traveler.png",
+   "bytes": 319777,
+   "sha256": "ed6bb2390f7febb8d94e0ed9b2a7518a66d10ce7040979a51230fd59a77f4b24",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1230-04-traveler.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1230-05-summary.jpg",
+   "from": "05-summary.png",
+   "bytes": 211895,
+   "sha256": "ab7c59799e32010c90a99247627abc34ce30a81571644c45c058ecc4e7e73c47",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1230-05-summary.jpg",
+   "role": "summary_card",
+   "selected": false
+  }
+ ],
+ "previews": [
+  {
+   "file": "kc02-assets/01-thumb-110.png",
+   "note": "110px 축소 — 문구 판독 OK"
+  },
+  {
+   "file": "kc02-assets/01-thumb-180.png",
+   "note": "180px 축소 — 문구·AI 활용 배지 판독 OK"
+  },
+  {
+   "file": "kc02-assets/01-thumb-alt-110.png",
+   "note": "110px 대안 — 문구 판독 OK"
+  },
+  {
+   "file": "kc02-assets/01-thumb-alt-180.png",
+   "note": "180px 대안 — 문구·AI 활용 배지 판독 OK"
+  },
+  {
+   "file": "mobile-preview-1230.jpg",
+   "note": "390×124 3타일 미리보기(대표·대안·05 카드) 판독 OK"
+  }
+ ]
+}

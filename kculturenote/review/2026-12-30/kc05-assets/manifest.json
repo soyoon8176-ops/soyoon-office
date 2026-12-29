@@ -1,0 +1,189 @@
+{
+ "schema": "soyoon-kc05-assets-manifest/v1",
+ "date": "2026-12-30",
+ "source": {
+  "repo": "hyungwook3/pickle-publish-queue",
+  "branch": "review/2026-12-30-kc05-maya-images",
+  "commit": "3f66c1a8f8b07c4898b6b518739f633712e45a2e",
+  "path": "queue/review/maya-2026-12-30/kc05-assets/",
+  "note": "마야 지시대로 재생성 0. 원본 PNG는 ppq 브랜치에 그대로 보관(47MB 중복 복사 생략, sha256 기록). 1080 JPG만 이 리포에 저장."
+ },
+ "spec_check": {
+  "source_png": "대표 2안 1254×1254(1:1) · 본문 4장 1122×1402(4:5) PNG",
+  "converted_1080": "대표 2안 1080×1080 JPEG(quality 92, Lanczos) · 본문 4장 1080×1350 JPEG — kculturenote/img/2026-12-30/ 에 저장",
+  "conforms_1080_after_conversion": true,
+  "action": "기존 정상 출력 경로로 규격 변환 완료(재생성 없음). 대표는 01-thumb 채택(제목 A와 문구 일치).",
+  "readability": "110px·180px 썸네일 문구 판독 OK(육안), 180px 'AI 활용' 배지 판독 OK, 390×124 3타일 mobile-preview 판독 OK."
+ },
+ "common_visual_check": "전 6장 원본 육안: 텍스트 겹침·잘림 0, 가운뎃점·금지 부호 0, 읽히는 로고·개인정보 0, 전 장 'AI 활용' 배지 있음(02-rest·03-washing·04-towels·04-gift·02-family·03-newborn-calendar·04-documents는 배지가 소형 — 마야 원본 그대로).",
+ "assets": [
+  {
+   "file": "01-thumb-alt.png",
+   "bytes": 1953461,
+   "sha256": "d8cae4da1fc6ea5f63d83dfcc749a81c7d3843983c46c4f2b03bce392c80f6f1",
+   "width": 1254,
+   "height": 1254,
+   "format": "PNG",
+   "role": "thumbnail_option_alt",
+   "selected": false,
+   "visual_note": "문구 '2027 아동수당 / 출생일에 따라 / 신청 기준 달라요', 우하단 'AI 활용' 배지. 가독성 OK.",
+   "source_path": "queue/review/maya-2026-12-30/kc05-assets/01-thumb-alt.png"
+  },
+  {
+   "file": "01-thumb.png",
+   "bytes": 2299746,
+   "sha256": "09b879fa839304793963fb878644e6fdb3fdb588d0b088be4bf7200f556a3066",
+   "width": 1254,
+   "height": 1254,
+   "format": "PNG",
+   "role": "thumbnail_option_selected",
+   "selected": true,
+   "visual_note": "문구 '2027 아동수당 / 2017년생 / 12월분까지? / 지급 요건 충족 시', 우하단 'AI 활용' 배지. 가독성 OK.",
+   "source_path": "queue/review/maya-2026-12-30/kc05-assets/01-thumb.png"
+  },
+  {
+   "file": "02-family.png",
+   "bytes": 2408332,
+   "sha256": "cf063c0795ee6cc28e2d0b07f971e4f52190b2455958b4cfcc2fa63d896e4ceb",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "책상에서 아이와 함께 공부하는 엄마, 소형 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc05-assets/02-family.png"
+  },
+  {
+   "file": "03-newborn-calendar.png",
+   "bytes": 2338397,
+   "sha256": "30d73005b8cbce626b71c83831ee6225a51c15c15dedf8b8891a99677b7c47fb",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "신생아 양말과 탁상 달력, 소형 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc05-assets/03-newborn-calendar.png"
+  },
+  {
+   "file": "04-documents.png",
+   "bytes": 2233409,
+   "sha256": "ce173947841a95b5135129e1577a00f22a9f3f1f75d7891018e3733684d67ed8",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "서류를 넘기는 사람과 태블릿(빈 화면), 소형 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc05-assets/04-documents.png"
+  },
+  {
+   "file": "05-summary.png",
+   "bytes": 1137357,
+   "sha256": "85f005db233efc432db372ca168735bb81bda6ab8ce1f0f2473f227c3e898c94",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "summary_card",
+   "selected": false,
+   "visual_note": "'2027 아동수당 확인' 카드 — 2017년생은 지급 요건 충족 시 12월분까지 / 1월 20일까지 출생: 직접 신청 / 1월 21일 이후 출생: 지자체 직권 지급 절차 / 출생신고와 계좌 정보 확인 / 세부 요건은 주소지 행정복지센터 확인. 본문 조건과 일치.",
+   "source_path": "queue/review/maya-2026-12-30/kc05-assets/05-summary.png"
+  }
+ ],
+ "converted_1080": [
+  {
+   "file": "naver-2026-12-30-1930-01-thumb.jpg",
+   "from": "01-thumb.png",
+   "bytes": 303121,
+   "sha256": "3bc435482d998bb353de52c399cb13afc4b60000f5bb08febf7c91d4c5a2115f",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1930-01-thumb.jpg",
+   "role": "thumbnail_selected",
+   "selected": true
+  },
+  {
+   "file": "naver-2026-12-30-1930-01-thumb-alt.jpg",
+   "from": "01-thumb-alt.png",
+   "bytes": 261636,
+   "sha256": "8dcf77ef0746ff465a843cbb30975b654f51522045ef52a317492e3c7a258c11",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1930-01-thumb-alt.jpg",
+   "role": "thumbnail_alt",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1930-02-family.jpg",
+   "from": "02-family.png",
+   "bytes": 337553,
+   "sha256": "17cfc2bb95df31a2d6e05f6904c062a84499db18ee29a6a90052049fc9044231",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1930-02-family.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1930-03-newborn-calendar.jpg",
+   "from": "03-newborn-calendar.png",
+   "bytes": 323394,
+   "sha256": "5da48001848b360097f4c9e9f9b1151537f2be56c2cf2348b0c48904b0870301",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1930-03-newborn-calendar.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1930-04-documents.jpg",
+   "from": "04-documents.png",
+   "bytes": 285042,
+   "sha256": "a6ce2f78241f571f260bcc52adc880463e28c48187d886ec41aefa2a03903e85",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1930-04-documents.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1930-05-summary.jpg",
+   "from": "05-summary.png",
+   "bytes": 214631,
+   "sha256": "bb6bd30b1b3213010ad010e451930dd982c27f398585db0fb700cddf20db8323",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1930-05-summary.jpg",
+   "role": "summary_card",
+   "selected": false
+  }
+ ],
+ "previews": [
+  {
+   "file": "kc05-assets/01-thumb-110.png",
+   "note": "110px 축소 — 문구 판독 OK"
+  },
+  {
+   "file": "kc05-assets/01-thumb-180.png",
+   "note": "180px 축소 — 문구·AI 활용 배지 판독 OK"
+  },
+  {
+   "file": "kc05-assets/01-thumb-alt-110.png",
+   "note": "110px 대안 — 문구 판독 OK"
+  },
+  {
+   "file": "kc05-assets/01-thumb-alt-180.png",
+   "note": "180px 대안 — 문구·AI 활용 배지 판독 OK"
+  },
+  {
+   "file": "mobile-preview-1930.jpg",
+   "note": "390×124 3타일 미리보기(대표·대안·05 카드) 판독 OK"
+  }
+ ]
+}

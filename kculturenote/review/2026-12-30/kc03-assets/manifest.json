@@ -1,0 +1,189 @@
+{
+ "schema": "soyoon-kc03-assets-manifest/v1",
+ "date": "2026-12-30",
+ "source": {
+  "repo": "hyungwook3/pickle-publish-queue",
+  "branch": "review/2026-12-30-kc03-maya-images",
+  "commit": "383a62cef2f3b9abb241e85af1ebe8ac178853ea",
+  "path": "queue/review/maya-2026-12-30/kc03-assets/",
+  "note": "마야 지시대로 재생성 0. 원본 PNG는 ppq 브랜치에 그대로 보관(47MB 중복 복사 생략, sha256 기록). 1080 JPG만 이 리포에 저장."
+ },
+ "spec_check": {
+  "source_png": "대표 2안 1254×1254(1:1) · 본문 4장 1122×1402(4:5) PNG",
+  "converted_1080": "대표 2안 1080×1080 JPEG(quality 92, Lanczos) · 본문 4장 1080×1350 JPEG — kculturenote/img/2026-12-30/ 에 저장",
+  "conforms_1080_after_conversion": true,
+  "action": "기존 정상 출력 경로로 규격 변환 완료(재생성 없음). 대표는 01-thumb 채택(제목 A와 문구 일치).",
+  "readability": "110px·180px 썸네일 문구 판독 OK(육안), 180px 'AI 활용' 배지 판독 OK, 390×124 3타일 mobile-preview 판독 OK."
+ },
+ "common_visual_check": "전 6장 원본 육안: 텍스트 겹침·잘림 0, 가운뎃점·금지 부호 0, 읽히는 로고·개인정보 0, 전 장 'AI 활용' 배지 있음(02-rest·03-washing·04-towels·04-gift·02-family·03-newborn-calendar·04-documents는 배지가 소형 — 마야 원본 그대로).",
+ "assets": [
+  {
+   "file": "01-thumb-alt.png",
+   "bytes": 1919761,
+   "sha256": "08cd13fa34184d71cd5a4bd06906e509f0de558fcad591d8be47c5fe87ddc5ef",
+   "width": 1254,
+   "height": 1254,
+   "format": "PNG",
+   "role": "thumbnail_option_alt",
+   "selected": false,
+   "visual_note": "문구 '연말 고향사랑기부 / 마감 시간과 공제 계산', 우하단 'AI 활용' 배지. 가독성 OK.",
+   "source_path": "queue/review/maya-2026-12-30/kc03-assets/01-thumb-alt.png"
+  },
+  {
+   "file": "01-thumb.png",
+   "bytes": 2372004,
+   "sha256": "447025e9730ae4664f46f13afc385dae5ae0e46a6f8339bd5a419cc3b07f6480",
+   "width": 1254,
+   "height": 1254,
+   "format": "PNG",
+   "role": "thumbnail_option_selected",
+   "selected": true,
+   "visual_note": "문구 '고향사랑기부제 / 12월 31일 마감 / 10만 원과 20만 원', 우하단 'AI 활용' 배지. 가독성 OK.",
+   "source_path": "queue/review/maya-2026-12-30/kc03-assets/01-thumb.png"
+  },
+  {
+   "file": "02-village.png",
+   "bytes": 3299548,
+   "sha256": "dd80b742db84148c65aad8208d2bcb5008daf42b983fdb396933710ca354edfb",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "눈 내린 한옥 마을 풍경, 문구 없음, 우하단 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc03-assets/02-village.png"
+  },
+  {
+   "file": "03-calculator.png",
+   "bytes": 2122996,
+   "sha256": "dcb8119cfda4331467a291f7cebafb4f90056e732dbe5b4c23439f75e54551c4",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "계산기와 노트에 쓰는 손, 문구 없음, 우하단 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc03-assets/03-calculator.png"
+  },
+  {
+   "file": "04-gift.png",
+   "bytes": 2315012,
+   "sha256": "15c90c8490e06ed7847f2ae7b500abb997e09b6d0bcb425c48df152c7a307802",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "body_photo",
+   "selected": false,
+   "visual_note": "창가 테이블 위 선물 상자(겨울 배경), 소형 'AI 활용' 배지.",
+   "source_path": "queue/review/maya-2026-12-30/kc03-assets/04-gift.png"
+  },
+  {
+   "file": "05-summary.png",
+   "bytes": 1169481,
+   "sha256": "1592e803931b0a6257833676d12ceaa8fb3acc16a1d61270bd2e43a85f671113",
+   "width": 1122,
+   "height": 1402,
+   "format": "PNG",
+   "role": "summary_card",
+   "selected": false,
+   "visual_note": "'연말 기부 전 확인' 카드 — 1. 12월 31일까지 납부 완료 / 2. 본인 명의와 기부 가능 지역 확인 / 3. 공제액은 결정세액에 따라 달라요 / 4. 답례품은 기부금의 30% 한도 / 온라인 운영 시간은 플랫폼별 확인. 본문 조건과 일치.",
+   "source_path": "queue/review/maya-2026-12-30/kc03-assets/05-summary.png"
+  }
+ ],
+ "converted_1080": [
+  {
+   "file": "naver-2026-12-30-1500-01-thumb.jpg",
+   "from": "01-thumb.png",
+   "bytes": 324119,
+   "sha256": "c10be96215cee1fcd4fd641feb6630f39eb5eb6ae6d7f42a171e1419ca3e3d39",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1500-01-thumb.jpg",
+   "role": "thumbnail_selected",
+   "selected": true
+  },
+  {
+   "file": "naver-2026-12-30-1500-01-thumb-alt.jpg",
+   "from": "01-thumb-alt.png",
+   "bytes": 228828,
+   "sha256": "6d6d1997d22964b88a1ec64efc3091c4afcce7cb2b3b3d2052aa0fc9c6c8fe94",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1500-01-thumb-alt.jpg",
+   "role": "thumbnail_alt",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1500-02-village.jpg",
+   "from": "02-village.png",
+   "bytes": 594769,
+   "sha256": "9576e3df54f28303625a674c92669995e37c8428cc89aa690d0d99324059fe09",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1500-02-village.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1500-03-calculator.jpg",
+   "from": "03-calculator.png",
+   "bytes": 270975,
+   "sha256": "ddf6a80e379ee751564469dcbd85158fb1a295989c80f1cdd9c1f21fb1384732",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1500-03-calculator.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1500-04-gift.jpg",
+   "from": "04-gift.png",
+   "bytes": 311619,
+   "sha256": "756a6c0d3d2c85b43e07f99e06edfedecffd44fa0309719fb093fe444c89af76",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1500-04-gift.jpg",
+   "role": "body_photo",
+   "selected": false
+  },
+  {
+   "file": "naver-2026-12-30-1500-05-summary.jpg",
+   "from": "05-summary.png",
+   "bytes": 219175,
+   "sha256": "51a628a658c83c7699538ad0e5443e01a3c9d9fe700837a93fc24a5bbcb598a3",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-30/naver-2026-12-30-1500-05-summary.jpg",
+   "role": "summary_card",
+   "selected": false
+  }
+ ],
+ "previews": [
+  {
+   "file": "kc03-assets/01-thumb-110.png",
+   "note": "110px 축소 — 문구 판독 OK"
+  },
+  {
+   "file": "kc03-assets/01-thumb-180.png",
+   "note": "180px 축소 — 문구·AI 활용 배지 판독 OK"
+  },
+  {
+   "file": "kc03-assets/01-thumb-alt-110.png",
+   "note": "110px 대안 — 문구 판독 OK"
+  },
+  {
+   "file": "kc03-assets/01-thumb-alt-180.png",
+   "note": "180px 대안 — 문구·AI 활용 배지 판독 OK"
+  },
+  {
+   "file": "mobile-preview-1500.jpg",
+   "note": "390×124 3타일 미리보기(대표·대안·05 카드) 판독 OK"
+  }
+ ]
+}
