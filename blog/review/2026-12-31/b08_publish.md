@@ -1,8 +1,8 @@
 # Korean Hair-Loss Shampoo: Functional Cosmetic, Not Medicine
 
-A shampoo marketed for hair-loss relief in Korea is a functional cosmetic, not a medicine.
+A shampoo with a reviewed or reported hair-loss relief claim is a functional cosmetic, not a medicine.
 
-More exactly, it is a shampoo marketed with the reviewed or reported hair-loss symptom-relief claim in Korea: the Ministry of Food and Drug Safety (MFDS) reviews it, or receives a report on it, before it can be sold as a functional cosmetic, and the product may use only the efficacy wording that was reviewed or reported. Its allowed claim is limited: it helps relieve hair loss symptoms. That rule also explains the lines you can check on the package before you buy.
+In Korea, the Ministry of Food and Drug Safety (MFDS) reviews the product, or receives a report on it, before it can be sold as a functional cosmetic, and the product may use only the efficacy wording that was reviewed or reported. Its allowed claim is limited: it helps relieve hair loss symptoms. That rule also explains the lines you can check on the package before you buy.
 
 ![Woman reading the back label of a shampoo bottle in a bright bathroom](https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b08-1.jpg)
 

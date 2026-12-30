@@ -2,7 +2,7 @@
 - 계정: rlatkfk6@gmail.com · blog_id 2321119432325648181 · K-Beauty & Korean Hair (k-beauty-korean-hair.blogspot.com)
 - 슬롯(안): 12/31 11:45 KST · publish_at 2026-12-31T11:45:00+09:00
 - 상태: review_pending · approval: null · 큐 미적재 · Blogger API 예약/발행 0 · 제휴 링크 0 · 제휴/광고 도메인 0
-- 파일: b08.html (본문 공백 제외 7472자 · 단어 1472 · html sha256 54c56cb14a6f95bd27f65e916b3331ae0fa85c46b93f35fe5fe4f660918fd035 · 지문 sha256(title+html)[:20] 2f95ae7349e86606576e) · b08_publish.md (md 원고 sha256 9602c79334d74d19ef8ad0ecbaabe81c6bd2478c46467548cce355164c2cf33c)
+- 파일: b08.html (본문 공백 제외 7405자 · 단어 1460 · html sha256 3a9555f40f04dcef86cf0b333f83956bf58932290346302699a9942c8320d1da · 지문 sha256(title+html)[:20] 3cf4571cd267c4545697) · b08_publish.md (md 원고 sha256 c083b0a949223bf5b53300d852f6425dc4c59aabc5f03b72d448298a3a5c9fa3)
 
 [제목] (59자)
 Korean Hair-Loss Shampoo: Functional Cosmetic, Not Medicine
@@ -40,6 +40,7 @@ A shampoo with a reviewed or reported hair-loss relief claim in Korea is a funct
 - 라벨 3줄: ① '기능성화장품' 또는 식약처 도안 ② 심사·보고 범위의 효능·효과와 용법·용량 ③ '질병의 예방 및 치료를 위한 의약품이 아님'(시행규칙 제2조 제8~11호).
 - 개인 진단·치료 단정 금지. 탈모 치료가 필요하면 병원·약국에서 의사 진료·처방과 약사 조제·복약지도에 따라 의약품을 사용하라는 식약처 안내를 그대로 반영. 기준일 2026-12-30.
 - v2(마야 14:49 1차 검수): 도입·FAQ 문장을 'A shampoo marketed with the reviewed or reported hair-loss symptom-relief claim in Korea is a functional cosmetic'으로 한정(모든 샴푸 일반화 금지). 소비자와 무관한 심사 60일·수수료 수치 삭제. MFDS 공식 기능성화장품 범위 페이지(https://www.mfds.go.kr/wpge/m_639/de050601l001.do) 본문·출처 반영(GET 200).
+- v3(마야 16:17:34 최종 미세수정): 첫 문장을 'A shampoo with a reviewed or reported hair-loss relief claim is a functional cosmetic, not a medicine.'로 직접 한정(모든 marketed 제품처럼 읽히지 않도록). 둘째 문단은 'In Korea, the Ministry of Food and Drug Safety (MFDS) reviews the product, or receives a report on it, before it can be sold as a functional cosmetic, ...'로 이어짐. 그 외 무변경.
 
 [이미지 삽입 완료 — 2장 · 1200x675 JPEG · 우하단 'AI' 배지 2장 · 첫 이미지 하단 영문 훅 2줄]
 - b08-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b08-1.jpg | 121259 bytes | sha256 3f112dbfa3067d4ee89d292982a9425530a9c25442c012000e4f42e92de24cd6 | alt: Woman reading the back label of a shampoo bottle in a bright bathroom | 후킹: Functional cosmetic, / not a medicine
@@ -49,11 +50,12 @@ A shampoo with a reviewed or reported hair-loss relief claim in Korea is a funct
 - HTML 삽입: <img src=… width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/> + 바로 아래 <p>캡션</p> / publish.md는 ![alt](url) + 캡션 문단
 - AI 고지: 하단 고지 1회 유지 + 첫 이미지 캡션 'AI-assisted image; ...' 1회 + 이미지 내 'AI' 배지 2장
 
-[검증 — v2 재검증(2026-12-30 16:1x KST)]
-- tools/blogger_gate.py (게이트용 md 변환, v2 수정 후): 3/3 PASS, 경고 0 — 표 1·Q&A 4·이미지 2·내부링크 2 이상·공식 출처·금칙어 0·상투어 0.
+[검증 — v3 재검증(2026-12-30 16:26 KST)]
+- tools/blogger_gate.py (게이트용 md 변환, v3 수정 후): 3/3 PASS, 경고 0 — 표 1·Q&A 4·이미지 2·내부링크 2 이상·공식 출처·금칙어 0·상투어 0.
 - validate_en.py: 3/3 OK — 제목 50~60자·검색 설명 120~155자·본문 4,500자 이상·첫 문단 90자 이하(공백 제외)·표 1(overflow-x:auto 래핑)·Q&A 4 + FAQPage JSON-LD 일치·이미지 2장(1200x675 JPEG·alt 일치·max-width:100%·box-sizing:border-box)·하단 AI 고지 1회·첫 이미지 캡션 AI 문구 1회·제휴 0·금칙어 0·이모지 0.
-- 지문: sha256(title+html)[:20] 2f95ae7349e86606576e · html sha256 54c56cb14a6f95bd27f65e916b3331ae0fa85c46b93f35fe5fe4f660918fd035 · md sha256 9602c79334d74d19ef8ad0ecbaabe81c6bd2478c46467548cce355164c2cf33c
-- 모바일 360px (Playwright chromium headless, v2 로컬 HTML): scrollWidth 360 = clientWidth 360 → 넘침 0px, 이미지 344x194 렌더 (상세 mobile_360_check_english.json)
-- 링크 전수 HTTP 200: 3편 고유 URL 36개 비-200 0개 (2026-12-30 v2, GET) + 이미지 URL 6개 HTTP 200 (b10-1 교체 후 GitHub Pages 반영 확인)
-- v2 변경(마야 14:49 1차 검수): 08 도입·FAQ 한정·60일/수수료 삭제·MFDS 범위 링크 반영 / 09 미확인 혼잡 문장 삭제 / 10 아스파라긴산 문장 삭제·선택 식사·채식/알레르기/냉장/선지/완숙·b10-1 교체. 01~07·11 무변경.
+- 지문: sha256(title+html)[:20] 3cf4571cd267c4545697 · html sha256 3a9555f40f04dcef86cf0b333f83956bf58932290346302699a9942c8320d1da · md sha256 c083b0a949223bf5b53300d852f6425dc4c59aabc5f03b72d448298a3a5c9fa3
+- 모바일 360px (Playwright chromium headless, v3 로컬 HTML): scrollWidth 360 = clientWidth 360 → 넘침 0px, 이미지 344x194 렌더 (상세 mobile_360_check_english.json)
+- 링크 전수 HTTP 200: 3편 고유 URL 36개 비-200 0개 (2026-12-30 v2, GET) + 이미지 URL 6개 HTTP 200 (v2 확인, v3 이미지 6장 무변경)
+- 이미지 6장 무변경: b08-1·b08-2·b09-1·b09-2·b10-1·b10-2 sha256 images_meta.json과 일치(변경 0).
+- v3 변경(마야 16:17:34 최종 미세수정 3곳): 08 첫 문장 reviewed or reported claim으로 직접 한정 / 09 12/4 코레일 공지 직접 URL 없어 2027 sales dates unconfirmed로 한정 / 10 20 cups 삭제(4 liters만)·해장국 전통 이름·용도이며 알코올 대사·치료 효과 입증 아님 명시. 01~07·11 무변경.
 - Blogger API 예약·발행 미실행 · 큐 미적재 · approval null

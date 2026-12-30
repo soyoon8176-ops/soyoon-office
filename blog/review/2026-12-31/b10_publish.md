@@ -10,7 +10,7 @@ A steaming bowl of kongnamul-gukbap with rice and kimchi (fictional scene). AI-a
 
 ## What counts as haejangguk
 
-Haejangguk is a soup eaten to relieve a hangover. The Encyclopedia of Korean Folk Culture notes that it was eaten in the morning after drinking and that the word refers to rice steeped in soup (bap in guk); the name itself is a modern one. The Korea Herald's food series says the most popular version is meat-based, usually pork backbone or ox neck bone with radish leaves and a sprinkle of perilla seed powder, while other versions use bean sprouts, congealed ox blood (seonji) or dried pollack.
+Haejangguk is a soup traditionally eaten to relieve a hangover. The name and custom describe that traditional use, not a proven treatment: there is no established evidence that the soup speeds alcohol metabolism or cures a hangover. The Encyclopedia of Korean Folk Culture notes that it was eaten in the morning after drinking and that the word refers to rice steeped in soup (bap in guk); the name itself is a modern one. The Korea Herald's food series says the most popular version is meat-based, usually pork backbone or ox neck bone with radish leaves and a sprinkle of perilla seed powder, while other versions use bean sprouts, congealed ox blood (seonji) or dried pollack.
 
 Kongnamul-gukbap, bean sprout and rice soup, is the mild member of the family. VisitKorea calls it a popular breakfast dish with a mild and refreshing taste and says it became popular as a hangover soup; Jeonju in Jeonbuk State is especially known for it.
 
@@ -40,7 +40,7 @@ If you do not have saeujeot, season with salt or a little fish sauce. To make th
 
 ## Beef bone haejangguk: the slow version
 
-The Korean Traditional Knowledge Portal records a seonji haejangguk recipe from a 1943 cookbook. Its amounts: 4 liters (20 cups) of water, 1 kg beef bones, 3 tablespoons doenjang (soybean paste), 1 tablespoon chili paste, 1 tablespoon minced garlic, 150 grams soybean sprouts, 150 grams outer leaves or radish greens (ugeoji), one large green onion, 5 garlic cloves, salt and soup soy sauce. The 1943 recipe also adds 3 cups of coagulated ox blood (seonji). For home cooking, do not use raw blood: use only a commercially prepared, food-grade seonji that is already fully cooked and labeled for sale, or leave it out.
+The Korean Traditional Knowledge Portal records a seonji haejangguk recipe from a 1943 cookbook. Its amounts: 4 liters of water, 1 kg beef bones, 3 tablespoons doenjang (soybean paste), 1 tablespoon chili paste, 1 tablespoon minced garlic, 150 grams soybean sprouts, 150 grams outer leaves or radish greens (ugeoji), one large green onion, 5 garlic cloves, salt and soup soy sauce. The 1943 recipe also adds 3 cups of coagulated ox blood (seonji). For home cooking, do not use raw blood: use only a commercially prepared, food-grade seonji that is already fully cooked and labeled for sale, or leave it out.
 
 1. Soak the beef bones in cold water in the refrigerator to draw out the blood. Put them in a generous amount of water with the garlic and green onion, boil over high heat, then lower the heat once it boils and simmer for at least 6 hours.
 2. When the broth is rich, remove the bones. Dissolve the doenjang in the broth and bring it to a boil.
