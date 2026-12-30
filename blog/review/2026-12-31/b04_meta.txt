@@ -14,27 +14,27 @@ SLUG: 2027-wiheomseong-pyeongga-gwataeryo
 LABELS: 위험성평가,과태료,산업안전보건법
 SEARCH_DESCRIPTION (155자): 2027년 1월 1일부터 상시 50인 이상 사업장은 위험성평가 의무를 어기면 1차 500만 원부터 과태료가 부과돼요. 50인 미만은 2028년 1월 1일까지 유예되고, 1월부터 3월까지는 특별지도기간이 운영돼요. 위반 내용별 과태료 기준과 사업장이 자주 묻는 질문도 정리했어요.
 대표문구(후킹): 위험성평가 과태료 시작 / 50인 이상 먼저
-본문 글자수(공백 제외, HTML 가시 텍스트 기준): 2332자
+본문 글자수(공백 제외, HTML 가시 텍스트 기준): 2405자
 html_file: b04.html
 publish_md: b04_publish.md
-html_sha256: f0910a24e2ffcbe47ea62e25aef266d46f270d6d077c73b2dde99528ba5ac90e
-publish_md_sha256: 291b30db9fec3a216f589a850d36ab4d0186c95e65effd9fd32c212e2971cd97
-fingerprint: 2d093b3aa43ba9b50a7c (sha256(title + html)[:20])
+html_sha256: bde552769863fdef30167f6d2bf06c2b27e69f9f1af6ee2dabc349aa1e42979b
+publish_md_sha256: 99ed33c009ba2743d868e81aaeecd8f8e41d65f34ebb418b303593ffe23e987f
+fingerprint: 19346bfbe9ccc46cbc2b (sha256(title + html)[:20])
 privacy_policy_url: https://work-safety-law-kr.blogspot.com/p/blog-page_01.html
 
-[이미지 슬롯 — 18:00 단계에서 수신·삽입 예정, 현 HTML은 <img> 미포함(깨진 src 0)]
-- slot 1: b04-1.jpg / 1200x675 / url 예정 https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b04-1.jpg
-  alt: 공장 작업장에서 안전관리자와 근로자가 위험성평가 체크리스트를 함께 보는 모습
-  caption: 작업장에서 위험성평가 점검표를 확인하는 장면(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.
-  삽입 위치: 첫 본문 단락 뒤(1), 중간 소제목 사이(2) — 18:00 이미지 단계에서 확정
-- slot 2: b04-2.jpg / 1200x675 / url 예정 https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b04-2.jpg
-  alt: 회의실에서 사업주와 근로자대표가 위험성평가 결과를 공유하며 회의하는 모습
-  caption: 위험성평가 결과를 공유하는 회의 장면(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.
-  삽입 위치: 첫 본문 단락 뒤(1), 중간 소제목 사이(2) — 18:00 이미지 단계에서 확정
-
+[이미지 삽입 완료 — 이미지 단계(2026-12-30) · 2장 · 1200x675 JPEG · 8장 모두 우하단 AI 활용 배지 · 첫 이미지 하단 후킹 2줄 + 좌측 액센트]
+- b04-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b04-1.jpg | 166136 bytes | sha256 81f6b110b9e451f18d89519595933b4b6df06cbaffbd5cbe08317d5819380733 | alt: 공장 작업장에서 안전관리자와 근로자가 위험성평가 체크리스트를 함께 보는 모습 | 후킹: 위험성평가 과태료 시작 / 50인 이상 먼저
+  캡션: '작업장에서 위험성평가 점검표를 확인하는 장면(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.'
+  삽입 위치: 첫 본문 단락 뒤
+- b04-2.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b04-2.jpg | 137949 bytes | sha256 e2384503ff7a458aa5d7fe7ad4c245a8e6197d1a95d7006812df2f316dbd1b93 | alt: 회의실에서 사업주와 근로자대표가 위험성평가 결과를 공유하며 회의하는 모습 | 후킹: 후킹 없음(배지·캡션만)
+  캡션: '위험성평가 결과를 공유하는 회의 장면(가상 장면).'
+  삽입 위치: '사업장이 헷갈리기 쉬운 부분' 소제목 앞(위험성평가 절차·노동자 참여 안내 문단 뒤)
+- HTML 삽입: <img src=… width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/> + 바로 아래 <p>캡션</p> / publish.md는 ![alt](url) + 캡션 문단
+- AI 고지: 하단 고지 1회 유지 + 첫 이미지 캡션 'AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' 1회 + 이미지 내 'AI 활용' 배지 2장
+- 이미지 단계에서 문구·수치·표·출처·링크 무변경(이미지 2장·캡션 삽입만)
 [AdSense·품질 기준]
 - 제휴 링크 0% (affiliate_links: 0)
-- 상단 AI 고지 없음, 하단 1회 캡션만: "AI 활용: 이 글과 이미지는 생성형 AI의 도움을 받아 제작했어요."
+- 상단 AI 고지 없음, 하단 1회 캡션: "AI 활용: 이 글과 이미지는 생성형 AI의 도움을 받아 제작했어요." + 첫 이미지 캡션 'AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' 1회 + 이미지 내 'AI 활용' 배지 2장
 - 어투: 해요체 100% 통일, 이모지 0, 상투어 0, A|B 제목 금지, 금칙어 0
 - 표 1개(overflow-x:auto div 래핑, width:98%), Q&A 3개 + FAQPage JSON-LD, 체크리스트, 관련 페이지 내부링크 3개, 공식 출처 링크(HTTP 200 실측), 개인정보처리방침 링크
 - 본문 고정 px 폭 없음, 테이블 래퍼 overflow-x:auto, max-width:100%
@@ -73,4 +73,12 @@ hashKey: N_89cca97dcc0f71e700347d059ed0cc5f / 호출: s04 / 조건: 2025-12-30~2
 
 [상태]
 status: review_pending / approval: null / publish_blocked: true / queue_loaded: false
-Blogger API 예약·발행 0건 (QA 통과 전 예약 금지). 이미지 생성 0건(18:00 별도 단계).
+Blogger API 예약·발행 0건 (QA 통과 전 예약 금지). 이미지 2장 blog/img/2026-12-31/ 커밋·HTML·publish.md 삽입 완료(2026-12-30).
+
+[검증 — 이미지 단계(2026-12-30)]
+- tools/blogger_gate.py(게이트용 md 변환, 이미지 삽입 후): PASS — 본문 2405자(HTML 가시) · 표·Q3·이미지 2장·내부링크 3·공식 출처·금칙어 0·상투어 0·면책·기준일 PASS, 경고 0.
+- HTML 자체 점검(v2 이미지 단계): 본문 2405자(공백 제외, 이미지 캡션 포함), 표 1개(overflow-x:auto 래핑, 고정 px 폭 0), Q&A 3문항 + FAQPage JSON-LD, 내부링크 3, 금칙어 0, 상투어 0, 합니다체 0, '—'/'·' 0, 이모지 0, 하단 AI 고지 1회, 첫 이미지 캡션 AI 문구 1회, 이미지 2장(1200x675 JPEG · alt 일치 · max-width:100%)
+- 지문: sha256(title+html)[:20] 19346bfbe9ccc46cbc2b · html sha256 bde552769863fdef30167f6d2bf06c2b27e69f9f1af6ee2dabc349aa1e42979b · md sha256 99ed33c009ba2743d868e81aaeecd8f8e41d65f34ebb418b303593ffe23e987f
+- 모바일 360px (Playwright chromium headless, 이미지 삽입 후 로컬 HTML): documentElement scrollWidth 360 = clientWidth 360 → 넘침 0px
+- 이미지 URL 2개 HTTP 200 (curl GET, 2026-12-30, GitHub Pages 반영 후 확인)
+- Blogger API 예약·발행 미실행 · 큐 미적재 · approval null

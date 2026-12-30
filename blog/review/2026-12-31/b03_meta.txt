@@ -14,27 +14,27 @@ SLUG: 2027-1-wol-yuryu-haljeungryo
 LABELS: 유류할증료,2027년1월,항공권
 SEARCH_DESCRIPTION (123자): 2027년 1월 1일부터 31일까지 발권하면 유류할증료가 내려요. 진에어 국내선은 편도 25,300원에서 20,900원, 파라타항공 한국발 국제선 오사카는 34달러에서 23달러가 돼요. 탑승일이 아니라 발권일 기준이에요.
 대표문구(후킹): 유류할증료 인하 / 발권일 기준
-본문 글자수(공백 제외, HTML 가시 텍스트 기준): 2466자
+본문 글자수(공백 제외, HTML 가시 텍스트 기준): 2532자
 html_file: b03.html
 publish_md: b03_publish.md
-html_sha256: bfd728b92aef5d8dd518c16d850a755f55ab08fd18036858c378a7d7e5df471e
-publish_md_sha256: 698002bf216928070657ad8bda0f50eb3c7bded611cc1ca0d59243438d2ae37a
-fingerprint: cc9a499f3267515e0cb8 (sha256(title + html)[:20])
+html_sha256: 50ce841d92cdc14b1108880034d1096e28a421e668d6cdc0326c9f316645d84b
+publish_md_sha256: 8f1d3d62be7ae73bc3ec80cb699012a5d5ccb1723618d539e0451268e48fca80
+fingerprint: a708e29e1d30484921af (sha256(title + html)[:20])
 privacy_policy_url: https://trip-stay-budget-kr.blogspot.com/p/blog-page_01.html
 
-[이미지 슬롯 — 18:00 단계에서 수신·삽입 예정, 현 HTML은 <img> 미포함(깨진 src 0)]
-- slot 1: b03-1.jpg / 1200x675 / url 예정 https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b03-1.jpg
-  alt: 공항 탑승 수속 카운터에서 여권과 항공권을 들고 직원과 이야기하는 여행객
-  caption: 공항 카운터에서 항공권을 확인하는 장면(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.
-  삽입 위치: 첫 본문 단락 뒤(1), 중간 소제목 사이(2) — 18:00 이미지 단계에서 확정
-- slot 2: b03-2.jpg / 1200x675 / url 예정 https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b03-2.jpg
-  alt: 겨울 창가에 앉아 노트북으로 항공권 총액과 유류할증료를 계산하는 모습
-  caption: 항공권 총액을 확인하는 장면(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.
-  삽입 위치: 첫 본문 단락 뒤(1), 중간 소제목 사이(2) — 18:00 이미지 단계에서 확정
-
+[이미지 삽입 완료 — 이미지 단계(2026-12-30) · 2장 · 1200x675 JPEG · 8장 모두 우하단 AI 활용 배지 · 첫 이미지 하단 후킹 2줄 + 좌측 액센트]
+- b03-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b03-1.jpg | 169526 bytes | sha256 083ceffddbe593572969d30cc2dac403f21bf88326ee357a85789df1482ffeea | alt: 공항 탑승 수속 카운터에서 여권과 항공권을 들고 직원과 이야기하는 여행객 | 후킹: 유류할증료 인하 / 발권일 기준
+  캡션: '공항 카운터에서 항공권을 확인하는 장면(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.'
+  삽입 위치: 첫 본문 단락 뒤
+- b03-2.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b03-2.jpg | 178740 bytes | sha256 8fe069b8b76f632427e22833e3189b2ae11a98bab310643a372d70bee254779b | alt: 겨울 창가에 앉아 노트북으로 항공권 총액과 유류할증료를 계산하는 모습 | 후킹: 후킹 없음(배지·캡션만)
+  캡션: '항공권 총액을 확인하는 장면(가상 장면).'
+  삽입 위치: '총액으로 비교할 때 확인할 것' 소제목 앞(12월·1월 발권 차이 비교 문단 뒤)
+- HTML 삽입: <img src=… width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/> + 바로 아래 <p>캡션</p> / publish.md는 ![alt](url) + 캡션 문단
+- AI 고지: 하단 고지 1회 유지 + 첫 이미지 캡션 'AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' 1회 + 이미지 내 'AI 활용' 배지 2장
+- 이미지 단계에서 문구·수치·표·출처·링크 무변경(이미지 2장·캡션 삽입만)
 [AdSense·품질 기준]
 - 제휴 링크 0% (affiliate_links: 0)
-- 상단 AI 고지 없음, 하단 1회 캡션만: "AI 활용: 이 글과 이미지는 생성형 AI의 도움을 받아 제작했어요."
+- 상단 AI 고지 없음, 하단 1회 캡션: "AI 활용: 이 글과 이미지는 생성형 AI의 도움을 받아 제작했어요." + 첫 이미지 캡션 'AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' 1회 + 이미지 내 'AI 활용' 배지 2장
 - 어투: 해요체 100% 통일, 이모지 0, 상투어 0, A|B 제목 금지, 금칙어 0
 - 표 1개(overflow-x:auto div 래핑, width:98%), Q&A 3개 + FAQPage JSON-LD, 체크리스트, 관련 페이지 내부링크 3개, 공식 출처 링크(HTTP 200 실측), 개인정보처리방침 링크
 - 본문 고정 px 폭 없음, 테이블 래퍼 overflow-x:auto, max-width:100%
@@ -73,4 +73,12 @@ hashKey: N_ec17b7e8d078e0989fcdc96572421576 / 호출: s03 / 조건: 2025-12-30~2
 
 [상태]
 status: review_pending / approval: null / publish_blocked: true / queue_loaded: false
-Blogger API 예약·발행 0건 (QA 통과 전 예약 금지). 이미지 생성 0건(18:00 별도 단계).
+Blogger API 예약·발행 0건 (QA 통과 전 예약 금지). 이미지 2장 blog/img/2026-12-31/ 커밋·HTML·publish.md 삽입 완료(2026-12-30).
+
+[검증 — 이미지 단계(2026-12-30)]
+- tools/blogger_gate.py(게이트용 md 변환, 이미지 삽입 후): PASS — 본문 2532자(HTML 가시) · 표·Q3·이미지 2장·내부링크 3·공식 출처·금칙어 0·상투어 0·면책·기준일 PASS, 경고 0.
+- HTML 자체 점검(v2 이미지 단계): 본문 2532자(공백 제외, 이미지 캡션 포함), 표 1개(overflow-x:auto 래핑, 고정 px 폭 0), Q&A 3문항 + FAQPage JSON-LD, 내부링크 3, 금칙어 0, 상투어 0, 합니다체 0, '—'/'·' 0, 이모지 0, 하단 AI 고지 1회, 첫 이미지 캡션 AI 문구 1회, 이미지 2장(1200x675 JPEG · alt 일치 · max-width:100%)
+- 지문: sha256(title+html)[:20] a708e29e1d30484921af · html sha256 50ce841d92cdc14b1108880034d1096e28a421e668d6cdc0326c9f316645d84b · md sha256 8f1d3d62be7ae73bc3ec80cb699012a5d5ccb1723618d539e0451268e48fca80
+- 모바일 360px (Playwright chromium headless, 이미지 삽입 후 로컬 HTML): documentElement scrollWidth 360 = clientWidth 360 → 넘침 0px
+- 이미지 URL 2개 HTTP 200 (curl GET, 2026-12-30, GitHub Pages 반영 후 확인)
+- Blogger API 예약·발행 미실행 · 큐 미적재 · approval null

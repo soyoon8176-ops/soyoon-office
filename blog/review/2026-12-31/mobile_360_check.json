@@ -74,5 +74,133 @@
    }
   ],
   "overflow_px": 0
+ },
+ "01": {
+  "innerWidth": 360,
+  "clientWidth": 360,
+  "scrollWidth": 360,
+  "bodyScrollWidth": 360,
+  "over": [],
+  "tables": [
+   {
+    "tableRight": 345,
+    "wrapRight": 352,
+    "wrapScrollWidth": 344,
+    "wrapClientWidth": 344
+   }
+  ],
+  "imgs": [
+   {
+    "w": 344,
+    "h": 194,
+    "right": 352,
+    "complete": true,
+    "naturalWidth": 1200
+   },
+   {
+    "w": 344,
+    "h": 194,
+    "right": 352,
+    "complete": true,
+    "naturalWidth": 1200
+   }
+  ],
+  "overflow_px": 0
+ },
+ "02": {
+  "innerWidth": 360,
+  "clientWidth": 360,
+  "scrollWidth": 360,
+  "bodyScrollWidth": 360,
+  "over": [],
+  "tables": [
+   {
+    "tableRight": 345,
+    "wrapRight": 352,
+    "wrapScrollWidth": 344,
+    "wrapClientWidth": 344
+   }
+  ],
+  "imgs": [
+   {
+    "w": 344,
+    "h": 194,
+    "right": 352,
+    "complete": true,
+    "naturalWidth": 1200
+   },
+   {
+    "w": 344,
+    "h": 194,
+    "right": 352,
+    "complete": true,
+    "naturalWidth": 1200
+   }
+  ],
+  "overflow_px": 0
+ },
+ "03": {
+  "innerWidth": 360,
+  "clientWidth": 360,
+  "scrollWidth": 360,
+  "bodyScrollWidth": 360,
+  "over": [],
+  "tables": [
+   {
+    "tableRight": 345,
+    "wrapRight": 352,
+    "wrapScrollWidth": 344,
+    "wrapClientWidth": 344
+   }
+  ],
+  "imgs": [
+   {
+    "w": 344,
+    "h": 194,
+    "right": 352,
+    "complete": true,
+    "naturalWidth": 1200
+   },
+   {
+    "w": 344,
+    "h": 194,
+    "right": 352,
+    "complete": true,
+    "naturalWidth": 1200
+   }
+  ],
+  "overflow_px": 0
+ },
+ "04": {
+  "innerWidth": 360,
+  "clientWidth": 360,
+  "scrollWidth": 360,
+  "bodyScrollWidth": 360,
+  "over": [],
+  "tables": [
+   {
+    "tableRight": 345,
+    "wrapRight": 352,
+    "wrapScrollWidth": 344,
+    "wrapClientWidth": 344
+   }
+  ],
+  "imgs": [
+   {
+    "w": 344,
+    "h": 194,
+    "right": 352,
+    "complete": true,
+    "naturalWidth": 1200
+   },
+   {
+    "w": 344,
+    "h": 194,
+    "right": 352,
+    "complete": true,
+    "naturalWidth": 1200
+   }
+  ],
+  "overflow_px": 0
  }
 }

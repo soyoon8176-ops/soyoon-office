@@ -14,27 +14,27 @@ SLUG: 2027-alteulpon-jeonpa-sayongryo
 LABELS: 알뜰폰,전파사용료,통신비
 SEARCH_DESCRIPTION (125자): 2027년 1월 1일부터 중소기업과 중견기업 알뜰폰 사업자의 전파사용료 감면율이 50%에서 90%로 올라요. 다만 사업자 비용을 줄여 주는 제도라서 내 요금이 자동으로 내려가는 것은 아니에요. 감면 기한과 대상도 정리했어요.
 대표문구(후킹): 전파사용료 감면 90% / 내 요금은 별도
-본문 글자수(공백 제외, HTML 가시 텍스트 기준): 2343자
+본문 글자수(공백 제외, HTML 가시 텍스트 기준): 2405자
 html_file: b02.html
 publish_md: b02_publish.md
-html_sha256: 45625e141ce4a3d9a04aecd17d877e05f9daf66d5ddb27cc4209c8616619cfbe
-publish_md_sha256: 6b026bbdba0c7e4df654dd548a534dfbd1689ade74cdc4c8520535664051c49d
-fingerprint: ac335fe30f8fcf3015d2 (sha256(title + html)[:20])
+html_sha256: e62df89120c45edab5b463414070f6f3461ad1607d10ff40d6054871de2796d1
+publish_md_sha256: fe871c79e4e4c237370881ba64c27bc07f2ae3585dcf0f97d2df5a3b3ae3ad3f
+fingerprint: b6b9ba5d32de03dcdb70 (sha256(title + html)[:20])
 privacy_policy_url: https://smart-living-tech-kr.blogspot.com/p/blog-page.html
 
-[이미지 슬롯 — 18:00 단계에서 수신·삽입 예정, 현 HTML은 <img> 미포함(깨진 src 0)]
-- slot 1: b02-1.jpg / 1200x675 / url 예정 https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b02-1.jpg
-  alt: 겨울 거실 소파에서 스마트폰으로 알뜰폰 요금제를 비교하는 사람
-  caption: 알뜰폰 요금제를 비교하는 장면(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.
-  삽입 위치: 첫 본문 단락 뒤(1), 중간 소제목 사이(2) — 18:00 이미지 단계에서 확정
-- slot 2: b02-2.jpg / 1200x675 / url 예정 https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b02-2.jpg
-  alt: 책상 위 스마트폰과 통신 요금 계산 메모, 계산기를 놓고 요금을 확인하는 모습
-  caption: 통신 요금을 계산해 보는 장면(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.
-  삽입 위치: 첫 본문 단락 뒤(1), 중간 소제목 사이(2) — 18:00 이미지 단계에서 확정
-
+[이미지 삽입 완료 — 이미지 단계(2026-12-30) · 2장 · 1200x675 JPEG · 8장 모두 우하단 AI 활용 배지 · 첫 이미지 하단 후킹 2줄 + 좌측 액센트]
+- b02-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b02-1.jpg | 172276 bytes | sha256 89a76adff83a653a7f4840ce62a5f80967fea5b4b329ca6f0d1193e7d58a82dd | alt: 겨울 거실 소파에서 스마트폰으로 알뜰폰 요금제를 비교하는 사람 | 후킹: 전파사용료 감면 90% / 내 요금은 별도
+  캡션: '알뜰폰 요금제를 비교하는 장면(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.'
+  삽입 위치: 첫 본문 단락 뒤
+- b02-2.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b02-2.jpg | 154139 bytes | sha256 cc10ac39748345e77ac951f079e2343f565d0001948fc7502a2b0176dfac142a | alt: 책상 위 스마트폰과 통신 요금 계산 메모, 계산기를 놓고 요금을 확인하는 모습 | 후킹: 후킹 없음(배지·캡션만)
+  캡션: '통신 요금을 계산해 보는 장면(가상 장면).'
+  삽입 위치: '내 통신 요금은 바로 내려가나요' 소제목 아래 요금제 비교 안내 문단 뒤
+- HTML 삽입: <img src=… width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/> + 바로 아래 <p>캡션</p> / publish.md는 ![alt](url) + 캡션 문단
+- AI 고지: 하단 고지 1회 유지 + 첫 이미지 캡션 'AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' 1회 + 이미지 내 'AI 활용' 배지 2장
+- 이미지 단계에서 문구·수치·표·출처·링크 무변경(이미지 2장·캡션 삽입만)
 [AdSense·품질 기준]
 - 제휴 링크 0% (affiliate_links: 0)
-- 상단 AI 고지 없음, 하단 1회 캡션만: "AI 활용: 이 글과 이미지는 생성형 AI의 도움을 받아 제작했어요."
+- 상단 AI 고지 없음, 하단 1회 캡션: "AI 활용: 이 글과 이미지는 생성형 AI의 도움을 받아 제작했어요." + 첫 이미지 캡션 'AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' 1회 + 이미지 내 'AI 활용' 배지 2장
 - 어투: 해요체 100% 통일, 이모지 0, 상투어 0, A|B 제목 금지, 금칙어 0
 - 표 1개(overflow-x:auto div 래핑, width:98%), Q&A 3개 + FAQPage JSON-LD, 체크리스트, 관련 페이지 내부링크 3개, 공식 출처 링크(HTTP 200 실측), 개인정보처리방침 링크
 - 본문 고정 px 폭 없음, 테이블 래퍼 overflow-x:auto, max-width:100%
@@ -72,4 +72,12 @@ hashKey: N_52860d2d4622beb48f2f41c905862278 / 호출: s02 / 조건: 2025-12-30~2
 
 [상태]
 status: review_pending / approval: null / publish_blocked: true / queue_loaded: false
-Blogger API 예약·발행 0건 (QA 통과 전 예약 금지). 이미지 생성 0건(18:00 별도 단계).
+Blogger API 예약·발행 0건 (QA 통과 전 예약 금지). 이미지 2장 blog/img/2026-12-31/ 커밋·HTML·publish.md 삽입 완료(2026-12-30).
+
+[검증 — 이미지 단계(2026-12-30)]
+- tools/blogger_gate.py(게이트용 md 변환, 이미지 삽입 후): PASS — 본문 2405자(HTML 가시) · 표·Q3·이미지 2장·내부링크 3·공식 출처·금칙어 0·상투어 0·면책·기준일 PASS, 경고 0.
+- HTML 자체 점검(v2 이미지 단계): 본문 2405자(공백 제외, 이미지 캡션 포함), 표 1개(overflow-x:auto 래핑, 고정 px 폭 0), Q&A 3문항 + FAQPage JSON-LD, 내부링크 3, 금칙어 0, 상투어 0, 합니다체 0, '—'/'·' 0, 이모지 0, 하단 AI 고지 1회, 첫 이미지 캡션 AI 문구 1회, 이미지 2장(1200x675 JPEG · alt 일치 · max-width:100%)
+- 지문: sha256(title+html)[:20] b6b9ba5d32de03dcdb70 · html sha256 e62df89120c45edab5b463414070f6f3461ad1607d10ff40d6054871de2796d1 · md sha256 fe871c79e4e4c237370881ba64c27bc07f2ae3585dcf0f97d2df5a3b3ae3ad3f
+- 모바일 360px (Playwright chromium headless, 이미지 삽입 후 로컬 HTML): documentElement scrollWidth 360 = clientWidth 360 → 넘침 0px
+- 이미지 URL 2개 HTTP 200 (curl GET, 2026-12-30, GitHub Pages 반영 후 확인)
+- Blogger API 예약·발행 미실행 · 큐 미적재 · approval null
