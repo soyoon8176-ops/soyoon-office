@@ -1,0 +1,56 @@
+■ 2026-12-31(목) 홀수일 Blogger 영문 배치 C · blogger_08 (K-Beauty & Korean Hair)
+- 계정: rlatkfk6@gmail.com · blog_id 2321119432325648181 · K-Beauty & Korean Hair (k-beauty-korean-hair.blogspot.com)
+- 슬롯(안): 12/31 11:45 KST · publish_at 2026-12-31T11:45:00+09:00
+- 상태: review_pending · approval: null · 큐 미적재 · Blogger API 예약/발행 0 · 제휴 링크 0 · 제휴/광고 도메인 0
+- 파일: b08.html (본문 공백 제외 7198자 · 단어 1432 · html sha256 df5a3d4165d666e8009a32676d9ddf3e7f4fa59af106dbb4f8fa5dbf76e75f7e · 지문 sha256(title+html)[:20] cc4bd49ff4a8562587ab) · b08_publish.md (md 원고 sha256 ab1685f02a99b383d4ccba4ccaa1490c95506871f9a71a4769a01df320dc120b)
+
+[제목] (59자)
+Korean Hair-Loss Shampoo: Functional Cosmetic, Not Medicine
+
+[검색 설명 search_description] (153자, 기준 120~155자)
+Korean hair-loss shampoo is a functional cosmetic, not a medicine. See what the label may claim, three lines to check on the bottle and how to verify it.
+
+[라벨 labels] Korean Hair Care,Hair Loss Shampoo,Functional Cosmetics
+[슬러그 slug] korean-hair-loss-shampoo-functional-cosmetic
+[개인정보처리방침] https://k-beauty-korean-hair.blogspot.com/p/privacy-policy.html
+
+[대표 문구 — 첫 이미지 하단 영문 훅 2줄 + 우하단 'AI' 배지]
+- 적용: Functional cosmetic, / not a medicine
+- 대안: Hair-loss shampoo, / not a medicine
+
+[수요 근거 — Google Trends 429 대체]
+- 검색량 미확인(Trends 429 대체 — 공식 업데이트/가이드 기반). 2026-12-30 12:16 KST Google Trends API 1회 조회 HTTP 429 확인 — 브리프 규칙에 따라 재시도 0회. Google Trends 실측 수치 없음(절대 검색량 수치 생성 0).
+- 대체 근거: 영문 공식 기관·개발자·가이드 자료 HTTP 200 실측(아래 출처 목록, 2026-12-30 GET 확인) + 최근 7일(2026-12-24~12-30) 공개분 중복 0건.
+- 검색형/추천형/지속형: Trends 429 미확인으로 실측 판정 없음(추정값 없음). 공식 업데이트/가이드 기반 상시·시즌 주제로 제작.
+- 최근 7일 공개분: 12/25 Korean Toner Pads: How to Use Them and Who Should Skip · 12/27 Korean Double Cleansing: Oil Cleanser First, Then Water-Based · 12/29 미발행
+- 중복 대조: 최근 7일(2026-12-24~12-30) 공개분 2편과 제목 중복 0건(12/30 14:3x KST 공개 RSS 200 재확인). 전체 이력(12/9~12/29) 키워드 대조에서 hair loss·탈모 샴푸 제목 0건(사전 확정표 기준). 같은 사이트 12/13 Korean Winter Scalp Care and Hair Shedding은 7일 창 밖이며 기능성화장품 표시·광고 규제(라벨 해석) 각도로 분리.
+
+[공식 출처와 조건 — 2026-12-30 KST HTTP 실측(GET)]
+- 식약처(MFDS) English: Functional Cosmetics — 기능성화장품 정의, Hair 'Products aiding in alleviating hair loss symptoms (products that increase hair volume by physical means are excluded)', Cosmetics Act 제4조 심사·보고, 심사 60일·전자 189,000원/우편 210,000원, 보고 무료·보통 당일 처리 | https://www.mfds.go.kr/eng/wpge/m_24/de011008l001.do | GET 200
+- 식약처 보도자료(대한민국 정책브리핑 전재, 2025-12-22): 탈모치료 효과 표방한 의료기기·화장품 등 온라인 부당광고 376건 적발 — 의료기기 259건(불법 해외구매대행 226건, 80%), 화장품 77건(100% 의약품 오인 우려: 탈모약·탈모방지·탈모예방·발모제·모발성장촉진 등), 의약외품 40건. 기능성화장품 조회 경로: 의약품안전나라 > 의약품등 정보 > 의약품 및 화장품 품목정보 > 기능성화장품 제품 정보(심사 또는 보고). 의료기기안심책방 emedi.mfds.go.kr | https://www.korea.kr/briefing/pressReleaseView.do?newsId=156736091 | GET 200 (첨부 PDF 6쪽 본문 확인)
+- 식약처 보도자료(정책브리핑, 2024-03-18): 이것만 먹으면 탈모치료? 온라인 허위 광고 주의 — 기능성화장품도 탈모 증상을 완화할 뿐 '치료' 효과·양모·발모·육모는 검증된 바 없음, 탈모 치료가 필요하면 병원·약국 방문, 기능성화장품 정보는 의약품안전나라 확인 | https://www.korea.kr/news/healthView.do?newsId=148927128 | GET 200
+- 법제처 국가법령정보센터 중앙부처 1차 해석(식약처, 2024-12-12): 기능성화장품은 심사·보고한 효능·효과와 용법·용량을 표시하고, 화장품법 시행규칙 제2조 제8호~제11호 기능성화장품은 '질병의 예방 및 치료를 위한 의약품이 아님' 문구를 기재·표시해야 함(탈모 증상 완화는 제8호) | https://www.law.go.kr/LSW/cgmExpcInfoP.do?cgmExpcDatSeq=455980&mode=2&ofiClsCd=350123 | GET 200
+- 식약처 '화장품 표시·광고 관리 지침'(안내서-0086-08, 2026-11-30): 모발 관련 금지표현 — 발모·육모·양모, 탈모치료, 탈모방지, 모발 성장 촉진·억제, 모발 두께 증가, 속눈썹·눈썹 자람(심사·보고 효능효과 표현은 제외) | https://www.mfds.go.kr/law/jfile/download.do?brdId=data0011&brdSeq=16018&fileSeq=1&subDir= | GET 200
+- 의약품안전나라(Drug Safety Nara): 기능성화장품 제품 정보(심사 또는 보고) 조회 | https://nedrug.mfds.go.kr | GET 200
+
+[조건·표현 주의 — 작성자 전달]
+- 한국에서 탈모 샴푸는 기능성화장품(의약품 아님). 표시·광고 가능 효능은 '탈모 증상 완화에 도움'이며 치료·예방·양모·발모·육모·모발 두께 증가·성장 촉진 표현은 금지(심사·보고 효능효과 표현 제외).
+- 코팅 등 물리적으로 모발을 굵게 보이게 하는 제품은 기능성화장품 '탈모 증상 완화' 범주에서 제외(MFDS English 목록).
+- 라벨 3줄: ① '기능성화장품' 또는 식약처 도안 ② 심사·보고 범위의 효능·효과와 용법·용량 ③ '질병의 예방 및 치료를 위한 의약품이 아님'(시행규칙 제2조 제8~11호).
+- 개인 진단·치료 단정 금지. 탈모 치료가 필요하면 병원·약국에서 의사 진료·처방과 약사 조제·복약지도에 따라 의약품을 사용하라는 식약처 안내를 그대로 반영. 기준일 2026-12-30.
+
+[이미지 삽입 완료 — 2장 · 1200x675 JPEG · 우하단 'AI' 배지 2장 · 첫 이미지 하단 영문 훅 2줄]
+- b08-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b08-1.jpg | 121259 bytes | sha256 3f112dbfa3067d4ee89d292982a9425530a9c25442c012000e4f42e92de24cd6 | alt: Woman reading the back label of a shampoo bottle in a bright bathroom | 후킹: Functional cosmetic, / not a medicine
+  캡션: 'Reading a shampoo label in a bright bathroom (fictional scene). AI-assisted image; not a real brand or product.'
+- b08-2.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b08-2.jpg | 124426 bytes | sha256 8be4eef7b6fc039155a9763c49bf9ba7daa7a00fe07095c1d215f7d490b9a8d3 | alt: Shampoo bottles on a bathroom shelf next to a smartphone showing a simple list | 후킹: 없음(배지·캡션만)
+  캡션: 'Shampoo bottles on a bathroom shelf next to a phone and notebook (fictional scene).'
+- HTML 삽입: <img src=… width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/> + 바로 아래 <p>캡션</p> / publish.md는 ![alt](url) + 캡션 문단
+- AI 고지: 하단 고지 1회 유지 + 첫 이미지 캡션 'AI-assisted image; ...' 1회 + 이미지 내 'AI' 배지 2장
+
+[검증]
+- tools/blogger_gate.py (게이트용 md 변환, 이미지 삽입 후): PASS — 표 1·Q&A 4·이미지 2·내부링크 2 이상·공식 출처·금칙어 0·상투어 0·경고 0.
+- validate_en.py: OK — 제목 50~60자·검색 설명 120~155자·본문 4,500자 이상·첫 문단 90자 이하(공백 제외)·표 1(overflow-x:auto 래핑)·Q&A 4 + FAQPage JSON-LD 일치·이미지 2장(1200x675 JPEG·alt 일치·max-width:100%·box-sizing:border-box)·하단 AI 고지 1회·첫 이미지 캡션 AI 문구 1회·제휴 0·금칙어 0·이모지 0.
+- 지문: sha256(title+html)[:20] cc4bd49ff4a8562587ab · html sha256 df5a3d4165d666e8009a32676d9ddf3e7f4fa59af106dbb4f8fa5dbf76e75f7e · md sha256 ab1685f02a99b383d4ccba4ccaa1490c95506871f9a71a4769a01df320dc120b
+- 모바일 360px (Playwright chromium headless, 이미지 삽입 후 로컬 HTML): scrollWidth 360 = clientWidth 360 → 넘침 0px, 이미지 344x194 렌더 (상세 mobile_360_check_english.json)
+- 링크 전수 HTTP 200: 3편 고유 URL 34개 비-200 0개 (2026-12-30) + 이미지 URL 6개 HTTP 200 (GitHub Pages 반영 후 확인)
+- Blogger API 예약·발행 미실행 · 큐 미적재 · approval null
