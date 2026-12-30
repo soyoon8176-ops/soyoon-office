@@ -16,7 +16,7 @@ The 2027 calendar has 72 public holidays in total and ten stretches of three day
 
 | Date in 2027 | Day | What it is | What to plan around |
 |---|---|---|---|
-| February 5 | Friday | Day before the holiday period | KORAIL's Seollal sale covers trains on this day too. |
+| February 5 | Friday | Day before the holiday period | Not an official holiday; check official KORAIL notices before booking trains. |
 | February 6 | Saturday | Seollal holiday, day before | First day off; many shops shorten hours. |
 | February 7 | Sunday | Seollal | Many businesses and museums close for the day. |
 | February 8 | Monday | Seollal holiday, day after | Still a public holiday. |
@@ -35,13 +35,11 @@ The 2026 VisitKorea Seollal guide says free admission covered Gyeongbokgung, Cha
 
 Cultural events also run during the holiday. The 2026 program included events at Namsangol Hanok Village, national museums across the country, Busan Museum and Taejongdae Park. The VisitKorea guide was last updated in February 2026, so its dates describe the 2026 holiday. The 2027 schedule and holiday hours have not been published in full; use the 2026 guide as a pattern and confirm the 2027 notices closer to February.
 
-## Seollal 2027 train tickets: what is confirmed
+## Seollal 2027 train tickets: what to check
 
-KORAIL's notice dated December 4, 2026 says that all trains running from Friday, February 5 to Tuesday, February 9, 2027 will be sold in a separate Seollal sale in January 2027. The notice is posted on the KORAIL ticket booking page (korail.com) and in the KORAIL+ app, with no direct link to the notice. As of December 30, 2026, the 2027 sales dates are unconfirmed: KORAIL had not announced the exact booking date, times, route schedule or payment deadline. Watch the KORAIL website (korail.com) and the KORAIL+ app in early January.
+The 2027 special-sale dates have not been independently verified; check official KORAIL notices on the KORAIL website (korail.com) and in the KORAIL+ app. As of December 30, 2026, no 2027 Seollal sale period, booking date, booking time or payment deadline has been confirmed, so treat any date you see quoted elsewhere as unconfirmed until an official notice appears.
 
-The 2026 Seollal sale shows how the process usually runs. KORAIL sold tickets for trains running February 13 to 18, 2026 over five days: priority booking for passengers aged 65 or over, registered disabled people and national merit recipients on January 15 and 16, from 9 a.m. to 3 p.m., then general booking for everyone on January 19 to 21, from 7 a.m. to 1 p.m. Booking was online, through the KORAIL holiday page and the app, and rail members only. Tickets had to be paid by a set deadline; unpaid bookings were cancelled and offered to the waiting list. VisitKorea's tip is to book intercity trains and buses in advance and to keep a backup plan, because seats sell out fast around Seollal.
-
-The special sale covers trains on February 5 to 9. Other dates follow KORAIL's normal booking schedule.
+The 2026 Seollal sale shows how the process ran last year. KORAIL sold tickets for trains running February 13 to 18, 2026 over five days: priority booking for passengers aged 65 or over, registered disabled people and national merit recipients on January 15 and 16, from 9 a.m. to 3 p.m., then general booking for everyone on January 19 to 21, from 7 a.m. to 1 p.m. Booking was online, through the KORAIL holiday page and the app, and rail members only. Tickets had to be paid by a set deadline; unpaid bookings were cancelled and offered to the waiting list. VisitKorea's tip is to book intercity trains and buses in advance and to keep a backup plan, because seats sell out fast around Seollal.
 
 ![Travelers with suitcases waiting beside a high-speed train at a Korean station platform](https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b09-2.jpg)
 
@@ -55,7 +53,7 @@ For travel questions in English, VisitKorea runs the 1330 Korea Travel Helpline 
 
 ## Checklist
 
-- [ ] Booked train or bus tickets as soon as the January 2027 sale is announced.
+- [ ] Checked official KORAIL notices for the 2027 Seollal train sale before booking.
 - [ ] Confirmed palace, museum and restaurant hours for February 6 to 9.
 - [ ] Planned around the Seollal Day closures on February 7.
 - [ ] Checked whether the day after the holiday is a closure day for palaces.
@@ -72,7 +70,7 @@ In 2026, the four grand palaces, Jongmyo Shrine and the 40 royal tombs of the Jo
 
 ### Q. When do Seollal 2027 train tickets go on sale?
 
-KORAIL says Seollal tickets for trains running February 5 to 9, 2027 will be sold separately in January 2027. The 2027 sales dates are unconfirmed: the exact dates and times had not been announced as of December 30, 2026. In 2026, priority booking was January 15 to 16 and general booking January 19 to 21. Watch the KORAIL website and the KORAIL+ app.
+The 2027 special-sale dates have not been independently verified; check official KORAIL notices on the KORAIL website (korail.com) and in the KORAIL+ app. In 2026, KORAIL sold Seollal tickets for trains running February 13 to 18: priority booking was January 15 to 16 and general booking January 19 to 21.
 
 ### Q. What is closed on Seollal Day?
 
@@ -90,7 +88,7 @@ Government offices and banks close for the official holiday. Many department sto
 - [VisitKorea: 2026 Seollal Holiday Travel Guide](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1567033)
 - [VisitKorea: Three Major Traditional Korean Holidays: Seollal, Dano, and Chuseok](https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=1566965)
 - [Korea Aerospace Administration: 2027 Monthly Calendar (June 29, 2026, via Korea Policy Briefing)](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156768474)
-- [KORAIL: ticket booking homepage (2027 Seollal notice posted Dec 4, 2026; no direct link)](https://www.korail.com)
+- [KORAIL: ticket booking homepage](https://www.korail.com)
 - [KORAIL: 2026 Seollal train ticket booking (Jan 7, 2026)](https://info.korail.com/info/selectBbsNttView.do?bbsNo=199&key=911&nttNo=26019)
 
 Privacy Policy: [Privacy Policy](https://korea-travel-local-tips.blogspot.com/p/privacy-policy.html)
@@ -102,4 +100,4 @@ Last updated: 2026-12-30
 <p style="font-size:12px;color:#777">AI disclosure: This article and its images were prepared with the help of generative AI.</p>
 
 === END ===
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Q. When is Seollal 2027 in Korea?","acceptedAnswer":{"@type":"Answer","text":"Seollal falls on Sunday, February 7, 2027. The Seollal holiday covers February 6 to 8, and because Seollal is on a Sunday, Tuesday, February 9 is a substitute holiday. For a five-day workweek, that makes a four-day break from February 6 to 9."}},{"@type":"Question","name":"Q. Are palaces and museums open during Seollal?","acceptedAnswer":{"@type":"Answer","text":"In 2026, the four grand palaces, Jongmyo Shrine and the 40 royal tombs of the Joseon dynasty offered free admission during the Seollal holiday, while major national museums closed on Seollal Day and opened on the other holiday days. The palaces and tombs were closed the day after the holiday period. Check the 2027 notices for exact hours."}},{"@type":"Question","name":"Q. When do Seollal 2027 train tickets go on sale?","acceptedAnswer":{"@type":"Answer","text":"KORAIL says Seollal tickets for trains running February 5 to 9, 2027 will be sold separately in January 2027. The 2027 sales dates are unconfirmed: the exact dates and times had not been announced as of December 30, 2026. In 2026, priority booking was January 15 to 16 and general booking January 19 to 21. Watch the KORAIL website and the KORAIL+ app."}},{"@type":"Question","name":"Q. What is closed on Seollal Day?","acceptedAnswer":{"@type":"Answer","text":"Government offices and banks close for the official holiday. Many department stores, malls and restaurants close on Seollal Day (February 7 in 2027) or for part of the holiday, while convenience stores and shops near tourist areas often stay open. Check hours the day before."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Q. When is Seollal 2027 in Korea?","acceptedAnswer":{"@type":"Answer","text":"Seollal falls on Sunday, February 7, 2027. The Seollal holiday covers February 6 to 8, and because Seollal is on a Sunday, Tuesday, February 9 is a substitute holiday. For a five-day workweek, that makes a four-day break from February 6 to 9."}},{"@type":"Question","name":"Q. Are palaces and museums open during Seollal?","acceptedAnswer":{"@type":"Answer","text":"In 2026, the four grand palaces, Jongmyo Shrine and the 40 royal tombs of the Joseon dynasty offered free admission during the Seollal holiday, while major national museums closed on Seollal Day and opened on the other holiday days. The palaces and tombs were closed the day after the holiday period. Check the 2027 notices for exact hours."}},{"@type":"Question","name":"Q. When do Seollal 2027 train tickets go on sale?","acceptedAnswer":{"@type":"Answer","text":"The 2027 special-sale dates have not been independently verified; check official KORAIL notices on the KORAIL website (korail.com) and in the KORAIL+ app. In 2026, KORAIL sold Seollal tickets for trains running February 13 to 18: priority booking was January 15 to 16 and general booking January 19 to 21."}},{"@type":"Question","name":"Q. What is closed on Seollal Day?","acceptedAnswer":{"@type":"Answer","text":"Government offices and banks close for the official holiday. Many department stores, malls and restaurants close on Seollal Day (February 7 in 2027) or for part of the holiday, while convenience stores and shops near tourist areas often stay open. Check hours the day before."}}]}</script>
