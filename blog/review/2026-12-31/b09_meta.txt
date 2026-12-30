@@ -2,7 +2,7 @@
 - 계정: rlatkfk6@gmail.com · blog_id 5643111973571669124 · Korea Travel & Local Tips (korea-travel-local-tips.blogspot.com)
 - 슬롯(안): 12/31 12:00 KST · publish_at 2026-12-31T12:00:00+09:00
 - 상태: review_pending · approval: null · 큐 미적재 · Blogger API 예약/발행 0 · 제휴 링크 0 · 제휴/광고 도메인 0
-- 파일: b09.html (본문 공백 제외 6760자 · 단어 1365 · html sha256 521a2f6f7c9036996461dc484342edd90b186f8ed7a8e2d09cc0b46a27d4f38a · 지문 sha256(title+html)[:20] 10469bd3e67ec8059866) · b09_publish.md (md 원고 sha256 8d083c4fe308b1e191f93b67d69e3152e5fd6d91b0e0a898a61cc778166842db)
+- 파일: b09.html (본문 공백 제외 6635자 · 단어 1339 · html sha256 24570403ded56837387e06b806d856a08c1988873b3f9755def5db75bc7f2b4e · 지문 sha256(title+html)[:20] a6f760f9b658a478d735) · b09_publish.md (md 원고 sha256 f65e50a751fc3a2755785d400255579b77cbd7c0d448f8618f4e01b76e602a10)
 
 [제목] (54자)
 Seollal 2027 in Korea: Dates, Closures and Travel Tips
@@ -18,10 +18,10 @@ Seollal 2027 is Sunday, February 7. The holiday runs February 6 to 8, with Febru
 - 적용: Seollal 2027 / Feb 6-9 (4 days)
 - 대안: Seollal 2027 / February 6-9
 
-[수요 근거 — Google Trends 429 대체]
-- 검색량 미확인(Trends 429 대체 — 공식 업데이트/가이드 기반). 2026-12-30 12:16 KST Google Trends API 1회 조회 HTTP 429 확인 — 브리프 규칙에 따라 재시도 0회. Google Trends 실측 수치 없음(절대 검색량 수치 생성 0).
-- 대체 근거: 영문 공식 기관·개발자·가이드 자료 HTTP 200 실측(아래 출처 목록, 2026-12-30 GET 확인) + 최근 7일(2026-12-24~12-30) 공개분 중복 0건.
-- 검색형/추천형/지속형: Trends 429 미확인으로 실측 판정 없음(추정값 없음). 공식 업데이트/가이드 기반 상시·시즌 주제로 제작.
+[수요 근거 — 검색량 미확인(Trends 429, 공식 자료 업데이트는 수요 실측과 분리)]
+- 검색량 미확인(Trends 429, 공식 자료 업데이트는 수요 실측과 분리). 2026-12-30 12:16 KST Google Trends API 1회 조회 HTTP 429 확인 — 이후 재시도 0회(429 반복 호출 금지). Google Trends 실측 수치 없음(절대 검색량 수치 생성 0). 3편 일간·주간 영어 수요는 여전히 미수집.
+- Search Console 계정별 영문 검색어·유입 자료는 로컬·연결 소스에 없음(연결 소스 github·slack뿐) → 공식 대체 수요 근거 없음. 아래 공식 기관·가이드 자료는 수요 실측이 아닌 주제·조건 근거이며, 공식 자료 업데이트는 수요 실측과 분리.
+- 참고: 영문 공식 기관·개발자·가이드 자료 HTTP 200 실측(2026-12-30 GET 확인) + 최근 7일(2026-12-24~12-30) 공개분 중복 0건(중복 대조는 수요 실측 아님). 검색형/추천형/지속형 실측 판정 없음(추정값 없음).
 - 최근 7일 공개분: 12/25 Incheon Airport to Seoul: AREX, Bus and Taxi Costs Compared · 12/27 Korea e-Arrival Card 2026: Who Needs It and How to Fill It Out · 12/29 미발행
 - 중복 대조: 최근 7일(2026-12-24~12-30) 공개분 2편과 제목 중복 0건(12/30 14:3x KST 공개 RSS 200 재확인). 전체 이력(12/9~12/29)에서 Seollal·설 연휴 제목 0건(사전 확정표 기준).
 
@@ -38,6 +38,7 @@ Seollal 2027 is Sunday, February 7. The holiday runs February 6 to 8, with Febru
 - 2027년 설날 2/7(일), 연휴 2/6~9(2/9 대체공휴일)는 월력요항 기준. 대체공휴일은 설날이 일요일과 겹친 데 따른 것.
 - KORAIL 2027 예매 날짜·시각·노선별 일정·결제기한은 2026-12-30 기준 미발표. 2026년 일정은 패턴 참고로만 표기하고 '2027년 1월 초부터 코레일 공지·KORAIL+ 앱 확인' 안내.
 - 1330 Korea Travel Helpline +82-2-1330(한국어·영어·일본어·중국어·러시아어·베트남어·태국어·인도네시아어). 기준일 2026-12-30.
+- v2(마야 14:49 1차 검수): 확인되지 않은 'Winter crowds are lighter than summer crowds…' 문장 삭제. 행사·휴관은 2026년 사례('in 2026')·2027년 일정 미확정 표기 유지.
 
 [이미지 삽입 완료 — 2장 · 1200x675 JPEG · 우하단 'AI' 배지 2장 · 첫 이미지 하단 영문 훅 2줄]
 - b09-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b09-1.jpg | 211229 bytes | sha256 275a83695bc63032451ed67f2a019a545dc8e111fe56c3506843172534db6358 | alt: Family in hanbok walking through a snowy Korean palace courtyard | 후킹: Seollal 2027 / Feb 6-9 (4 days)
@@ -47,10 +48,11 @@ Seollal 2027 is Sunday, February 7. The holiday runs February 6 to 8, with Febru
 - HTML 삽입: <img src=… width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/> + 바로 아래 <p>캡션</p> / publish.md는 ![alt](url) + 캡션 문단
 - AI 고지: 하단 고지 1회 유지 + 첫 이미지 캡션 'AI-assisted image; ...' 1회 + 이미지 내 'AI' 배지 2장
 
-[검증]
-- tools/blogger_gate.py (게이트용 md 변환, 이미지 삽입 후): PASS — 표 1·Q&A 4·이미지 2·내부링크 2 이상·공식 출처·금칙어 0·상투어 0·경고 0.
-- validate_en.py: OK — 제목 50~60자·검색 설명 120~155자·본문 4,500자 이상·첫 문단 90자 이하(공백 제외)·표 1(overflow-x:auto 래핑)·Q&A 4 + FAQPage JSON-LD 일치·이미지 2장(1200x675 JPEG·alt 일치·max-width:100%·box-sizing:border-box)·하단 AI 고지 1회·첫 이미지 캡션 AI 문구 1회·제휴 0·금칙어 0·이모지 0.
-- 지문: sha256(title+html)[:20] 10469bd3e67ec8059866 · html sha256 521a2f6f7c9036996461dc484342edd90b186f8ed7a8e2d09cc0b46a27d4f38a · md sha256 8d083c4fe308b1e191f93b67d69e3152e5fd6d91b0e0a898a61cc778166842db
-- 모바일 360px (Playwright chromium headless, 이미지 삽입 후 로컬 HTML): scrollWidth 360 = clientWidth 360 → 넘침 0px, 이미지 344x194 렌더 (상세 mobile_360_check_english.json)
-- 링크 전수 HTTP 200: 3편 고유 URL 34개 비-200 0개 (2026-12-30) + 이미지 URL 6개 HTTP 200 (GitHub Pages 반영 후 확인)
+[검증 — v2 재검증(2026-12-30 16:1x KST)]
+- tools/blogger_gate.py (게이트용 md 변환, v2 수정 후): 3/3 PASS, 경고 0 — 표 1·Q&A 4·이미지 2·내부링크 2 이상·공식 출처·금칙어 0·상투어 0.
+- validate_en.py: 3/3 OK — 제목 50~60자·검색 설명 120~155자·본문 4,500자 이상·첫 문단 90자 이하(공백 제외)·표 1(overflow-x:auto 래핑)·Q&A 4 + FAQPage JSON-LD 일치·이미지 2장(1200x675 JPEG·alt 일치·max-width:100%·box-sizing:border-box)·하단 AI 고지 1회·첫 이미지 캡션 AI 문구 1회·제휴 0·금칙어 0·이모지 0.
+- 지문: sha256(title+html)[:20] a6f760f9b658a478d735 · html sha256 24570403ded56837387e06b806d856a08c1988873b3f9755def5db75bc7f2b4e · md sha256 f65e50a751fc3a2755785d400255579b77cbd7c0d448f8618f4e01b76e602a10
+- 모바일 360px (Playwright chromium headless, v2 로컬 HTML): scrollWidth 360 = clientWidth 360 → 넘침 0px, 이미지 344x194 렌더 (상세 mobile_360_check_english.json)
+- 링크 전수 HTTP 200: 3편 고유 URL 36개 비-200 0개 (2026-12-30 v2, GET) + 이미지 URL 6개 HTTP 200 (b10-1 교체 후 GitHub Pages 반영 확인)
+- v2 변경(마야 14:49 1차 검수): 08 도입·FAQ 한정·60일/수수료 삭제·MFDS 범위 링크 반영 / 09 미확인 혼잡 문장 삭제 / 10 아스파라긴산 문장 삭제·선택 식사·채식/알레르기/냉장/선지/완숙·b10-1 교체. 01~07·11 무변경.
 - Blogger API 예약·발행 미실행 · 큐 미적재 · approval null

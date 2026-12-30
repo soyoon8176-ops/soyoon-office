@@ -1,8 +1,8 @@
 # Korean Hair-Loss Shampoo: Functional Cosmetic, Not Medicine
 
-A Korean hair-loss shampoo is a functional cosmetic, not a medicine.
+A shampoo marketed for hair-loss relief in Korea is a functional cosmetic, not a medicine.
 
-Its allowed claim is limited: it helps relieve hair loss symptoms. In Korea, the Ministry of Food and Drug Safety (MFDS) reviews a hair-loss relief shampoo, or receives a report on it, before it can be sold as a functional cosmetic, and the product may use only the efficacy wording that was reviewed or reported. That rule also explains the lines you can check on the package before you buy.
+More exactly, it is a shampoo marketed with the reviewed or reported hair-loss symptom-relief claim in Korea: the Ministry of Food and Drug Safety (MFDS) reviews it, or receives a report on it, before it can be sold as a functional cosmetic, and the product may use only the efficacy wording that was reviewed or reported. Its allowed claim is limited: it helps relieve hair loss symptoms. That rule also explains the lines you can check on the package before you buy.
 
 ![Woman reading the back label of a shampoo bottle in a bright bathroom](https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b08-1.jpg)
 
@@ -12,13 +12,15 @@ Reading a shampoo label in a bright bathroom (fictional scene). AI-assisted imag
 
 Functional cosmetics are cosmetics with functions defined in the Cosmetics Act. The MFDS English page lists the categories, from skin whitening and wrinkle improvement to hair dyeing, hair removal and products aiding in alleviating hair loss symptoms. A note on the same list leaves out products that increase hair volume by physical means, such as coating the hair.
 
-A responsible seller that wants to manufacture or import a functional cosmetic must have the product evaluated by the MFDS or submit a report on its safety and effectiveness under Article 4 of the Cosmetics Act. The MFDS lists a 60-day review for an evaluation, with a fee of 189,000 won for an electronic application or 210,000 won by mail. A report has no fee and is usually processed the same day. For a shopper the point is simpler: functional means the product went through a Korean review or report route for one specific claim. It does not make the shampoo a drug.
+The MFDS's Korean [functional cosmetics scope page](https://www.mfds.go.kr/wpge/m_639/de050601l001.do) lists the hair-loss entry as helping relieve hair-loss symptoms and adds that products which make hair look thicker by physical means are excluded.
 
-## The one claim a hair-loss shampoo may make
+A responsible seller that wants to manufacture or import a functional cosmetic must have the product evaluated by the MFDS or submit a report on its safety and effectiveness under Article 4 of the Cosmetics Act. For a shopper the point is simpler: functional means the product went through a Korean review or report route for one specific claim. It does not make the shampoo a drug.
+
+## The one claim a hair-loss relief shampoo may make
 
 The reviewed or reported efficacy for this category is that the product helps relieve hair loss symptoms. Korean regulators have repeated what that covers. In a notice dated March 18, 2024, the MFDS said that even a functional cosmetic only relieves hair loss symptoms, and that treatment effects, or claims that hair is grown, regrown or nourished, have not been verified.
 
-That is why a Korean hair-loss shampoo may carry one careful sentence about relieving symptoms, and nothing that sounds like a cure.
+That is why a shampoo reviewed or reported for hair-loss symptom relief may carry one careful sentence about relieving symptoms, and nothing that sounds like a cure.
 
 ## Three lines to check on the label
 
@@ -50,7 +52,7 @@ Shampoo bottles on a bathroom shelf next to a phone and notebook (fictional scen
 
 ## What a shampoo can and cannot do
 
-A hair-loss relief shampoo is a cosmetic. It can help relieve hair loss symptoms as a cosmetic claim while you use it as the label directs; it cannot diagnose the cause of hair loss or replace treatment. The MFDS advises that when hair loss needs treatment, you should visit a hospital or pharmacy and use medicine at the dose and directions set by a doctor's examination and prescription.
+A shampoo reviewed or reported for hair-loss symptom relief is a cosmetic. It can help relieve hair loss symptoms as a cosmetic claim while you use it as the label directs; it cannot diagnose the cause of hair loss or replace treatment. The MFDS advises that when hair loss needs treatment, you should visit a hospital or pharmacy and use medicine at the dose and directions set by a doctor's examination and prescription.
 
 If you notice sudden shedding, patchy bald spots, a red, itchy or painful scalp, or hair loss that keeps getting worse, seeing a doctor is more useful than switching shampoo again. A shampoo that promises to regrow hair is making a claim that Korean rules do not allow for a cosmetic.
 
@@ -64,9 +66,9 @@ If you notice sudden shedding, patchy bald spots, a red, itchy or painful scalp,
 - [ ] I checked whether the product is a coating product that only makes hair look thicker.
 - [ ] If my hair loss is sudden, patchy or getting worse, I plan to see a doctor.
 
-### Q. Is Korean hair-loss shampoo a medicine?
+### Q. Is a shampoo with a hair-loss relief claim a medicine?
 
-No. In Korea it is a functional cosmetic under the Cosmetics Act. Its permitted claim is that it helps relieve hair loss symptoms. A product that claims to treat or prevent hair loss, or to regrow hair, goes beyond the cosmetic rule.
+No. A shampoo marketed with the reviewed or reported hair-loss symptom-relief claim in Korea is a functional cosmetic under the Cosmetics Act. Its permitted claim is that it helps relieve hair loss symptoms. A product that claims to treat or prevent hair loss, or to regrow hair, goes beyond the cosmetic rule.
 
 ### Q. How do I check whether a product is really a functional cosmetic?
 
@@ -88,6 +90,7 @@ It is a required line on hair-loss relief functional cosmetics and three related
 ## Sources
 
 - [MFDS: Functional Cosmetics (English)](https://www.mfds.go.kr/eng/wpge/m_24/de011008l001.do)
+- [MFDS: Functional Cosmetics Scope (Korean)](https://www.mfds.go.kr/wpge/m_639/de050601l001.do)
 - [MFDS via Korea Policy Briefing: 376 cases of online false ads for hair-loss treatment (Dec 22, 2025)](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156736091)
 - [MFDS via Korea Policy Briefing: Online false ads for hair-loss treatments (Mar 18, 2024)](https://www.korea.kr/news/healthView.do?newsId=148927128)
 - [Law Information Center: MFDS answer on functional cosmetic labeling (Dec 12, 2024)](https://www.law.go.kr/LSW/cgmExpcInfoP.do?cgmExpcDatSeq=455980&mode=2&ofiClsCd=350123)
@@ -103,4 +106,4 @@ Last updated: 2026-12-30
 <p style="font-size:12px;color:#777">AI disclosure: This article and its images were prepared with the help of generative AI.</p>
 
 === END ===
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Q. Is Korean hair-loss shampoo a medicine?","acceptedAnswer":{"@type":"Answer","text":"No. In Korea it is a functional cosmetic under the Cosmetics Act. Its permitted claim is that it helps relieve hair loss symptoms. A product that claims to treat or prevent hair loss, or to regrow hair, goes beyond the cosmetic rule."}},{"@type":"Question","name":"Q. How do I check whether a product is really a functional cosmetic?","acceptedAnswer":{"@type":"Answer","text":"Look for the words 기능성화장품 or the MFDS symbol on the package, and for the reviewed or reported efficacy wording. Then check the product name in Drug Safety Nara (nedrug.mfds.go.kr): drug information, then drug and cosmetic product information, then functional cosmetics product information (reviewed or reported)."}},{"@type":"Question","name":"Q. Does a functional cosmetic cure hair loss?","acceptedAnswer":{"@type":"Answer","text":"No. The MFDS says a functional cosmetic only relieves hair loss symptoms; treatment effects and claims of growing, regrowing or nourishing hair have not been verified. The agency advises visiting a hospital or pharmacy when hair loss needs treatment."}},{"@type":"Question","name":"Q. What does the not-a-medicine line mean?","acceptedAnswer":{"@type":"Answer","text":"It is a required line on hair-loss relief functional cosmetics and three related categories under the Enforcement Rule of the Cosmetics Act. It tells the buyer that the product is a cosmetic, not a drug. It is not a promise of results."}}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Q. Is a shampoo with a hair-loss relief claim a medicine?","acceptedAnswer":{"@type":"Answer","text":"No. A shampoo marketed with the reviewed or reported hair-loss symptom-relief claim in Korea is a functional cosmetic under the Cosmetics Act. Its permitted claim is that it helps relieve hair loss symptoms. A product that claims to treat or prevent hair loss, or to regrow hair, goes beyond the cosmetic rule."}},{"@type":"Question","name":"Q. How do I check whether a product is really a functional cosmetic?","acceptedAnswer":{"@type":"Answer","text":"Look for the words 기능성화장품 or the MFDS symbol on the package, and for the reviewed or reported efficacy wording. Then check the product name in Drug Safety Nara (nedrug.mfds.go.kr): drug information, then drug and cosmetic product information, then functional cosmetics product information (reviewed or reported)."}},{"@type":"Question","name":"Q. Does a functional cosmetic cure hair loss?","acceptedAnswer":{"@type":"Answer","text":"No. The MFDS says a functional cosmetic only relieves hair loss symptoms; treatment effects and claims of growing, regrowing or nourishing hair have not been verified. The agency advises visiting a hospital or pharmacy when hair loss needs treatment."}},{"@type":"Question","name":"Q. What does the not-a-medicine line mean?","acceptedAnswer":{"@type":"Answer","text":"It is a required line on hair-loss relief functional cosmetics and three related categories under the Enforcement Rule of the Cosmetics Act. It tells the buyer that the product is a cosmetic, not a drug. It is not a promise of results."}}]}</script>

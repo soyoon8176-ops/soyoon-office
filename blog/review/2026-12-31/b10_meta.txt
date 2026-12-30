@@ -2,7 +2,7 @@
 - 계정: rlatkfk6@gmail.com · blog_id 326519846683757190 · K-Food & Home Cooking (k-food-home-cooking.blogspot.com)
 - 슬롯(안): 12/31 12:15 KST · publish_at 2026-12-31T12:15:00+09:00
 - 상태: review_pending · approval: null · 큐 미적재 · Blogger API 예약/발행 0 · 제휴 링크 0 · 제휴/광고 도메인 0
-- 파일: b10.html (본문 공백 제외 7795자 · 단어 1593 · html sha256 aa54ac90f79862cd73fc431ff23d693d4c0ccf1fb84ebececc6fc329b29b44c1 · 지문 sha256(title+html)[:20] 02bf498d42cf8084d2bc) · b10_publish.md (md 원고 sha256 9a383bb0b6bfb196bfb44ee1b8c3f4f9c15fa2f86a4d38c43a0becc4672578ae)
+- 파일: b10.html (본문 공백 제외 8617자 · 단어 1765 · html sha256 5bfa3bfb2af735fb36bc55bc68571a4bbdd90ca213161afb344cc664b3bd12dc · 지문 sha256(title+html)[:20] b5da6f1aa84d215fe868) · b10_publish.md (md 원고 sha256 eaf5cda7317bf65d37aa85c690622d47ef31a993e247ffe0437a419bb320dc04)
 
 [제목] (59자)
 Haejangguk for New Year's Day: Korean Hangover Soup at Home
@@ -18,16 +18,16 @@ Haejangguk is Korean hangover soup. Make kongnamul-gukbap with bean sprouts in 1
 - 적용: Haejangguk / New Year's Day soup
 - 대안: Haejangguk / for January 1
 
-[수요 근거 — Google Trends 429 대체]
-- 검색량 미확인(Trends 429 대체 — 공식 업데이트/가이드 기반). 2026-12-30 12:16 KST Google Trends API 1회 조회 HTTP 429 확인 — 브리프 규칙에 따라 재시도 0회. Google Trends 실측 수치 없음(절대 검색량 수치 생성 0).
-- 대체 근거: 영문 공식 기관·개발자·가이드 자료 HTTP 200 실측(아래 출처 목록, 2026-12-30 GET 확인) + 최근 7일(2026-12-24~12-30) 공개분 중복 0건.
-- 검색형/추천형/지속형: Trends 429 미확인으로 실측 판정 없음(추정값 없음). 공식 업데이트/가이드 기반 상시·시즌 주제로 제작.
+[수요 근거 — 검색량 미확인(Trends 429, 공식 자료 업데이트는 수요 실측과 분리)]
+- 검색량 미확인(Trends 429, 공식 자료 업데이트는 수요 실측과 분리). 2026-12-30 12:16 KST Google Trends API 1회 조회 HTTP 429 확인 — 이후 재시도 0회(429 반복 호출 금지). Google Trends 실측 수치 없음(절대 검색량 수치 생성 0). 3편 일간·주간 영어 수요는 여전히 미수집.
+- Search Console 계정별 영문 검색어·유입 자료는 로컬·연결 소스에 없음(연결 소스 github·slack뿐) → 공식 대체 수요 근거 없음. 아래 공식 기관·가이드 자료는 수요 실측이 아닌 주제·조건 근거이며, 공식 자료 업데이트는 수요 실측과 분리.
+- 참고: 영문 공식 기관·개발자·가이드 자료 HTTP 200 실측(2026-12-30 GET 확인) + 최근 7일(2026-12-24~12-30) 공개분 중복 0건(중복 대조는 수요 실측 아님). 검색형/추천형/지속형 실측 판정 없음(추정값 없음).
 - 최근 7일 공개분: 12/25 Bibimbap at Home: Gochujang Sauce Ratio and Veggie Prep · 12/27 Kimchi Fried Rice at Home: Old Kimchi Ratio, Spam and Crispy Rice Tips · 12/29 미발행
 - 중복 대조: 최근 7일(2026-12-24~12-30) 공개분 2편과 제목 중복 0건(12/30 14:3x KST 공개 RSS 200 재확인). 전체 이력(12/9~12/29)에서 Haejangguk 제목 0건(사전 확정표 기준). 같은 사이트 12/15 Tteokguk for New Year는 떡국, 12/14 Seolleongtang은 사골국물로 각도 분리(본문 관련 글로 연결).
 
 [공식 출처와 조건 — 2026-12-30 KST HTTP 실측(GET)]
 - VisitKorea: Hangover Soup (해장국 / Haejangguk, 2023-10-19) — sulguk(술+국), beef bone broth·kimchi cabbage·bean sprouts·soybean paste, beef blood·pork backbone 변형, frequently spicy | https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=178218 | GET 200
-- VisitKorea: Bean Sprout and Rice Soup (콩나물국밥 / Kongnamulgukbap, 2023-10-19) — popular breakfast, mild and refreshing, gained popularity as hangover soup, asparaginic acid helps alcohol metabolism, Jeonju known | https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=178212 | GET 200
+- VisitKorea: Bean Sprout and Rice Soup (콩나물국밥 / Kongnamulgukbap, 2023-10-19) — popular breakfast, mild and refreshing, gained popularity as hangover soup, Jeonju known | https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=178212 | GET 200
 - VisitKorea: Kimchi and Bean Sprout Soup(김치 콩나물국) — ripened kimchi·bean sprouts hangover soup | https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=180162 | GET 200
 - The Korea Herald (Korean Food Promotion Institute): Kongnamul-gukbap, bean sprout soup with rice(2026-03-05) — 재료 4컵 밥·180g 콩나물·30g 대파·물 6컵·국간장 2큰술·다진마늘 1큰술·소금, 토핑 새우젓·김·고추·고춧가루·계란 4개; 10분 끓이고 양념 후 3분; 4인분; 옛 방식은 멸치육수·밥 함께 끓임 | https://www.koreaherald.com/article/10687530 | GET 200
 - The Korea Herald: 73. Haejang guk(2024-12-20) — 가장 대중적인 고기 베이스(돼지 등뼈·소 목뼈), 무청·들깨가루, 콩나물·선지·황태 변형 | https://www.koreaherald.com/article/10020438 | GET 200
@@ -37,26 +37,28 @@ Haejangguk is Korean hangover soup. Make kongnamul-gukbap with bean sprouts in 1
 - Korean Traditional Knowledge Portal: Jeonju Kongnamul Gukbap | https://koreantk.com/ktkp2014/food/food-view.view?foodCd=TF10000776 | GET 200
 - WHO: Five keys to safer food (poster, WHO/SDE/PHE/FOS/01.1) — soups and stews to boiling 70°C, room temperature 2시간 이내, refrigerator below 5°C, hot holding above 60°C, reheat thoroughly, keep clean, separate raw and cooked, safe water and raw materials | https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf | GET 200
 - WHO: Food safety fact sheet | https://www.who.int/news-room/fact-sheets/detail/food-safety | GET 200
-- Korea Foundation: Shared Tastes: Goodbye Hangover, Hello Happiness(2019) — 콩나물국밥 새우젓·고춧가루·다진 파, 반숙 계란 | https://www.kf.or.kr/kfNewsletter/mgzinSubViewPage.do?langTy=ENG&mgzinSn=9444&mgzinSubSn=10225 | GET 200
+- FDA: Safe Food Handling — 'Cook eggs until the yolk and white are firm', 'Only use recipes in which eggs are cooked or heated thoroughly', refrigerate perishables within 2 hours, divide leftovers into shallow containers | https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling | GET 200 (web_fetch 본문 확인; 브라우저 UA curl 404·curl 기본 UA 200)
+- Korea Foundation: Shared Tastes: Goodbye Hangover, Hello Happiness(2019) — 콩나물국밥 새우젓·고춧가루·다진 파 | https://www.kf.or.kr/kfNewsletter/mgzinSubViewPage.do?langTy=ENG&mgzinSn=9444&mgzinSubSn=10225 | GET 200
 
 [조건·표현 주의 — 작성자 전달]
 - 직접 조리 후기 조작 금지 — 레시피 수치는 Korean Food Promotion Institute(코리아헤럴드 게재) 콩나물국밥(4인분, 끓임 10분+3분)과 Korean Traditional Knowledge Portal 선지해장국(1943, 소뼈 6시간 이상) 원문 값만 사용. 그 외 조리 시간·팁은 일반 안내(압력솥은 제조사 설명서 준수)로만 표기.
-- 해장·아스파라긴산 효능은 VisitKorea 설명을 'which it says'로 인용했고 의학적 효능 단정 없음. 일반 조리 정보·의학 조언 아님 면책 포함.
-- 알레르기: 새우젓(갑각류)·어간장(생선)·간장/된장(대두·밀)·계란. WHO 안전 수칙 70°C·5°C·60°C·2시간 반영.
-- 선지는 선택 재료로 표기(원문 레시피에 포함). 기준일 2026-12-30. 제휴 링크 0.
+- 아스파라긴산 알코올 대사 문장 삭제(의학적 효과 오인 방지). 해장국은 새해 전통 필수 음식이 아닌 선택 식사로 표현. 일반 조리 정보·의학 조언 아님 면책 포함.
+- 알레르기: 새우젓=갑각류(새우)·액젓=생선으로 분리 표기, 간장/된장(대두·밀), 계란. WHO 안전 수칙 70°C·5°C·60°C·2시간 반영. 달걀 흰자·노른자 단단한 완숙 권장(FDA Safe Food Handling 링크 반영).
+- 선지는 가정용 레시피에서 생혈 사용법 삭제 — 식품용 완전히 익힌 제품만 사용 또는 생략. 생뼈 불리기는 냉장 보관으로 표기. 채식은 달걀만 빼면 되는 것이 아니라 새우젓·액젓·멸치육수까지 제외해야 함으로 수정. v2(마야 14:49 1차 검수) 반영, b10-1은 계란 없는 실물로 교체. 기준일 2026-12-30. 제휴 링크 0.
 
 [이미지 삽입 완료 — 2장 · 1200x675 JPEG · 우하단 'AI' 배지 2장 · 첫 이미지 하단 영문 훅 2줄]
-- b10-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b10-1.jpg | 180831 bytes | sha256 c5613605bde2147f2124d8805e378b3ff22e5e971ef1d79b3b3a0fb1c7794d4e | alt: Steaming bowl of Korean bean sprout and rice soup with egg, rice and kimchi on a wooden table | 후킹: Haejangguk / New Year's Day soup
+- b10-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b10-1.jpg | 168395 bytes | sha256 81cdf0819945c6a6ea5d7040febcf9c70b58775d984fde4037fc4d283488a7af | alt: Steaming bowl of Korean bean sprout and rice soup with scallions, rice and kimchi on a wooden table | 후킹: Haejangguk / New Year's Day soup
   캡션: 'A steaming bowl of kongnamul-gukbap with rice and kimchi (fictional scene). AI-assisted image; not a real restaurant or product.'
 - b10-2.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b10-2.jpg | 169681 bytes | sha256 4c8b41d247ca1a5f3775ce4792b72962aed694a3df76aeba32c70b6e65382e0c | alt: Pot of milky beef bone broth simmering on a stove with radish, cabbage leaves and bean sprouts beside it | 후킹: 없음(배지·캡션만)
   캡션: 'Beef bone broth simmering with radish and bean sprouts on a Korean kitchen stove (fictional scene).'
 - HTML 삽입: <img src=… width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/> + 바로 아래 <p>캡션</p> / publish.md는 ![alt](url) + 캡션 문단
 - AI 고지: 하단 고지 1회 유지 + 첫 이미지 캡션 'AI-assisted image; ...' 1회 + 이미지 내 'AI' 배지 2장
 
-[검증]
-- tools/blogger_gate.py (게이트용 md 변환, 이미지 삽입 후): PASS — 표 1·Q&A 4·이미지 2·내부링크 2 이상·공식 출처·금칙어 0·상투어 0·경고 0.
-- validate_en.py: OK — 제목 50~60자·검색 설명 120~155자·본문 4,500자 이상·첫 문단 90자 이하(공백 제외)·표 1(overflow-x:auto 래핑)·Q&A 4 + FAQPage JSON-LD 일치·이미지 2장(1200x675 JPEG·alt 일치·max-width:100%·box-sizing:border-box)·하단 AI 고지 1회·첫 이미지 캡션 AI 문구 1회·제휴 0·금칙어 0·이모지 0.
-- 지문: sha256(title+html)[:20] 02bf498d42cf8084d2bc · html sha256 aa54ac90f79862cd73fc431ff23d693d4c0ccf1fb84ebececc6fc329b29b44c1 · md sha256 9a383bb0b6bfb196bfb44ee1b8c3f4f9c15fa2f86a4d38c43a0becc4672578ae
-- 모바일 360px (Playwright chromium headless, 이미지 삽입 후 로컬 HTML): scrollWidth 360 = clientWidth 360 → 넘침 0px, 이미지 344x194 렌더 (상세 mobile_360_check_english.json)
-- 링크 전수 HTTP 200: 3편 고유 URL 34개 비-200 0개 (2026-12-30) + 이미지 URL 6개 HTTP 200 (GitHub Pages 반영 후 확인)
+[검증 — v2 재검증(2026-12-30 16:1x KST)]
+- tools/blogger_gate.py (게이트용 md 변환, v2 수정 후): 3/3 PASS, 경고 0 — 표 1·Q&A 4·이미지 2·내부링크 2 이상·공식 출처·금칙어 0·상투어 0.
+- validate_en.py: 3/3 OK — 제목 50~60자·검색 설명 120~155자·본문 4,500자 이상·첫 문단 90자 이하(공백 제외)·표 1(overflow-x:auto 래핑)·Q&A 4 + FAQPage JSON-LD 일치·이미지 2장(1200x675 JPEG·alt 일치·max-width:100%·box-sizing:border-box)·하단 AI 고지 1회·첫 이미지 캡션 AI 문구 1회·제휴 0·금칙어 0·이모지 0.
+- 지문: sha256(title+html)[:20] b5da6f1aa84d215fe868 · html sha256 5bfa3bfb2af735fb36bc55bc68571a4bbdd90ca213161afb344cc664b3bd12dc · md sha256 eaf5cda7317bf65d37aa85c690622d47ef31a993e247ffe0437a419bb320dc04
+- 모바일 360px (Playwright chromium headless, v2 로컬 HTML): scrollWidth 360 = clientWidth 360 → 넘침 0px, 이미지 344x194 렌더 (상세 mobile_360_check_english.json)
+- 링크 전수 HTTP 200: 3편 고유 URL 36개 비-200 0개 (2026-12-30 v2, GET) + 이미지 URL 6개 HTTP 200 (b10-1 교체 후 GitHub Pages 반영 확인)
+- v2 변경(마야 14:49 1차 검수): 08 도입·FAQ 한정·60일/수수료 삭제·MFDS 범위 링크 반영 / 09 미확인 혼잡 문장 삭제 / 10 아스파라긴산 문장 삭제·선택 식사·채식/알레르기/냉장/선지/완숙·b10-1 교체. 01~07·11 무변경.
 - Blogger API 예약·발행 미실행 · 큐 미적재 · approval null

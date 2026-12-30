@@ -31,7 +31,7 @@ Major national museums and galleries, including the National Museum of Korea and
 
 ## Free palaces, royal tombs and Lunar New Year events
 
-The 2026 VisitKorea Seollal guide says free admission covered Gyeongbokgung, Changdeokgung, Deoksugung and Changgyeonggung palaces, Jongmyo Shrine and the 40 royal tombs of the Joseon dynasty. Winter crowds are lighter than summer crowds, which makes the holiday a good time for a quiet hanbok walk or winter photographs on the palace grounds.
+The 2026 VisitKorea Seollal guide says free admission covered Gyeongbokgung, Changdeokgung, Deoksugung and Changgyeonggung palaces, Jongmyo Shrine and the 40 royal tombs of the Joseon dynasty.
 
 Cultural events also run during the holiday. The 2026 program included events at Namsangol Hanok Village, national museums across the country, Busan Museum and Taejongdae Park. The VisitKorea guide was last updated in February 2026, so its dates describe the 2026 holiday. The 2027 schedule and holiday hours have not been published in full; use the 2026 guide as a pattern and confirm the 2027 notices closer to February.
 
