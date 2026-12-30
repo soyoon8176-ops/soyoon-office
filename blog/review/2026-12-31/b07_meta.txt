@@ -2,7 +2,7 @@
 - 계정: rlatkfk6@gmail.com · blog_id 5365110064128477779 · 자동차·차량 관리 (auto-maintenance-notes-kr.blogspot.com)
 - 슬롯(안): 12/31 11:30 KST · publish_at 2026-12-31T11:30:00+09:00
 - 상태: review_pending · approval: null · 큐 미적재 · Blogger API 예약/발행 0 · 제휴 링크 0 · 제휴/광고 도메인 0
-- 파일: b07.html (본문 공백 제외 2695자 · html sha256 3d00e72ef697e2b07a3d4986ae769df355ae32383979fd7a4a1fe5e2d41655d3 · 지문 sha256(title+html)[:20] eb7d6bb769a06e9ccc8e) · b07_publish.md (md 원고 sha256 5dabc435aa785cb5b894a51cea1c52d91ce4ea412b9d2a0bea169cf6a26c0e7b)
+- 파일: b07.html (본문 공백 제외 2790자 · html sha256 c89f884db39a04c5b24a46858b76145eae4286f687bbaba76c41c141dcbc0413 · 지문 sha256(title+html)[:20] 64aa26819b13a10ccfd1) · b07_publish.md (md 원고 sha256 e969caa0b9f5766d194b2245cda12266c104151ef199283fc3e1a919baba74f5)
 
 [제목] (48자)
 2027년 자동차세 연납 1월 16일~2월 1일, 공제율은 관할 고지서와 위택스로 확인
@@ -43,15 +43,20 @@
 - 서울 등록 차량은 서울시 이택스·STAX(지자체 안내·일반 안내 기준), 그 외 위택스
 - 금지: 제목·직답에 '4.58% 확정' 표현, 공제율 단일 확정, '지자체 공고에 따라 4.56~4.58%' 같은 미확인 실측 범위 표기
 - v3(2026-12-30 마야 13:15 지시): 첫 문단 '지자체 공고에 따라 표기 공제율이 4.56~4.58%' 삭제 → '영동군 안내 4.57%'와 '산식 계산 예시(333일 약 4.56%, 334일 약 4.58%)'로만 수정. 검색 설명도 같은 기준으로 정정. 그 외 문장·수치·표·출처 무변경(06·11·01~04 무변경)
+- v4(2026-12-30 마야 13:26 지시 + 이미지 단계): ① FAQ 본문과 JSON-LD 답변의 '지자체 공고마다 표기 공제율이 달라요'를 '영동군은 4.57%로 안내했고 4.56%와 4.58%는 계산 예시예요. 산식 계산 예시는 334일 기준 약 4.58%, 333일 기준 약 4.56%예요 …'로 통일(본문 가운뎃점 금지 규칙에 따라 '4.56%와 4.58%'로 표기) ② 체크리스트의 '지자체 공고마다 공제율 표기가 다를 수 있어' 문구도 같은 기준으로 정정('위택스에서 차량별 개별 세액과 고지서에 표시되는 공제액을 확인했나요') ③ 이미지 2장 삽입(첫 이미지 후킹 2줄 '자동차세 연납 / 1월 16일~2월 1일', 두 이미지 모두 우하단 AI 활용 배지) ④ 그 외 문장·수치·표·출처 무변경.
 
-[이미지 슬롯 — 18:00 단계 · 이번 HTML에는 <img> 미삽입(깨진 src 0)]
-- b07-1.jpg (1200x675, https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b07-1.jpg) 장면: 스마트폰으로 위택스 화면을 보며 자동차세 연납을 확인하는 사람과 주차된 승용차(가상 장면) / alt: 스마트폰으로 자동차세 연납 화면을 확인하는 사람과 주차된 승용차
-- b07-2.jpg (1200x675, https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b07-2.jpg) 장면: 겨울 아침 주차장에서 고지서를 들고 차량 앞에 서 있는 사람(가상 장면) / alt: 겨울 아침 주차장에서 고지서를 들고 차량 앞에 서 있는 사람
-- 첫 이미지 아래 캡션 예: '... (가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' / 두 번째 이미지 아래: '(가상 장면)'
+[이미지 삽입 완료 — v4 · 2장 · 1200x675 JPEG · 우하단 AI 활용 배지 2장 · 첫 이미지 하단 후킹 2줄]
+- b07-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b07-1.jpg | 191942 bytes | sha256 81a9d9c1760dd2fc372b8364f532c2a04e43d5a32ae08cbeb049f95a54b248f3 | alt: 스마트폰으로 자동차세 연납 화면을 확인하는 사람과 주차된 승용차 | 후킹: 자동차세 연납 / 1월 16일~2월 1일
+  캡션: '스마트폰으로 자동차세 연납 화면을 확인하는 사람과 주차된 승용차 모습(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.'
+- b07-2.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b07-2.jpg | 199776 bytes | sha256 36f21f46a367582faaf1dc5aee3f45105801268ead15fefd1f544ee60190726a | alt: 겨울 아침 주차장에서 고지서를 들고 차량 앞에 서 있는 사람 | 후킹 없음(배지·캡션만)
+  캡션: '겨울 아침 주차장에서 고지서를 들고 차량 앞에 서 있는 사람 모습(가상 장면).'
+- HTML 삽입: <img src=… width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/> + 바로 아래 <p>캡션</p> / publish.md는 ![alt](url) + 캡션 문단
+- AI 고지: 하단 고지 1회 유지 + 첫 이미지 캡션 'AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' 1회 + 이미지 내 'AI 활용' 배지 2장
 
 [검증]
-- tools/blogger_gate.py(게이트용 md 변환 기준): 4개 항목 자동검사에서 '이미지 0장' 1항목만 미충족(18:00 이미지 단계 전, 브리프대로 이미지 미삽입) — 그 외 본문 1,800자·표·Q&A 2+·내부링크 2·공식 출처·금칙어 0·상투어 0·면책·기준일 PASS, 경고 0. 이미지 슬롯 2장을 넣은 18:00 시점 시뮬레이션은 PASS(게이트 기준 본문·표·Q4·이미지 2)
-- HTML 자체 점검: 본문 2695자(공백 제외), 제목 48자, 검색 설명 151자, 표 1개(overflow-x:auto 래핑, 고정 px 폭 0), Q&A 4문항 + FAQPage JSON-LD, 내부링크 2, 공식 출처 6건, 금칙어 0, 상투어 0, 합니다체 0, '—'/'·' 0, 이모지 0, 하단 AI 고지 1회
-- 모바일 360px (Playwright chromium headless, 로컬 HTML): documentElement scrollWidth 360 = clientWidth 360 → 넘침 0px, body scrollWidth 360, 표 right 352px, 표 래퍼 scrollWidth 344 = clientWidth 344
-- 링크 전수 HTTP 200 (curl GET, 2026-12-30): validate.py 31개 URL 200 확인
+- tools/blogger_gate.py(게이트용 md 변환, 이미지 삽입 후 v4): PASS — 본문 2790자(게이트 기준 1,800자 이상)·표·Q&A 4·이미지 2장·내부링크 2·공식 출처·금칙어 0·상투어 0·면책·기준일 PASS, 경고 0.
+- HTML 자체 점검(v4): 본문 2790자(공백 제외, 이미지 캡션 포함), 제목 48자, 검색 설명 151자, 표 1개(overflow-x:auto 래핑, 고정 px 폭 0), Q&A 4문항 + FAQPage JSON-LD, 내부링크 2, 공식 출처 6곳(링크 7개, 영동군 안내 본문 인라인과 참고자료 중복), 금칙어 0, 상투어 0, 합니다체 0, '—'/'·' 0, 이모지 0, 하단 AI 고지 1회, 첫 이미지 캡션 AI 문구 1회, 이미지 2장(1200x675 JPEG · alt 일치 · max-width:100%)
+- 지문: sha256(title+html)[:20] 64aa26819b13a10ccfd1 · html sha256 c89f884db39a04c5b24a46858b76145eae4286f687bbaba76c41c141dcbc0413 · md sha256 e969caa0b9f5766d194b2245cda12266c104151ef199283fc3e1a919baba74f5
+- 모바일 360px (Playwright chromium headless, 이미지 삽입 후 로컬 HTML): 4편 모두 documentElement scrollWidth 360 = clientWidth 360 → 넘침 0px
+- 링크 전수 HTTP 200 + 이미지 URL 8개 HTTP 200 (curl GET, 2026-12-30, GitHub Pages 반영 후 확인)
 - Blogger API 예약·발행 미실행 · 큐 미적재 · approval null

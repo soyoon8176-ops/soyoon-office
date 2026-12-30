@@ -2,7 +2,7 @@
 - 계정: rlatkfk6@gmail.com · blog_id 1361011130996029742 · 생활건강·계절 케어 (seasonal-wellness-kr.blogspot.com)
 - 슬롯(안): 12/31 11:00 KST · publish_at 2026-12-31T11:00:00+09:00
 - 상태: review_pending · approval: null · 큐 미적재 · Blogger API 예약/발행 0 · 제휴 링크 0 · 제휴/광고 도메인 0
-- 파일: b05.html (본문 공백 제외 2834자 · html sha256 28ee8bdb0f5a909b31f5214e4b67281fdb9491fe997030f479c8298859f9490b · 지문 sha256(title+html)[:20] 28f0669938365beac81b) · b05_publish.md (md 원고 sha256 d6a21d3ffc1419a302c517ee940f25031d4010de7899603716a7dd2a6f704753)
+- 파일: b05.html (본문 공백 제외 2965자 · html sha256 77e6228f8f560dcd7a3a31f7eb5c62f1925c857632934cd6fd4ce4cd0646e9d5 · 지문 sha256(title+html)[:20] b823e764e9d989ca8526) · b05_publish.md (md 원고 sha256 0e544bb44863f1d256c47bb5505104265f322c84e468ff7eb589562bcc413f19)
 
 [제목] (50자)
 2027년 포괄수가 개정, 복지부 예시 맹장수술 122만→87만, 제왕절개 유착방지제 0원
@@ -41,15 +41,20 @@
 - 절삭기 약 65만~78만 원, 유착방지제 약 1.4만~51만 원(보도자료 각주). 연간 1,132억 원 추가 소요(보도자료)
 - 금지: '모든 환자 87만 원' 단정, '제왕절개 출산비 0원' 단정, 복지부 예시를 확정 금액처럼 표기, 자궁적출술 개정 총액 추정·'같은 방식' 계산 서술, '입원 식대 50%'를 예외 없는 확정 기준으로 단정
 - v3(2026-12-30 마야 13:15 지시): ① 자궁적출술 '같은 방식으로' 계산 서술 삭제 → 복지부 제시 예시 169→122만 원 기록만 유지(총액 추정 금지) ② '입원 식대 50%'는 일반 기준·예외 가능으로 한정. 그 외 문장·수치·표·출처 무변경(06·11·01~04 무변경)
+- v4(2026-12-30 마야 13:26 지시 + 이미지 단계): ① 남은 '입원 식대 50%' 3곳(본문 마지막 문단·체크리스트·FAQ와 JSON-LD 답변)을 '입원 식대(일반적으로 50%, 예외 가능)'로 통일(첫 문단·해설의 '일반적으로 식대총액의 50%…예외가 있을 수 있어요'와 같은 기준) ② 이미지 2장 삽입(첫 이미지 후킹 2줄 '맹장수술 122만→87만 / 복지부 예시예요', 두 이미지 모두 우하단 AI 활용 배지) ③ 그 외 문장·수치·표·출처 무변경.
 
-[이미지 슬롯 — 18:00 단계 · 이번 HTML에는 <img> 미삽입(깨진 src 0)]
-- b05-1.jpg (1200x675, https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b05-1.jpg) 장면: 병원 원무과 창구에서 진료비 안내를 받으며 서류를 보는 환자와 직원(가상 장면) / alt: 병원 원무과 창구에서 진료비 안내를 받으며 서류를 보는 환자와 직원
-- b05-2.jpg (1200x675, https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b05-2.jpg) 장면: 수술 전 상담을 위해 병원 상담실에서 의료진과 마주 앉은 보호자(가상 장면) / alt: 병원 상담실에서 의료진과 마주 앉아 수술 전 상담을 받는 보호자
-- 첫 이미지 아래 캡션 예: '... (가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' / 두 번째 이미지 아래: '(가상 장면)'
+[이미지 삽입 완료 — v4 · 2장 · 1200x675 JPEG · 우하단 AI 활용 배지 2장 · 첫 이미지 하단 후킹 2줄]
+- b05-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b05-1.jpg | 159790 bytes | sha256 f5b11a033bf58ed1e874d5a62b1b7430b508064bab9386c6eab0d494a63e1eea | alt: 병원 원무과 창구에서 진료비 안내를 받으며 서류를 보는 환자와 직원 | 후킹: 맹장수술 122만→87만 / 복지부 예시예요
+  캡션: '병원 원무과 창구에서 진료비 안내를 받으며 서류를 보는 환자와 직원 모습(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.'
+- b05-2.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b05-2.jpg | 143193 bytes | sha256 eb7442b77b914750a1657a751ce834dd62d1bd11e37201cdd52fce9b1990efc0 | alt: 병원 상담실에서 의료진과 마주 앉아 수술 전 상담을 받는 보호자 | 후킹 없음(배지·캡션만)
+  캡션: '병원 상담실에서 의료진과 마주 앉아 수술 전 상담을 받는 보호자 모습(가상 장면).'
+- HTML 삽입: <img src=… width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/> + 바로 아래 <p>캡션</p> / publish.md는 ![alt](url) + 캡션 문단
+- AI 고지: 하단 고지 1회 유지 + 첫 이미지 캡션 'AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' 1회 + 이미지 내 'AI 활용' 배지 2장
 
 [검증]
-- tools/blogger_gate.py(게이트용 md 변환 기준): 4개 항목 자동검사에서 '이미지 0장' 1항목만 미충족(18:00 이미지 단계 전, 브리프대로 이미지 미삽입) — 그 외 본문 1,800자·표·Q&A 2+·내부링크 2·공식 출처·금칙어 0·상투어 0·면책·기준일 PASS, 경고 0. 이미지 슬롯 2장을 넣은 18:00 시점 시뮬레이션은 PASS(게이트 기준 본문·표·Q4·이미지 2)
-- HTML 자체 점검: 본문 2834자(공백 제외), 제목 50자, 검색 설명 141자, 표 1개(overflow-x:auto 래핑, 고정 px 폭 0), Q&A 4문항 + FAQPage JSON-LD, 내부링크 2, 공식 출처 5건, 금칙어 0, 상투어 0, 합니다체 0, '—'/'·' 0, 이모지 0, 하단 AI 고지 1회
-- 모바일 360px (Playwright chromium headless, 로컬 HTML): documentElement scrollWidth 360 = clientWidth 360 → 넘침 0px, body scrollWidth 360, 표 right 352px, 표 래퍼 scrollWidth 344 = clientWidth 344
-- 링크 전수 HTTP 200 (curl GET, 2026-12-30): validate.py 31개 URL 200 확인
+- tools/blogger_gate.py(게이트용 md 변환, 이미지 삽입 후 v4): PASS — 본문 2965자(게이트 기준 1,800자 이상)·표·Q&A 4·이미지 2장·내부링크 2·공식 출처·금칙어 0·상투어 0·면책·기준일 PASS, 경고 0.
+- HTML 자체 점검(v4): 본문 2965자(공백 제외, 이미지 캡션 포함), 제목 50자, 검색 설명 141자, 표 1개(overflow-x:auto 래핑, 고정 px 폭 0), Q&A 4문항 + FAQPage JSON-LD, 내부링크 2, 공식 출처 5건, 금칙어 0, 상투어 0, 합니다체 0, '—'/'·' 0, 이모지 0, 하단 AI 고지 1회, 첫 이미지 캡션 AI 문구 1회, 이미지 2장(1200x675 JPEG · alt 일치 · max-width:100%)
+- 지문: sha256(title+html)[:20] b823e764e9d989ca8526 · html sha256 77e6228f8f560dcd7a3a31f7eb5c62f1925c857632934cd6fd4ce4cd0646e9d5 · md sha256 0e544bb44863f1d256c47bb5505104265f322c84e468ff7eb589562bcc413f19
+- 모바일 360px (Playwright chromium headless, 이미지 삽입 후 로컬 HTML): 4편 모두 documentElement scrollWidth 360 = clientWidth 360 → 넘침 0px
+- 링크 전수 HTTP 200 + 이미지 URL 8개 HTTP 200 (curl GET, 2026-12-30, GitHub Pages 반영 후 확인)
 - Blogger API 예약·발행 미실행 · 큐 미적재 · approval null

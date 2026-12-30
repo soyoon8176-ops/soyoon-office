@@ -2,7 +2,7 @@
 - 계정: rlatkfk6@gmail.com · blog_id 6674992862206757452 · 헤어·뷰티·미용 (hair-beauty-care-kr.blogspot.com)
 - 슬롯(안): 12/31 11:15 KST · publish_at 2026-12-31T11:15:00+09:00
 - 상태: review_pending · approval: null · 큐 미적재 · Blogger API 예약/발행 0 · 제휴 링크 0 · 제휴/광고 도메인 0
-- 파일: b06.html (본문 공백 제외 2766자 · html sha256 05c66a298bae993610dc70e355fa3153ddd5e92941419a4ed761ce5d5cc082e2 · 지문 sha256(title+html)[:20] 51f9d576a807375a472f) · b06_publish.md (md 원고 sha256 dbcbbfdf667fd0eee7498416450b1f454f4642c89194218049eb250205a171ff)
+- 파일: b06.html (본문 공백 제외 2855자 · html sha256 a165590c0d32402b4790588d4d784f5fe57002e63a2995076f3b4c7106dbb3b0 · 지문 sha256(title+html)[:20] a44c907938004c0d22f4) · b06_publish.md (md 원고 sha256 eb37a6b6976f9eac0b9abf74138cd0333aff8b0a4a383ec30258886c7be6614d)
 
 [제목] (37자)
 2027년 설 연휴 미용실 예약, 언제 잡고 취소하면 얼마 돌려받나
@@ -40,15 +40,20 @@
 - 1월 중순~하순 예약 권장은 공식 기준이 아니라 언론·일반 권장(예약 쏠림 고려)임을 본문·Q&A에 명시함
 - 2027년 설 연휴 매장별 휴무는 발표 전 → 추측 금지, '각 매장 안내 확인'으로만 표기
 - 금지: 음식점 예약부도 15~30%, 성형외과 3일 전 90%를 미용업에 적용하는 서술
+- v4(2026-12-30 이미지 단계, 마야 13:26 지시): 문구 변경 0 · 이미지 2장 삽입(첫 이미지 후킹 2줄 '설 연휴 미용실 / 1월에 예약하세요', 두 이미지 모두 우하단 AI 활용 배지). b06-1은 예약 달력 장면으로 생성(숫자 없는 빈 격자와 색 점 스티커 — 달력 숫자 오류 방지, alt '예약 달력을 보며'와 실제 장면 일치).
 
-[이미지 슬롯 — 18:00 단계 · 이번 HTML에는 <img> 미삽입(깨진 src 0)]
-- b06-1.jpg (1200x675, https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b06-1.jpg) 장면: 밝은 미용실에서 예약 달력을 보며 손님과 상담하는 디자이너(가상 장면) / alt: 밝은 미용실에서 예약 달력을 보며 손님과 상담하는 디자이너
-- b06-2.jpg (1200x675, https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b06-2.jpg) 장면: 설 연휴 전 미용실 의자에 앉아 시술을 기다리는 손님의 뒷모습(가상 장면) / alt: 설 연휴 전 미용실 의자에 앉아 시술을 기다리는 손님의 뒷모습
-- 첫 이미지 아래 캡션 예: '... (가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' / 두 번째 이미지 아래: '(가상 장면)'
+[이미지 삽입 완료 — v4 · 2장 · 1200x675 JPEG · 우하단 AI 활용 배지 2장 · 첫 이미지 하단 후킹 2줄]
+- b06-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b06-1.jpg | 148046 bytes | sha256 9704b82bcbb42d15607eef0b587b80505ea369d030bf5f3b97ffb9bb6402412d | alt: 밝은 미용실에서 예약 달력을 보며 손님과 상담하는 디자이너 | 후킹: 설 연휴 미용실 / 1월에 예약하세요
+  캡션: '밝은 미용실에서 예약 달력을 보며 손님과 상담하는 디자이너 모습(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.'
+- b06-2.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b06-2.jpg | 152577 bytes | sha256 1532dfd35768e20cf6adb653db551ae4bf54c469410c1dd0424adde30e069bd1 | alt: 설 연휴 전 미용실 의자에 앉아 시술을 기다리는 손님의 뒷모습 | 후킹 없음(배지·캡션만)
+  캡션: '설 연휴 전 미용실 의자에 앉아 시술을 기다리는 손님의 뒷모습(가상 장면).'
+- HTML 삽입: <img src=… width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/> + 바로 아래 <p>캡션</p> / publish.md는 ![alt](url) + 캡션 문단
+- AI 고지: 하단 고지 1회 유지 + 첫 이미지 캡션 'AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' 1회 + 이미지 내 'AI 활용' 배지 2장
 
 [검증]
-- tools/blogger_gate.py(게이트용 md 변환 기준): 4개 항목 자동검사에서 '이미지 0장' 1항목만 미충족(18:00 이미지 단계 전, 브리프대로 이미지 미삽입) — 그 외 본문 1,800자·표·Q&A 2+·내부링크 2·공식 출처·금칙어 0·상투어 0·면책·기준일 PASS, 경고 0. 이미지 슬롯 2장을 넣은 18:00 시점 시뮬레이션은 PASS(게이트 기준 본문·표·Q4·이미지 2)
-- HTML 자체 점검: 본문 2766자(공백 제외), 제목 37자, 검색 설명 132자, 표 2개(overflow-x:auto 래핑, 고정 px 폭 0), Q&A 4문항 + FAQPage JSON-LD, 내부링크 2, 공식 출처 4건, 금칙어 0, 상투어 0, 합니다체 0, '—'/'·' 0, 이모지 0, 하단 AI 고지 1회
-- 모바일 360px (Playwright chromium headless, 로컬 HTML): documentElement scrollWidth 360 = clientWidth 360 → 넘침 0px, body scrollWidth 360, 표 right 352px, 표 래퍼 scrollWidth 344 = clientWidth 344
-- 링크 전수 HTTP 200 (curl GET, 2026-12-30): validate.py 31개 URL 200 확인
+- tools/blogger_gate.py(게이트용 md 변환, 이미지 삽입 후 v4): PASS — 본문 2855자(게이트 기준 1,800자 이상)·표·Q&A 4·이미지 2장·내부링크 2·공식 출처·금칙어 0·상투어 0·면책·기준일 PASS, 경고 0.
+- HTML 자체 점검(v4): 본문 2855자(공백 제외, 이미지 캡션 포함), 제목 37자, 검색 설명 132자, 표 2개(overflow-x:auto 래핑, 고정 px 폭 0), Q&A 4문항 + FAQPage JSON-LD, 내부링크 2, 공식 출처 4건, 금칙어 0, 상투어 0, 합니다체 0, '—'/'·' 0, 이모지 0, 하단 AI 고지 1회, 첫 이미지 캡션 AI 문구 1회, 이미지 2장(1200x675 JPEG · alt 일치 · max-width:100%)
+- 지문: sha256(title+html)[:20] a44c907938004c0d22f4 · html sha256 a165590c0d32402b4790588d4d784f5fe57002e63a2995076f3b4c7106dbb3b0 · md sha256 eb37a6b6976f9eac0b9abf74138cd0333aff8b0a4a383ec30258886c7be6614d
+- 모바일 360px (Playwright chromium headless, 이미지 삽입 후 로컬 HTML): 4편 모두 documentElement scrollWidth 360 = clientWidth 360 → 넘침 0px
+- 링크 전수 HTTP 200 + 이미지 URL 8개 HTTP 200 (curl GET, 2026-12-30, GitHub Pages 반영 후 확인)
 - Blogger API 예약·발행 미실행 · 큐 미적재 · approval null

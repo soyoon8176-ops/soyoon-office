@@ -2,7 +2,7 @@
 - 계정: rlatkfk6@gmail.com · blog_id 4907453234006120951 · 하루 건강 습관 (daily-healthy-habits-kr.blogspot.com)
 - 슬롯(안): 12/31 12:30 KST · publish_at 2026-12-31T12:30:00+09:00
 - 상태: review_pending · approval: null · 큐 미적재 · Blogger API 예약/발행 0 · 제휴 링크 0 · 제휴/광고 도메인 0
-- 파일: b11.html (본문 공백 제외 2893자 · html sha256 718123b6be4cb3069c001a6de75b20c452428c477d3f0d2cbcaa172a4cfa37cd · 지문 sha256(title+html)[:20] ab82aebdfe34d3242423) · b11_publish.md (md 원고 sha256 ea06f00701148a4ff452007eebf84dfbc435e4d326fe24ad00fa807d6baabbeb)
+- 파일: b11.html (본문 공백 제외 2989자 · html sha256 0f3a95f1ada5b9480bebf2a0a732f4e71eaef4dc649817e639aa7684783b6dab · 지문 sha256(title+html)[:20] 43bd55186573d8487726) · b11_publish.md (md 원고 sha256 be3cb797c8b6ed7a5936d360487e89442ebfe0d843ddb407619296765f029114)
 
 [제목] (36자)
 2027년 국가건강검진, 홀수년도 출생자와 흉부 X선 50세 기준
@@ -43,15 +43,20 @@
 - 금지: 개인별 대상 단정(공단 조회 확인), 진단·치료 효능 단정, 공단 공지에 없는 '1977년생' 경계 표기
 - 원문 발췌·페이지(공단 2026-12-10 공지 붙임 PDF, 2026-12-30 GET 재확인): 붙임3 1쪽 Q3-A3 '2027. 1. 1. 검진분부터 적용됩니다'; 붙임3 2쪽 Q5-A5 '종전(2026년) 기준에 따라 2027년에 흉부방사선 검사를 받으실 수 있습니다'; 붙임3 3쪽 Q9-A9 '한국고용직업분류(KECO, 2025 개정) 소분류 중 70개 직종 — 개별법상 결핵검사 의무·감염병 관리 취약 사업장 26개 + 호흡기 유해인자 취급 44개'; 붙임1 2쪽 '흉부방사선검사 대상 연령 20세 이상→50세 이상, 일부 고위험 직업군 포함('27.1월 시행)'; 붙임1 3쪽 참고1 '계 70개: 개별법+감염병 취약 사업장 26개, 분진 등 관련 44개'; 붙임3 7쪽 별첨1 70개 직종 목록
 - 본문 페이지 표기: 붙임3 1쪽(시행일), 붙임1 2쪽·붙임3 3쪽(50세 이상·70개 직종), 붙임1 3쪽·붙임3 7쪽(26+44), 붙임3 2쪽(2026년 미수검자 종전 기준)
+- v4(2026-12-30 이미지 단계): 문구 변경 0 · 이미지 2장 삽입(첫 이미지 후킹 2줄 '2027년 검진은 / 홀수년도 출생자', 두 이미지 모두 우하단 AI 활용 배지).
 
-[이미지 슬롯 — 18:00 단계 · 이번 HTML에는 <img> 미삽입(깨진 src 0)]
-- b11-1.jpg (1200x675, https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b11-1.jpg) 장면: 밝은 건강검진실에서 검진표를 들고 안내를 받는 50대 남성(가상 장면) / alt: 밝은 건강검진실에서 검진표를 들고 안내를 받는 50대 남성
-- b11-2.jpg (1200x675, https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b11-2.jpg) 장면: 휴대폰으로 검진대상 조회 화면을 확인하는 사람과 커피잔이 놓인 집 책상(가상 장면) / alt: 휴대폰으로 검진대상 조회 화면을 확인하는 사람과 커피잔이 놓인 집 책상
-- 첫 이미지 아래 캡션 예: '... (가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' / 두 번째 이미지 아래: '(가상 장면)'
+[이미지 삽입 완료 — v4 · 2장 · 1200x675 JPEG · 우하단 AI 활용 배지 2장 · 첫 이미지 하단 후킹 2줄]
+- b11-1.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b11-1.jpg | 143224 bytes | sha256 73f75efe152e5c163370b43f0a1e6c027c26d2db37f0438491b3fa966f4eccbb | alt: 밝은 건강검진실에서 검진표를 들고 안내를 받는 50대 남성 | 후킹: 2027년 검진은 / 홀수년도 출생자
+  캡션: '밝은 건강검진실에서 검진표를 들고 안내를 받는 50대 남성 모습(가상 장면). AI 활용 이미지이며 실제 인물이나 장소가 아니에요.'
+- b11-2.jpg | https://soyoon8176-ops.github.io/soyoon-office/blog/img/2026-12-31/b11-2.jpg | 170115 bytes | sha256 e6dae8cc63a5096fa737a8aeab66c4dcf60f019d168894e96f587586fa9ba6a6 | alt: 휴대폰으로 검진대상 조회 화면을 확인하는 사람과 커피잔이 놓인 집 책상 | 후킹 없음(배지·캡션만)
+  캡션: '휴대폰으로 검진대상 조회 화면을 확인하는 사람과 커피잔이 놓인 집 책상 모습(가상 장면).'
+- HTML 삽입: <img src=… width="1200" height="675" style="max-width:100%;height:auto;box-sizing:border-box"/> + 바로 아래 <p>캡션</p> / publish.md는 ![alt](url) + 캡션 문단
+- AI 고지: 하단 고지 1회 유지 + 첫 이미지 캡션 'AI 활용 이미지이며 실제 인물이나 장소가 아니에요.' 1회 + 이미지 내 'AI 활용' 배지 2장
 
 [검증]
-- tools/blogger_gate.py(게이트용 md 변환 기준): 4개 항목 자동검사에서 '이미지 0장' 1항목만 미충족(18:00 이미지 단계 전, 브리프대로 이미지 미삽입) — 그 외 본문 1,800자·표·Q&A 2+·내부링크 2·공식 출처·금칙어 0·상투어 0·면책·기준일 PASS, 경고 0. 이미지 슬롯 2장을 넣은 18:00 시점 시뮬레이션은 PASS(게이트 기준 본문·표·Q4·이미지 2)
-- HTML 자체 점검: 본문 2893자(공백 제외), 제목 36자, 검색 설명 130자, 표 2개(overflow-x:auto 래핑, 고정 px 폭 0), Q&A 4문항 + FAQPage JSON-LD, 내부링크 2, 공식 출처 4건, 금칙어 0, 상투어 0, 합니다체 0, '—'/'·' 0, 이모지 0, 하단 AI 고지 1회
-- 모바일 360px (Playwright chromium headless, 로컬 HTML): documentElement scrollWidth 360 = clientWidth 360 → 넘침 0px, body scrollWidth 360, 표 right 352px, 표 래퍼 scrollWidth 344 = clientWidth 344
-- 링크 전수 HTTP 200 (curl GET, 2026-12-30): validate.py 31개 URL 200 확인
+- tools/blogger_gate.py(게이트용 md 변환, 이미지 삽입 후 v4): PASS — 본문 2989자(게이트 기준 1,800자 이상)·표·Q&A 4·이미지 2장·내부링크 2·공식 출처·금칙어 0·상투어 0·면책·기준일 PASS, 경고 0.
+- HTML 자체 점검(v4): 본문 2989자(공백 제외, 이미지 캡션 포함), 제목 36자, 검색 설명 130자, 표 2개(overflow-x:auto 래핑, 고정 px 폭 0), Q&A 4문항 + FAQPage JSON-LD, 내부링크 2, 공식 출처 4건, 금칙어 0, 상투어 0, 합니다체 0, '—'/'·' 0, 이모지 0, 하단 AI 고지 1회, 첫 이미지 캡션 AI 문구 1회, 이미지 2장(1200x675 JPEG · alt 일치 · max-width:100%)
+- 지문: sha256(title+html)[:20] 43bd55186573d8487726 · html sha256 0f3a95f1ada5b9480bebf2a0a732f4e71eaef4dc649817e639aa7684783b6dab · md sha256 be3cb797c8b6ed7a5936d360487e89442ebfe0d843ddb407619296765f029114
+- 모바일 360px (Playwright chromium headless, 이미지 삽입 후 로컬 HTML): 4편 모두 documentElement scrollWidth 360 = clientWidth 360 → 넘침 0px
+- 링크 전수 HTTP 200 + 이미지 URL 8개 HTTP 200 (curl GET, 2026-12-30, GitHub Pages 반영 후 확인)
 - Blogger API 예약·발행 미실행 · 큐 미적재 · approval null
