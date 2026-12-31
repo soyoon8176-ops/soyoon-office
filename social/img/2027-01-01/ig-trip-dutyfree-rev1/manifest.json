@@ -1,0 +1,72 @@
+{
+  "schema": "ig-carousel-review-manifest/v1",
+  "account": "tripbudgetnote",
+  "handle": "@tripbudgetnote",
+  "platform": "instagram",
+  "title": "2027-01-01 TRIP 교체 1안 — 면세 한도 800달러·면세점 구매 합산·가족 1개 물품 합산 불가 (4장)",
+  "status": "review_only",
+  "approval": null,
+  "queue_written": false,
+  "reserved": false,
+  "published": false,
+  "affiliate_links": 0,
+  "content_type": "info_no_affiliate",
+  "created_at_kst": "2027-01-01T04:10:00+09:00",
+  "brief": "handoffs/🎨-trip-교체-1안-면세-합산-가족-불가-4장-캐러셀-제작-제출/plan.md (마야 2027-01-01 03:43:58 Slack #윤니크-전체 thread_ts=1798540258.934429 ts=1798742638.256339)",
+  "character": {
+    "name": "다인",
+    "anchor": "work/ig-1228-trip-dain/ref-face.jpg (tripbudgetnote 기존 승인 캐릭터)"
+  },
+  "spec": {
+    "canvas": "1080x1350",
+    "aspect": "4:5",
+    "format": "JPEG",
+    "slides": 4,
+    "page_badge": "우상단 1/4~4/4 (우측 x=1016, y=46, pill 58px)",
+    "ai_badge": "우하단 AI 활용 pill (우측 x=1016, 하단 y=1318)",
+    "safe_margin": {
+      "x0": 60,
+      "x1": 1016,
+      "y0": 80,
+      "y1": 1262
+    },
+    "font": "Noto Sans KR (Black/Bold/SemiBold/Medium)",
+    "single_color_text_card": false,
+    "real_photo_all_slides": true
+  },
+  "files": {
+    "card1.jpg": {
+      "bytes": 594581,
+      "sha256": "4b16ba1c49e084d94c8100580e34870c3563a5e5bfe97097aeb648e58b92654d"
+    },
+    "card2.jpg": {
+      "bytes": 582051,
+      "sha256": "5d156f14f68edbc1835760fc4cc60ef949a4dae042c163e3182939b426170c54"
+    },
+    "card3.jpg": {
+      "bytes": 670358,
+      "sha256": "a915cd3af56a5576ee0a80b6866922d9520ae90e9f133e149c8a1b054cfd6596"
+    },
+    "card4.jpg": {
+      "bytes": 614542,
+      "sha256": "ce9056b3b1b54b3b470b5a5a6c4698dba8fe5055f378dc78f1d4c52b451d1a3c"
+    },
+    "contact-sheet.jpg": {
+      "bytes": 332077,
+      "sha256": "c607ae085fba99341a07a1c64df16aaaf2f85cbe79baf437dc3319a024947d52"
+    },
+    "manuscript.md": {
+      "bytes": 7888,
+      "sha256": "f5d52589711d027182834ce1e243cc869d61d15197ca26813b0f59af3c8b1460"
+    }
+  },
+  "urls": {
+    "card1.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev1/card1.jpg",
+    "card2.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev1/card2.jpg",
+    "card3.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev1/card3.jpg",
+    "card4.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev1/card4.jpg",
+    "contact-sheet.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev1/contact-sheet.jpg",
+    "manuscript.md": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev1/manuscript.md",
+    "manifest.json": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev1/manifest.json"
+  }
+}
