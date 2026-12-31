@@ -1,0 +1,59 @@
+{
+ "id": "2027-01-01-blogger-b01",
+ "date": "2027-01-01 (금, 홀수일 정규 회차)",
+ "seq": "01",
+ "slot_kst": "10:00",
+ "publish_at_kst": "2027-01-01T10:00:00+09:00",
+ "blog_id": "4390092906856392200",
+ "blog_name": "정부지원금·세금·생활금융",
+ "blog_host": "korea-subsidy-tax-money.blogspot.com",
+ "blog_url": "https://korea-subsidy-tax-money.blogspot.com",
+ "lang": "ko",
+ "title": "2027년 1월 1일 이후 혼인신고하면 받는 혼인지원금 100만 원, 조건과 지급 시기",
+ "title_len": 48,
+ "slug": "2027-honnin-jiwongeum-100man-won",
+ "labels": "혼인지원금,혼인신고,2027년정책",
+ "search_description": "2027년 1월 1일 이후 혼인신고한 부부는 소득과 나이에 관계없이 혼인지원금 부부당 100만 원을 받아요. 2027년 하반기부터 신청과 지급이 시작되고, 지원 대상 조건과 기존 혼인세액공제와의 차이, 신청 전 확인할 점을 정리했어요.",
+ "search_description_len": 131,
+ "chars_no_space": 2431,
+ "html_file": "b01.html",
+ "html_sha256": "dce3d187a9c97b8ef1ef79ceaa7b4e58e5573e08b17b5ad7bb2e0b4d739eb331",
+ "fingerprint": "7ab41832f4b810c378c3",
+ "privacy_policy_url": "https://korea-subsidy-tax-money.blogspot.com/p/blog-page.html",
+ "images": [
+  {
+   "file": "b01-1.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b01-1.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 162960,
+   "sha256": "199f0928701cfc01462a3c5442585b461c01b01794adec36a798a751db10d68b",
+   "hook": [
+    "혼인신고 1월 1일 이후",
+    "혼인지원금 100만 원"
+   ]
+  },
+  {
+   "file": "b01-2.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b01-2.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 184209,
+   "sha256": "109a6d9b74e9379dd0e96745a3200ed3987baac7eb1582735e375eb36133e5ef",
+   "hook": null
+  }
+ ],
+ "affiliate_links": 0,
+ "api_reserved": false,
+ "status": "review_only",
+ "datalab_evidence": {
+  "source": "네이버 DataLab 공개 2단계(2026-12-31 19:40~19:45 KST, s01b 호출)",
+  "hashKey": "N_3821b22a08ccca15bee9335d2540ffb6",
+  "keyword": "혼인지원금",
+  "12/30": 2.99,
+  "7일평균": 2.86,
+  "7일최고": 4.35,
+  "14일최고": 15.92
+ },
+ "note": "제작·검수 제출용. Blogger API 예약·발행 0 (마야 검수 PASS 후 진행)."
+}

@@ -1,0 +1,59 @@
+{
+ "id": "2027-01-01-blogger-b04",
+ "date": "2027-01-01 (금, 홀수일 정규 회차)",
+ "seq": "04",
+ "slot_kst": "10:45",
+ "publish_at_kst": "2027-01-01T10:45:00+09:00",
+ "blog_id": "7400870730323960477",
+ "blog_name": "산업안전·안전보건법령",
+ "blog_host": "work-safety-law-kr.blogspot.com",
+ "blog_url": "https://work-safety-law-kr.blogspot.com",
+ "lang": "ko",
+ "title": "2027년 산재보험료율 1.47% 동결, 노무제공자 직종별 요율이 바뀝니다",
+ "title_len": 41,
+ "slug": "2027-sanjaeboheom-ryoyul-1-47-donggyeol",
+ "labels": "산재보험료율,노무제공자,2027고시",
+ "search_description": "2027년 업종별 평균 산재보험료율은 1.47%로 동결돼요. 사업종류별 평균 1.41%와 출퇴근재해요율 0.06%는 그대로이고, 노무제공자 20개 직종 가운데 5개 직종 요율이 0.1%p 조정돼 2027년 보험료에 반영돼요.",
+ "search_description_len": 125,
+ "chars_no_space": 2366,
+ "html_file": "b04.html",
+ "html_sha256": "99ebd1a0ccf4d50006a910acbe1561f22500748b2d35fe769a2bef57138afd61",
+ "fingerprint": "c4216daa63b05e41e7fa",
+ "privacy_policy_url": "https://work-safety-law-kr.blogspot.com/p/blog-page_01.html",
+ "images": [
+  {
+   "file": "b04-1.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b04-1.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 227507,
+   "sha256": "b77cdc7e6072ac69701640d156dd054a66ad6cda52c286004d51a3ca7449a295",
+   "hook": [
+    "2027 산재보험료율",
+    "업종 평균 1.47% 동결"
+   ]
+  },
+  {
+   "file": "b04-2.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b04-2.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 141047,
+   "sha256": "c859fe486680e8a58ce2efdca58a96f9fd2213355ad712e2355750d44cf388b7",
+   "hook": null
+  }
+ ],
+ "affiliate_links": 0,
+ "api_reserved": false,
+ "status": "review_only",
+ "datalab_evidence": {
+  "source": "네이버 DataLab 공개 2단계(2026-12-31 19:40~19:45 KST, s04 호출)",
+  "hashKey": "N_94df4fd5dcdd10a449242d5c3769de3e",
+  "keyword": "산재보험료율",
+  "12/30": 4.06,
+  "7일평균": 2.12,
+  "7일최고": 4.29,
+  "14일최고": 4.29
+ },
+ "note": "제작·검수 제출용. Blogger API 예약·발행 0 (마야 검수 PASS 후 진행)."
+}

@@ -1,0 +1,59 @@
+{
+ "id": "2027-01-01-blogger-b03",
+ "date": "2027-01-01 (금, 홀수일 정규 회차)",
+ "seq": "03",
+ "slot_kst": "10:30",
+ "publish_at_kst": "2027-01-01T10:30:00+09:00",
+ "blog_id": "4670257927090655209",
+ "blog_name": "여행·숙소·경비",
+ "blog_host": "trip-stay-budget-kr.blogspot.com",
+ "blog_url": "https://trip-stay-budget-kr.blogspot.com",
+ "lang": "ko",
+ "title": "2027년 1월 여행자보험, 국내 여행도 되는지 가입 전 확인할 4가지",
+ "title_len": 39,
+ "slug": "2027-travel-insurance-check-4",
+ "labels": "여행자보험,국내여행,실손보험",
+ "search_description": "여행자보험은 국내 여행 의료비도 보장 대상이 될 수 있지만 다른 실손의료보험이 있으면 중복 보상되지 않아요. 항공기 지연 체류비와 휴대품 도난과 파손, 단순 분실 제외까지 가입 전에 확인할 4가지와 국내 여행 보장 여부를 정리했어요.",
+ "search_description_len": 130,
+ "chars_no_space": 2358,
+ "html_file": "b03.html",
+ "html_sha256": "fa4d8e65b51578e00a5b575458fe335ad95abe1aa01ddefa2bbc11568aab56b5",
+ "fingerprint": "3340367d8ceb40b3bc1b",
+ "privacy_policy_url": "https://trip-stay-budget-kr.blogspot.com/p/blog-page_01.html",
+ "images": [
+  {
+   "file": "b03-1.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b03-1.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 174918,
+   "sha256": "57e33e88f1413f20c5944ce1fa47f764312b77e2e11225fe9df86c0995a76009",
+   "hook": [
+    "여행자보험 가입 전",
+    "확인할 4가지"
+   ]
+  },
+  {
+   "file": "b03-2.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b03-2.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 183420,
+   "sha256": "ebbb87dfc294573c1dde879f6d896e4b00ae55853110082631beef3f7f5932a1",
+   "hook": null
+  }
+ ],
+ "affiliate_links": 0,
+ "api_reserved": false,
+ "status": "review_only",
+ "datalab_evidence": {
+  "source": "네이버 DataLab 공개 2단계(2026-12-31 19:40~19:45 KST, s01b 호출)",
+  "hashKey": "N_3821b22a08ccca15bee9335d2540ffb6",
+  "keyword": "여행자보험",
+  "12/30": 52.84,
+  "7일평균": 53.49,
+  "7일최고": 62.98,
+  "14일최고": 63.03
+ },
+ "note": "제작·검수 제출용. Blogger API 예약·발행 0 (마야 검수 PASS 후 진행)."
+}

@@ -1,0 +1,59 @@
+{
+ "id": "2027-01-01-blogger-b02",
+ "date": "2027-01-01 (금, 홀수일 정규 회차)",
+ "seq": "02",
+ "slot_kst": "10:15",
+ "publish_at_kst": "2027-01-01T10:15:00+09:00",
+ "blog_id": "4811032892256520658",
+ "blog_name": "가전·IT·스마트 살림",
+ "blog_host": "smart-living-tech-kr.blogspot.com",
+ "blog_url": "https://smart-living-tech-kr.blogspot.com",
+ "lang": "ko",
+ "title": "정부 무료 AI '모두의 AI' 사용법, 2027년에도 구독료 없이 쓰는 법",
+ "title_len": 42,
+ "slug": "moduui-ai-sayongbeop-2027",
+ "labels": "모두의AI,인공지능,스마트살림",
+ "search_description": "정부 대국민 AI '모두의 AI'는 SKT 에이닷올, 카카오 톡톡박사, KT 이음큐브 세 가지로 전화, 문자, 카카오톡, TV에서 쓸 수 있어요. 2027년에도 구독료 부담 없이 쓰는 조건과 서비스별 사용 방법, 이용 전 확인할 점을 정리했어요.",
+ "search_description_len": 137,
+ "chars_no_space": 2318,
+ "html_file": "b02.html",
+ "html_sha256": "b6e3e3e149c755a30980fe5670919bd5ab85b09af4258edc8ae4e7124431368f",
+ "fingerprint": "bd9dfc9c84096fffba67",
+ "privacy_policy_url": "https://smart-living-tech-kr.blogspot.com/p/blog-page.html",
+ "images": [
+  {
+   "file": "b02-1.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b02-1.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 139593,
+   "sha256": "de7c5a23e339d08d7faface8bb0636ba605c05857ffc9049a2d8ec1ec2e9f773",
+   "hook": [
+    "정부 AI '모두의 AI'",
+    "구독료 부담 없이 쓰는 법"
+   ]
+  },
+  {
+   "file": "b02-2.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b02-2.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 162692,
+   "sha256": "500c1057fbbbd326d140d66077a59e74cdc41624f7478da80a6ae0fc0b7b9291",
+   "hook": null
+  }
+ ],
+ "affiliate_links": 0,
+ "api_reserved": false,
+ "status": "review_only",
+ "datalab_evidence": {
+  "source": "네이버 DataLab 공개 2단계(2026-12-31 19:40~19:45 KST, s02 호출)",
+  "hashKey": "N_895f71d6523a524cfd2dadbdcf505c0f",
+  "keyword": "모두의 AI",
+  "12/30": 3.31,
+  "7일평균": 4.59,
+  "7일최고": 6.2,
+  "14일최고": 15.99
+ },
+ "note": "제작·검수 제출용. Blogger API 예약·발행 0 (마야 검수 PASS 후 진행)."
+}
