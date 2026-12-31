@@ -3,7 +3,7 @@
   "account": "salonbeautynote",
   "handle": "@salonbeautynote",
   "platform": "instagram",
-  "title": "2027-01-01 SALON 신규 대체 — 새치(흰머리): 뽑으면 더 많이 나는지·하얘지는 이유·스트레스·새치 염색 전 확인 4장",
+  "title": "2027-01-01 SALON 신규 대체 — 새치(흰머리): 뽑으면 더 많이 나는지·하얘지는 이유·스트레스·새치 염색 전 확인 4장 (rev2)",
   "status": "review_only",
   "approval": null,
   "queue_written": false,
@@ -12,6 +12,7 @@
   "affiliate_links": 0,
   "content_type": "info_no_affiliate",
   "created_at_kst": "2027-01-01T07:08:00+09:00",
+  "revised_at_kst": "2027-01-01T07:25:00+09:00",
   "brief": "handoffs/🎨-1-1-ig-salon-신규-4장-캐러셀-대체-제작-07-00/plan.md (마야 2027-01-01 06:37:39 Slack #윤니크-전체 thread_ts=1798540258.934429 ts=1798753059.608619)",
   "character": {
     "name": "하린",
@@ -40,28 +41,28 @@
       "sha256": "89c9b90dd31937805e25024137e8c75b483cd48d9df809120a4ce2e72b718973"
     },
     "card2.jpg": {
-      "bytes": 636403,
-      "sha256": "4edfe72a0130628950a06963ec461299ebeb3fe0115e8a598f8015c4022ed38b"
+      "bytes": 640648,
+      "sha256": "fa592feb78a5eebc7552362bf84f6ef65b96c4d0d04928c993b8c63b470bfb03"
     },
     "card3.jpg": {
       "bytes": 608708,
       "sha256": "d706b05315d3d0a49cff80a6dcc0a727bdb28507f073418f60a92ea87160da47"
     },
     "card4.jpg": {
-      "bytes": 606314,
-      "sha256": "7d76e19f0d05977ecf645c35d4fe3a74572fdb76a89268b33f9c971ceb6bc545"
+      "bytes": 603817,
+      "sha256": "5009a3a23c44a9bc2548fa71e0f95943cdb3f543f2688beceb2b74ae4083d978"
     },
     "contact-sheet.jpg": {
-      "bytes": 326813,
-      "sha256": "06ed5e62853452befecf23690b7faf56943afafe7bebd52acac2854f323b129c"
+      "bytes": 327268,
+      "sha256": "ec5252778d09c519682ef8cbefa1549670ff822623a98a3a2b22dd264fab70df"
     },
     "manuscript.md": {
-      "bytes": 12666,
-      "sha256": "ea1291a215d26b224f13fc9d42ab4f64dca04bcaa52de3453c8751db447ccbbd"
+      "bytes": 16666,
+      "sha256": "35d81c5fbac94413d73f4bc7bb649c7f1ff58ece40763aa16b608497294ed66d"
     },
     "evidence.md": {
-      "bytes": 6253,
-      "sha256": "dc360a2884f497960795f758a47e1ad0361b7633e056e606f86c7e74b44721d5"
+      "bytes": 8657,
+      "sha256": "052058b1ad328c3410f264608a6fd3044094cba41243d62d7dbb1ac0fe9e633e"
     }
   },
   "urls": {
@@ -74,10 +75,32 @@
     "evidence.md": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-salonbeautynote-new/evidence.md",
     "manifest.json": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-salonbeautynote-new/manifest.json"
   },
+  "revision": {
+    "rev": "rev2",
+    "based_on": "rev1 (e346092, ts=1798754977.218999 제출)",
+    "changed": [
+      "card2.jpg",
+      "card4.jpg",
+      "contact-sheet.jpg",
+      "manuscript.md",
+      "evidence.md",
+      "manifest.json"
+    ],
+    "unchanged_bytes_identical": [
+      "card1.jpg",
+      "card3.jpg"
+    ],
+    "changes": {
+      "card2.jpg": "성장 주기 7~15번 지나면 멈춰요 → 여러 성장 주기 거치며 색소 생성이 줄어요 / 서브 모낭이 멜라닌 생성을 줄이면 색이 빠져요 / 3번째 불릿 개인차·유전 명시",
+      "card4.jpg": "헤나는 빠르게 지워져요·합성 염색약 → 염색 지속력은 제품마다 달라요·천연·합성 모두 성분·알레르기 확인 / 하단 출처 AAD·FDA",
+      "manuscript.md": "캡션 첫 답변·개인차·유전·스트레스 다원인·노화 자연현상·치료 가능한 원인·FDA 헤나/피부시험 문구 반영"
+    }
+  },
   "overlap_note": "최근 7일(12/25~12/31) 원장 248건 + 실제 공개(IG/Threads/Naver) + 1/1 예약 목록 3중 대조 — 새치·흰머리·멜라닌 0건. 대안 후보(두피 각질·정전기·드라이 열·젖은 머리·수건/빗질)는 원장/예약과 중복·인접해 제외. 상세 manuscript.md·evidence.md.",
   "sources": {
     "official": [
       "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/gray-hair-causes (HTTP 200, 2027-01-01 07:02 KST)",
+      "https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes (browser 정상 로드 확인 07:20 KST; curl 404 차단)",
       "https://www.aad.org/news/national-healthy-skin-dermatologists-provide-tips-on-skin-hair-nails (HTTP 200, 참고만)"
     ],
     "datalab": {
