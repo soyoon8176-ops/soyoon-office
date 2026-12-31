@@ -58,12 +58,13 @@
    "role": "body_3",
    "file": "naver-2026-12-31-1500-03-couple.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-1500-03-couple.jpg",
-   "bytes": 341901,
-   "sha256": "34f569483cbbf9af037c4dd6f62c33b24dd51b761b6f41ca22e2106c6f22f3d4",
+   "bytes": 337155,
+   "sha256": "ea8b1f91732e2eb236c457a4f7dd57c8b13f20c05cd460211ba368cd631e156c",
    "width": 1080,
    "height": 1350,
    "format": "JPEG",
-   "caption": "4월 부부 감액 20%→10% · 7월 대상 확대 계획"
+   "caption": "4월 부부 감액 20%→10% · 7월 소득 하위 45% 직역연금 수급자·배우자까지 확대 계획",
+   "revision": "v2: 7월 행에 소득 하위 45% 추가(마야 11:25 피드백)"
   },
   {
    "item": "KC31-01",
@@ -106,12 +107,13 @@
    "role": "cover_B",
    "file": "naver-2026-12-31-1630-01-thumb-alt.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-1630-01-thumb-alt.jpg",
-   "bytes": 205196,
-   "sha256": "f967ce796adee420786142e754dc735e440a8dfcdc9abcfdaa3c2baea54236ab",
+   "bytes": 215352,
+   "sha256": "e71958ad913853d61cf4ab9c9ba3a9678c65e74b784a5fa803e2859ca3522f7a",
    "width": 1080,
    "height": 1080,
    "format": "JPEG",
-   "caption": "대표 B · 일반형 소득요건 폐지 / 우대형은 별도 확인"
+   "caption": "대표 B · [2027년 예산·정책 계획] 일반형 소득요건 폐지 / 우대형은 별도 확인",
+   "revision": "v2: 상단에 2027년 예산·정책 계획 칩 추가(마야 11:25 피드백)"
   },
   {
    "item": "KC31-02",
@@ -161,5 +163,36 @@
    "format": "JPEG",
    "caption": "신청 전 확인 체크리스트"
   }
- ]
+ ],
+ "revision": {
+  "rev": 2,
+  "basis": "마야 11:25:59 KST #윤니크-전체 thread 1798540258.934429 검수 피드백 — 수정 2장만 재렌더, 나머지 10장 바이트 무변경",
+  "changed_files": [
+   "naver-2026-12-31-1500-03-couple.jpg",
+   "naver-2026-12-31-1630-01-thumb-alt.jpg"
+  ],
+  "unchanged_count": 10,
+  "selected_covers": {
+   "KC31-01": "cover_A naver-2026-12-31-1500-01-thumb.jpg (변경 없음)",
+   "KC31-02": "cover_B naver-2026-12-31-1630-01-thumb-alt.jpg (v2 수정)"
+  },
+  "comparison_sheets": [
+   {
+    "for": "KC31-01 대표 A (selected 01-A)",
+    "file": "kc31-compare-01A-110-180-360.png",
+    "bytes": 254889,
+    "sha256": "678c6e42ff5ab4fa80987644482f137737dd4c3a5bbdee4979c24d6dba7ad529",
+    "width": 860,
+    "height": 600
+   },
+   {
+    "for": "KC31-02 대표 B (selected 02-B, v2)",
+    "file": "kc31-compare-02B-110-180-360.png",
+    "bytes": 227651,
+    "sha256": "16ca548b20dd0c0c954ad8947573b8563aed17918b35d37624db8da2355ccb3a",
+    "width": 860,
+    "height": 600
+   }
+  ]
+ }
 }
