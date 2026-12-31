@@ -1,0 +1,59 @@
+{
+ "id": "2027-01-01-blogger-b11",
+ "date": "2027-01-01 (금, 홀수일 정규 회차)",
+ "seq": "11",
+ "slot_kst": "12:30",
+ "publish_at_kst": "2027-01-01T12:30:00+09:00",
+ "blog_id": "4907453234006120951",
+ "blog_name": "하루 건강 습관",
+ "blog_host": "daily-healthy-habits-kr.blogspot.com",
+ "blog_url": "https://daily-healthy-habits-kr.blogspot.com",
+ "lang": "ko",
+ "title": "2027년 새해 습관, 1월 1일부터 3주 루틴으로 굳히는 법",
+ "title_len": 34,
+ "slug": "2027-saehae-seupgwan-3ju-rutin",
+ "labels": "새해습관,3주루틴,습관만들기,신체활동,질병관리청",
+ "search_description": "2027년 새해 습관은 1월 1일부터 작게 시작해 3주 동안 반복하는 것이 핵심이에요. 3주면 습관이 된다는 말보다 실제 연구에서 확인된 기간과, 질병관리청이 권하는 신체활동 권장량, 3주 루틴 짜는 법을 정리했어요.",
+ "search_description_len": 121,
+ "chars_no_space": 2491,
+ "html_file": "b11.html",
+ "html_sha256": "50a01a1c3a037db5a6af4e60d36f171473070553450b4c5da8ea0cdacab24589",
+ "fingerprint": "96f2a138764e1fe39193",
+ "privacy_policy_url": "https://daily-healthy-habits-kr.blogspot.com/p/blog-page_03.html",
+ "images": [
+  {
+   "file": "b11-1.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b11-1.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 168837,
+   "sha256": "5c6bdea2b36aaa256ace1f384635ff639509071211d9efcd5852c736ce79cebb",
+   "hook": [
+    "2027년 새해 습관",
+    "1월 1일부터 3주 루틴"
+   ]
+  },
+  {
+   "file": "b11-2.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b11-2.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 309984,
+   "sha256": "552e81e68eaaab6d097bafcc8263ed8e1b2e2d094c326ad768f1096fca70df51",
+   "hook": null
+  }
+ ],
+ "affiliate_links": 0,
+ "api_reserved": false,
+ "status": "review_only",
+ "datalab_evidence": {
+  "source": "네이버 DataLab 공개 2단계(2026-12-31 19:40~19:45 KST)",
+  "hashKey": "N_f620469909893b9c0ac642ad40fbb57c",
+  "keyword": "새해습관",
+  "12/30": 21.37,
+  "7일평균": 12.27,
+  "7일최고": 21.37,
+  "14일최고": 21.37
+ },
+ "note": "제작·검수 제출용. Blogger API 예약·발행 0 (마야 검수 PASS 후 진행)."
+}

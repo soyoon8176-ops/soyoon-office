@@ -1,0 +1,59 @@
+{
+ "id": "2027-01-01-blogger-b06",
+ "date": "2027-01-01 (금, 홀수일 정규 회차)",
+ "seq": "06",
+ "slot_kst": "11:15",
+ "publish_at_kst": "2027-01-01T11:15:00+09:00",
+ "blog_id": "6674992862206757452",
+ "blog_name": "헤어·뷰티·미용",
+ "blog_host": "hair-beauty-care-kr.blogspot.com",
+ "blog_url": "https://hair-beauty-care-kr.blogspot.com",
+ "lang": "ko",
+ "title": "겨울 머리카락 정전기, 샴푸·린스·빗질 어디서 달라져야 하는지",
+ "title_len": 34,
+ "slug": "gyeoul-meori-jeongjeongi-syampu-rinse-bitjil",
+ "labels": "정전기,머리카락,겨울헤어케어,샴푸,린스",
+ "search_description": "겨울에는 실내가 건조해져 머리카락 정전기가 쉽게 생겨요. 미지근한 물로 샴푸하기, 린스와 헤어오일로 보습하기, 플라스틱 빗 대신 나무 빗 쓰기, 실내 습도 40~50% 유지하기까지 어디서 달라져야 하는지 정리했어요.",
+ "search_description_len": 120,
+ "chars_no_space": 2753,
+ "html_file": "b06.html",
+ "html_sha256": "3b35bf7cb79d7111c38c2a0e401708f83d33189f242f176448108a6ab9ec7fb5",
+ "fingerprint": "dd180ff2843926963895",
+ "privacy_policy_url": "https://hair-beauty-care-kr.blogspot.com/p/blog-page_01.html",
+ "images": [
+  {
+   "file": "b06-1.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b06-1.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 143118,
+   "sha256": "5593447fa8da1faf90c2c332580c0987124faade58fca78604684d493d438ffc",
+   "hook": [
+    "겨울 머리카락 정전기",
+    "샴푸·린스·빗질부터"
+   ]
+  },
+  {
+   "file": "b06-2.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b06-2.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 138226,
+   "sha256": "fbbff71727529c951acca491c95f57bbfa865573e84c8f8f3b3a83a473944f74",
+   "hook": null
+  }
+ ],
+ "affiliate_links": 0,
+ "api_reserved": false,
+ "status": "review_only",
+ "datalab_evidence": {
+  "source": "네이버 DataLab 공개 2단계(2026-12-31 19:40~19:45 KST)",
+  "hashKey": "N_e11f074751eb064126342e5d254ddeb0",
+  "keyword": "정전기",
+  "12/30": 26.32,
+  "7일평균": 26.76,
+  "7일최고": 40.25,
+  "14일최고": 40.25
+ },
+ "note": "제작·검수 제출용. Blogger API 예약·발행 0 (마야 검수 PASS 후 진행)."
+}

@@ -1,0 +1,59 @@
+{
+ "id": "2027-01-01-blogger-b05",
+ "date": "2027-01-01 (금, 홀수일 정규 회차)",
+ "seq": "05",
+ "slot_kst": "11:00",
+ "publish_at_kst": "2027-01-01T11:00:00+09:00",
+ "blog_id": "1361011130996029742",
+ "blog_name": "생활건강·계절 케어",
+ "blog_host": "seasonal-wellness-kr.blogspot.com",
+ "blog_url": "https://seasonal-wellness-kr.blogspot.com",
+ "lang": "ko",
+ "title": "2027년 1월 한파 한랭질환, 저체온증·동상 신호와 응급처치 원칙",
+ "title_len": 37,
+ "slug": "2027-hanpa-hanlaeng-jilhwan-jeocheongjeung-dongsang",
+ "labels": "한랭질환,저체온증,동상,한파,질병관리청",
+ "search_description": "2027년 1월 한파 때 조심해야 할 한랭질환은 저체온증과 동상이에요. 질병관리청 감시체계 기준 지난겨울 환자 364명 가운데 저체온증이 79.7%였어요. 증상 신호와 응급처치 원칙, 실내 온도와 습도 관리법을 정리했어요.",
+ "search_description_len": 124,
+ "chars_no_space": 2869,
+ "html_file": "b05.html",
+ "html_sha256": "eeee91fdaa0669ca4d01c49de530d58ccdcd4be2c40c1dbf084bc1ee29f8e2d0",
+ "fingerprint": "83320a72c71fb38b29df",
+ "privacy_policy_url": "https://seasonal-wellness-kr.blogspot.com/p/blog-page_02.html",
+ "images": [
+  {
+   "file": "b05-1.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b05-1.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 232299,
+   "sha256": "b0b79815378a727004be91c2bb2eda63d6fa7836562bd80a0637dced1920d076",
+   "hook": [
+    "2027년 1월 한파",
+    "저체온증·동상 신호와 대처"
+   ]
+  },
+  {
+   "file": "b05-2.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b05-2.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 174542,
+   "sha256": "bdcc1b65bddace4e3a8b33f364044e42049c3b4d5dbcb7d402b19a43c6e5f484",
+   "hook": null
+  }
+ ],
+ "affiliate_links": 0,
+ "api_reserved": false,
+ "status": "review_only",
+ "datalab_evidence": {
+  "source": "네이버 DataLab 공개 2단계(2026-12-31 19:40~19:45 KST)",
+  "hashKey": "N_94e86225566d49cb0a4ca527270bd353",
+  "keyword": "한랭질환",
+  "12/30": 4.57,
+  "7일평균": 10.86,
+  "7일최고": 22.28,
+  "14일최고": 22.28
+ },
+ "note": "제작·검수 제출용. Blogger API 예약·발행 0 (마야 검수 PASS 후 진행)."
+}

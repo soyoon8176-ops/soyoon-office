@@ -1,0 +1,59 @@
+{
+ "id": "2027-01-01-blogger-b07",
+ "date": "2027-01-01 (금, 홀수일 정규 회차)",
+ "seq": "07",
+ "slot_kst": "11:30",
+ "publish_at_kst": "2027-01-01T11:30:00+09:00",
+ "blog_id": "5365110064128477779",
+ "blog_name": "자동차·차량 관리",
+ "blog_host": "auto-maintenance-notes-kr.blogspot.com",
+ "blog_url": "https://auto-maintenance-notes-kr.blogspot.com",
+ "lang": "ko",
+ "title": "2027년 1월 한파 자동차 배터리 방전, 시동 안 걸릴 때 대처와 예방",
+ "title_len": 40,
+ "slug": "2027-hanpa-jadongcha-baeteori-bangjeon-sijak",
+ "labels": "배터리방전,자동차배터리,한파,시동불량,한국교통안전공단",
+ "search_description": "2027년 1월 한파에는 자동차 배터리 방전이 잦아져요. 시동이 늦게 걸리거나 전조등이 약해지면 배터리를 의심해요. 인디케이터 색 확인, 점프 케이블 연결 순서, 실내 주차와 잔량 20~80% 같은 예방법을 정리했어요.",
+ "search_description_len": 122,
+ "chars_no_space": 2627,
+ "html_file": "b07.html",
+ "html_sha256": "af489eb4c39c2365d3bf02c052921e1db0c2f6bdf5362f6e7af7894a9460360f",
+ "fingerprint": "85b4ef7e3fe801996874",
+ "privacy_policy_url": "https://auto-maintenance-notes-kr.blogspot.com/p/blog-page_02.html",
+ "images": [
+  {
+   "file": "b07-1.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b07-1.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 216308,
+   "sha256": "979777c25bde66260df845f8bae84732624515f72f98c1bd7fe3a403b42567d3",
+   "hook": [
+    "한파 자동차 배터리 방전",
+    "시동 안 걸릴 때 대처법"
+   ]
+  },
+  {
+   "file": "b07-2.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b07-2.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 200593,
+   "sha256": "9bda11a02c706fa870fbc526be3c49e0b5bd2e2dff89d36c415a9315708af5db",
+   "hook": null
+  }
+ ],
+ "affiliate_links": 0,
+ "api_reserved": false,
+ "status": "review_only",
+ "datalab_evidence": {
+  "source": "네이버 DataLab 공개 2단계(2026-12-31 19:40~19:45 KST)",
+  "hashKey": "N_9a7b0855c9bc45e21cb68399637d4efa",
+  "keyword": "배터리방전",
+  "12/30": 2.98,
+  "7일평균": 3.97,
+  "7일최고": 6.26,
+  "14일최고": 6.26
+ },
+ "note": "제작·검수 제출용. Blogger API 예약·발행 0 (마야 검수 PASS 후 진행)."
+}
