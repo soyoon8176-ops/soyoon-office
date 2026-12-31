@@ -66,24 +66,26 @@
    "role": "body_3",
    "file": "naver-2026-12-31-1800-03-stages.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-1800-03-stages.jpg",
-   "bytes": 352293,
-   "sha256": "a7ce8de14cb8de3f3d03d2373a5479c7d5636f4415bab33213dcb97fc9e1bd28",
+   "bytes": 328622,
+   "sha256": "545ac50a3a08ef32cdf0f6b49fc03a0b9dbb3babfe2448ea6d5d060964d850c0",
    "width": 1080,
    "height": 1350,
    "format": "JPEG",
-   "caption": "서울 기준 동파 위험 4단계 — 영하 5/10/15도, 경계·심각 이틀 이상 지속 조건과 물 조금씩 흐르게"
+   "caption": "서울 기준 동파 위험 4단계(일 최저기온 기준) — 경계: 장기간 부재 시 물 조금 흐르게 / 심각: 짧은 외출·야간에도 물 조금 흐르게",
+   "revision": "v2: 3단계(경계)·4단계(심각) 행동요령 구분, 제목·하단에 '일 최저기온' 기준 명시(마야 12:12 판정)"
   },
   {
    "item": "KC31-03",
    "role": "body_4",
    "file": "naver-2026-12-31-1800-04-frozen.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-1800-04-frozen.jpg",
-   "bytes": 340820,
-   "sha256": "aa6ce15f4198a0a7c7b851ad662c017ca4c1730c059b0b5b6d7be1dc33da356d",
+   "bytes": 338338,
+   "sha256": "0d443e2b3866f871d9662db65f8b507cb6457e10101a98e811b4fafdf454f96f",
    "width": 1080,
    "height": 1350,
    "format": "JPEG",
-   "caption": "이미 얼었다면 — 다른 수도꼭지·관리실 확인, 따뜻한 수건, 50도 이상 피하기, 파손 의심 시 수도기관"
+   "caption": "이미 얼었다면 — 다른 수도꼭지·관리실 확인, 따뜻한 수건, 50도 이상 피하기, 파손 의심 시 수도기관",
+   "revision": "v2: 배경 이미지 교체 — 뜨거운 물 연상 증기(김) 완전 제거, 미지근한 물·따뜻한 수건만 묘사(텍스트·AI 활용 배지 동일)"
   },
   {
    "item": "KC31-03",
@@ -117,5 +119,22 @@
    "width": 860,
    "height": 600
   }
- ]
+ ],
+ "revision": {
+  "rev": 2,
+  "basis": "마야 12:12:25 KST #윤니크-전체 thread 1798540258.934429 실물 판정 — 본문 3·4 두 장만 수정 재제출, 원고 재작성 0, 나머지 4장 바이트 무변경",
+  "changed_files": [
+   "naver-2026-12-31-1800-03-stages.jpg",
+   "naver-2026-12-31-1800-04-frozen.jpg"
+  ],
+  "unchanged_count": 4,
+  "unchanged_files": [
+   "naver-2026-12-31-1800-01-thumb.jpg",
+   "naver-2026-12-31-1800-01-thumb-alt.jpg",
+   "naver-2026-12-31-1800-02-box.jpg",
+   "naver-2026-12-31-1800-05-outing.jpg"
+  ],
+  "selected_cover": "cover_A naver-2026-12-31-1800-01-thumb.jpg (변경 없음)",
+  "status": "review_only"
+ }
 }
