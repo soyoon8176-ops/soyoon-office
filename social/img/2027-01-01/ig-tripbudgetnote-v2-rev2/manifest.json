@@ -1,0 +1,174 @@
+{
+  "schema": "ig-carousel-review-manifest/v1",
+  "account": "tripbudgetnote",
+  "handle": "@tripbudgetnote",
+  "platform": "instagram",
+  "title": "2027-01-01 TRIP 독립 여행비/교통 소재 — 인천공항 주차장 요금·예약·감면·환불 (보조배터리 cffab08 HOLD 대체, 4장) — rev2(최소 오버레이)",
+  "status": "review_only",
+  "approval": null,
+  "queue_written": false,
+  "reserved": false,
+  "published": false,
+  "affiliate_links": 0,
+  "content_type": "info_no_affiliate",
+  "created_at_kst": "2027-01-01T07:35:00+09:00",
+  "brief": "handoffs/🎨-1-1-ig-trip-독립-여행비-교통-소재-신규-제작-보조배터리-대/plan.md (마야 2027-01-01 07:06:52 KST Slack #윤니크-전체 thread_ts=1798540258.934429 ts=1798754812.557519 HOLD 판정)",
+  "replaces": {
+    "hold": "cffab08 (2027-01-01 TRIP 보조배터리 기내 반입 — yooniquesalon 12/26 LIVE 224531639362 중복 HOLD, 보존)",
+    "preserved_reserved": "3b496a1 (2027-01-01 TRIP IG 휴대품 면세 한도 rev2, 09:40 예약 — 무변경)",
+    "preserved_other": "f860470 HOLD 무변경"
+  },
+  "theme": "인천공항 주차장 요금·예약주차장·요금 감면·취소·환불",
+  "character": {
+    "name": "다인",
+    "anchor": "work/ig-1228-trip-dain/ref-face.jpg + ref-dain-1.jpg (tripbudgetnote 기존 승인 캐릭터)"
+  },
+  "spec": {
+    "canvas": "1080x1350",
+    "aspect": "4:5",
+    "format": "JPEG",
+    "slides": 4,
+    "page_badge": "우상단 1/4~4/4 (우측 x=1016, y=46, pill 58px)",
+    "ai_badge": "우하단 AI 활용 pill (우측 x=1016, 하단 y=1318)",
+    "safe_margin": {
+      "x0": 60,
+      "x1": 1016,
+      "y0": 80,
+      "y1": 1262
+    },
+    "font": "Noto Sans KR (Black/Bold/SemiBold/Medium)",
+    "single_color_text_card": false,
+    "real_photo_all_slides": true
+  },
+  "files": {
+    "card1.jpg": {
+      "bytes": 580629,
+      "sha256": "76da8ad911d8e1574fcae7221bc606b95b42ea41b03bea4a1becd3692c3b474d",
+      "width": 1080,
+      "height": 1350,
+      "page": "1/4"
+    },
+    "card2.jpg": {
+      "bytes": 551496,
+      "sha256": "4e89d839f375e8cd233130109e79734f426fa077696cda14cc88f7d8ce2cd14a",
+      "width": 1080,
+      "height": 1350,
+      "page": "2/4"
+    },
+    "card3.jpg": {
+      "bytes": 559323,
+      "sha256": "153de9e344ef13351d07c34b5e0e37606788f55d975d722eafccd28b6943770f",
+      "width": 1080,
+      "height": 1350,
+      "page": "3/4"
+    },
+    "card4.jpg": {
+      "bytes": 579058,
+      "sha256": "3f0555eeab25848c99e665e6a512f968c8e1f2bbdbacd19d783fd183dc47a848",
+      "width": 1080,
+      "height": 1350,
+      "page": "4/4"
+    },
+    "contact-sheet.jpg": {
+      "bytes": 295548,
+      "sha256": "64dd6f8c55d4c729b9885d4fb539d4ab6855dcce0adf4946ed4890eb7c14810d",
+      "width": 1440,
+      "height": 450
+    },
+    "manuscript.md": {
+      "bytes": 19389,
+      "sha256": "35b85121d6b5e250fbe1bc76936d2ed4f7fb44261979e32e5c999f7dbd4fe85c"
+    },
+    "evidence.md": {
+      "bytes": 18231,
+      "sha256": "474393f2917c334dfb073daa5e70c4fec171782a7091f670bb8162671a6d42e1"
+    }
+  },
+  "urls": {
+    "card1.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2-rev2/card1.jpg",
+    "card2.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2-rev2/card2.jpg",
+    "card3.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2-rev2/card3.jpg",
+    "card4.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2-rev2/card4.jpg",
+    "contact-sheet.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2-rev2/contact-sheet.jpg",
+    "manuscript.md": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2-rev2/manuscript.md",
+    "evidence.md": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2-rev2/evidence.md",
+    "manifest.json": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2-rev2/manifest.json"
+  },
+  "official_sources": [
+    {
+      "name": "인천국제공항공사 주차요금 (요금·감면)",
+      "url": "https://www.airport.kr/ap_ko/969/subview.do?gubun=m",
+      "http": 200
+    },
+    {
+      "name": "인천국제공항 주차 예약 이용안내",
+      "url": "https://parking.airport.kr/reserve/6330_01",
+      "http": 200
+    },
+    {
+      "name": "인천국제공항 주차 예약 Q&A",
+      "url": "https://parking.airport.kr/reserve/6320_01",
+      "http": 200
+    },
+    {
+      "name": "인천국제공항 주차장 이용약관 (시행 2026.07.31. 제정)",
+      "url": "https://www.airport.kr/sites/ap_ko/down/ParkingLot_TOU.pdf",
+      "http": 200
+    },
+    {
+      "name": "인천국제공항 정기권 관리 시스템 사후감면 환불 이용안내",
+      "url": "https://parking.airport.kr/wp/6110_01",
+      "http": 200
+    }
+  ],
+  "datalab": {
+    "daily_xlsx": "dl/datalab/datalab-icnparking-daily-20261201-20261231.xlsx",
+    "daily_sha256": "4c3b8e0967d804677577a19df548ed9da3958b81e020085ef66a27911bff6f7c",
+    "weekly_xlsx": "dl/datalab/datalab-icnparking-weekly-202610-202612.xlsx",
+    "weekly_sha256": "6352fe0138218f4b9c4fd8839cd5038ba00c989eaf7a09251eb5289d9c6e6174",
+    "note": "12/31 행은 전 그룹 0.00(미반영) 제외, 최신 확정일 12/30"
+  },
+  "duplicate_check": {
+    "window": "2026-12-25~2026-12-31",
+    "ledger_items": 248,
+    "keyword_hits": 7,
+    "same_topic": 0,
+    "live_rss_checked": "yooniquesalon·kculturenote·hyungwook3 (2027-01-01 07:20 KST 새 글 3건 확인) → 0건",
+    "reserved_0101_checked": "TRIP IG 3b496a1(면세) · TRIP Threads 반값여행·유후인노모리 · Blogger 03 여행자보험·09 제주 겨울 · KC 자동차세 · HOME 전자레인지 · SALON 새치 · X 1/1 · trip 14:30/17:00 보호분 · f860470 HOLD → 0건"
+  },
+  "revised_at_kst": "2027-01-01T07:53:00+09:00",
+  "revision": {
+    "rev": "rev2",
+    "at_kst": "2027-01-01 07:53",
+    "instruction": "Maya #윤니크-전체 ts=1798756775.225049 (2027-01-01 07:39:35 KST) — 최소 오버레이 수정만, 이미지 재생성 금지",
+    "based_on": "9eedca0 social/img/2027-01-01/ig-tripbudgetnote-v2/ (rev1 보존)",
+    "changed": [
+      "card1.jpg",
+      "card2.jpg",
+      "card3.jpg",
+      "card4.jpg",
+      "contact-sheet.jpg",
+      "manuscript.md",
+      "evidence.md",
+      "manifest.json"
+    ],
+    "unchanged": [
+      "clean/clean-1~4.jpg (배경·인물 원본)",
+      "src/c1~c4.png",
+      "1/4~4/4 배지·AI 활용 pill·레이아웃"
+    ],
+    "changes": [
+      "card1 제목: '인천공항 주차 / 하루 9,000원이면 돼요' → '인천공항 장기·예약 주차 / 소형차 하루 최대 9,000원' (단기/대형/모든 주차장 일반화 금지)",
+      "card1 서브: '단기 최대 24,000원, 장기·예약은 9,000원' → '소형차 기준 · 단기 최대 24,000원, 장기·예약 9,000원' (44→41px 자동맞춤)",
+      "card2 불릿2: '보증금 10,000원, 출차 후 5영업일 내 취소' → '정상 출차 후 보증금 승인취소 5영업일 이내'",
+      "card3 제목1: '경차·다자녀·저공해' → '경차·다자녀·저공해 1·2종' (2줄째 '주차비 50% 할인' 유지)",
+      "card3 불릿1: '경차·장애인·유공자·저공해 1·2종 50%' → '장애인·상이등급 등 요건 충족 유공자 50%' (불릿2 '저공해 3종 20%, 중복 감면은 안 돼요' 유지)",
+      "card4 제목: '입차 예정 4시간 넘기면 / 보증금 0원, 자동 취소' → '입차 예정 후 4시간 미입차 / 보증금 반환 0원·자동 취소'",
+      "캡션: 제목 '인천공항 장기·예약 주차, 소형차 하루 최대 9,000원' / 소형차 기준·대형차·화물터미널 별도 요금 명시 / '정상 출차 후 보증금은 카드사 영업일 기준 5영업일 이내에 승인취소' / 유공자 요건(상이등급 국가유공자·장해등급 5.18 민주유공자·고엽제후유의증) 명시 / '입차 예정 후 4시간 미입차 → 예약 자동 취소, 보증금 반환 0원'"
+    ],
+    "images_unchanged": false,
+    "background_regenerated": false,
+    "character_unchanged": true,
+    "public_path": "social/img/2027-01-01/ig-tripbudgetnote-v2-rev2/"
+  }
+}
