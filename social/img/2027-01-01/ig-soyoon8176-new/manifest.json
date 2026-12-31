@@ -1,0 +1,197 @@
+{
+  "date": "2027-01-01",
+  "account": "soyoon8176",
+  "platform": "instagram",
+  "kind": "carousel",
+  "slides": [
+    {
+      "page": "1/4",
+      "tag": "숨은보험금",
+      "title": "안 찾아간 보험금, / 10조 3천억원이래요",
+      "sub": "2025년 말 기준 · 청구 1건당 평균 404만원",
+      "bullets": [
+        "지급 확정 후에도 안 찾은 보험금",
+        "중도보험금 7조 7,667억원",
+        "만기 1조 9,235억원 · 휴면 6,237억원"
+      ]
+    },
+    {
+      "page": "2/4",
+      "tag": "숨은보험금",
+      "title": "내보험찾아줌에서 / 한 번에 조회해요",
+      "sub": "생명·손해보험 가입내역까지 함께 나와요",
+      "bullets": [
+        "공식 주소 cont.insure.or.kr",
+        "365일 24시간, 본인인증 후 조회",
+        "생존자 숨은보험금은 간편청구까지"
+      ]
+    },
+    {
+      "page": "3/4",
+      "tag": "숨은보험금",
+      "title": "바로 찾기 전에 / 이자부터 확인하세요",
+      "sub": "중도·만기보험금은 이자가 붙을 수 있어요",
+      "bullets": [
+        "만기 후 1년까지 평균공시이율 50%",
+        "1년 지난 뒤 2년간은 40%",
+        "휴면보험금은 이자 없어요, 바로 찾기"
+      ]
+    },
+    {
+      "page": "4/4",
+      "tag": "숨은보험금",
+      "title": "가족 숨은보험금은 / 먼저 신청이 필요해요",
+      "sub": "안심상속·상속인 금융거래조회 신청 후 조회",
+      "bullets": [
+        "안심상속: 사망일 속 달 말일부터 1년 이내",
+        "접수번호 넣고 본인인증 후 조회",
+        "청구는 해당 보험회사에 직접 문의"
+      ],
+      "footer": [
+        "조회 후 보험권유 전화는 유사 사이트를 의심하세요",
+        "출처: 금융위원회·금융감독원·내보험찾아줌 / 2027년 1월 기준"
+      ]
+    }
+  ],
+  "status": "review_only",
+  "reservation": null,
+  "queue_inserted": false,
+  "affiliate_links": false,
+  "topic": "숨은보험금 — 규모·종류, 내보험찾아줌 조회·간편청구, 이자 조건, 상속인 조회 절차·유사 사이트 주의",
+  "hook": "안 찾아간 보험금, 10조 3천억원이래요",
+  "character": {
+    "name": "유나",
+    "type": "AI 인플루언서",
+    "reference": "2026-12-30 공개 승인본 work/ig-1230-soyoon-yuna-humid/src/c1.jpg·c3.jpg (동일 인물)"
+  },
+  "spec": {
+    "width": 1080,
+    "height": 1350,
+    "format": "JPEG",
+    "quality": 95,
+    "subsampling": "4:4:4",
+    "color": "RGB/sRGB",
+    "margins": {
+      "side": 60,
+      "top": 80,
+      "bottom": 80
+    },
+    "badge": "top-right 1/4~4/4 pill, right edge x=1016, top y=46",
+    "tag": "top-left \"숨은보험금\" pill, left edge x=60, top y=46",
+    "ai_label": "bottom-right \"AI 활용\" pill, right edge x=1016, bottom y=1318",
+    "text_left": 60,
+    "text_bottom": 1262
+  },
+  "sources": [
+    {
+      "name": "금융위원회 보도자료 (2026-07-07) 잠자고 있는 보험금 10조 3천억원",
+      "url": "https://www.fsc.go.kr/no010101/87270",
+      "http": 200
+    },
+    {
+      "name": "금융위원회 숨은보험금 조회·청구 FAQ (2025-06-30)",
+      "url": "https://fsc.go.kr/po020201/84836",
+      "http": 200
+    },
+    {
+      "name": "금융감독원 내보험 찾아줌 안내",
+      "url": "https://www.fss.or.kr/main/prc/is/sub/is006.jsp?menuNo=900395",
+      "http": 200
+    },
+    {
+      "name": "생명보험협회 내보험찾아줌",
+      "url": "https://cont.insure.or.kr/",
+      "http": 200
+    }
+  ],
+  "datalab": {
+    "daily": {
+      "file": "datalab-soyoon-finance-daily-20261201-20261231.xlsx",
+      "sha256": "6c70156d1c52826f168189e9af638b3d087bd440fe0f87982d14ec3f29280865",
+      "bytes": 5706,
+      "range": "2026-12-01~2026-12-30 (12/31 row all-zero 미반영 제외)",
+      "hashKey": "N_8a3db90889f014c79f00cd76634ecdcd"
+    },
+    "weekly": {
+      "file": "datalab-soyoon-finance-weekly-202610-202612.xlsx",
+      "sha256": "a98913f738394d6bb6558673556d8bb7e9d8d2198032dedbdd170df7b67299bc",
+      "bytes": 4560,
+      "range": "2026-10~2026-12 (latest confirmed week 12/21)",
+      "hashKey": "N_22293253c98ee5d6c4e3261b27b737f1"
+    },
+    "headline": {
+      "숨은보험금": {
+        "daily_1230": 83.34,
+        "daily_avg_7d": 67.83,
+        "weekly_1221": 48.8
+      },
+      "내보험찾아줌": {
+        "daily_1230": 82.73,
+        "daily_avg_7d": 67.43,
+        "weekly_1221": 48.41
+      },
+      "카드포인트통합조회": {
+        "daily_1230": 58.2,
+        "daily_avg_7d": 40.7,
+        "weekly_1221": 25.53
+      }
+    }
+  },
+  "dedupe": {
+    "ledger_7d": "12/25~12/31 248건 대조 — 숨은보험금·내보험찾아줌·휴면보험금·카드포인트 0건 (보험 8건은 전부 다른 의도)",
+    "published": "원장 248/248 공개 URL 보유, history 12/31·1/1 및 queue 1/1 Naver 11·KC 5·Blogger 11 대조 0건",
+    "reserved_1_1": [
+      "IG SOYOON 08:00 고정비(9a24dca)",
+      "IG SALON 08:20 헤어에센스(4053709)",
+      "IG HOME 08:40 수건 쉰내(e7f6dc6)",
+      "IG TRIP 09:40 면세 한도 rev2(3b496a1)",
+      "Threads SOYOON-01 08:30 농식품바우처",
+      "Threads SOYOON-02 12:10 에너지캐시백",
+      "Threads HOME-01 12:45 냉동실 성에",
+      "Threads HOME-02 08:45 종이팩 분리배출",
+      "X soyoon8176 온누리상품권"
+    ]
+  },
+  "files": {
+    "card1.jpg": {
+      "sha256": "6ed11f94ccc316654503dd5cbcbac08b354846530ab1df920ce80fc03adf06b1",
+      "bytes": 562382,
+      "width": 1080,
+      "height": 1350,
+      "page": "1/4"
+    },
+    "card2.jpg": {
+      "sha256": "984995f8bed5eaa9e1921687c343a629d10e3c211daf278b5ce1b12a91534d81",
+      "bytes": 516209,
+      "width": 1080,
+      "height": 1350,
+      "page": "2/4"
+    },
+    "card3.jpg": {
+      "sha256": "502b13b593142d07da54babb7743bc4e0c0a13a87455a873b6ffa8ab1682b21f",
+      "bytes": 552045,
+      "width": 1080,
+      "height": 1350,
+      "page": "3/4"
+    },
+    "card4.jpg": {
+      "sha256": "bab858d7950cf279bece561832d4422e078d64b2f4072c2f6f7d38618999ea09",
+      "bytes": 576072,
+      "width": 1080,
+      "height": 1350,
+      "page": "4/4"
+    },
+    "contact-sheet.jpg": {
+      "sha256": "a633623daedc90d4cc5ab3bf4d5c52dc3349e9ef85afdee622e11e5424a5f7cd",
+      "bytes": 278481,
+      "width": 1440,
+      "height": 450
+    }
+  },
+  "revision": {
+    "rev": "rev1",
+    "at_kst": "2027-01-01 08:20",
+    "instruction": "Maya #윤니크-전체 ts=1798756775.225049 (2027-01-01 07:39:35 KST)"
+  },
+  "sources_checked_kst": "2027-01-01 08:00~08:15"
+}
