@@ -13,12 +13,12 @@
  "title_len": 40,
  "slug": "2027-hanpa-jadongcha-baeteori-bangjeon-sijak",
  "labels": "배터리방전,자동차배터리,한파,시동불량,한국교통안전공단",
- "search_description": "2027년 1월 한파에는 자동차 배터리 방전이 잦아져요. 시동이 늦게 걸리거나 전조등이 약해지면 배터리를 의심해요. 인디케이터 색 확인, 점프 케이블 연결 순서, 실내 주차와 잔량 20~80% 같은 예방법을 정리했어요.",
- "search_description_len": 122,
- "chars_no_space": 2627,
+ "search_description": "2027년 1월 한파에 시동이 안 걸리면 차량 설명서를 먼저 확인하세요. 현대자동차 공식 설명서 기준 시동 불량 점검 순서, 방전 배터리가 얼었을 때 점프 금지, 차량별 전압과 접지 위치, 겨울철 방전 예방 습관을 정리했어요.",
+ "search_description_len": 126,
+ "chars_no_space": 3097,
  "html_file": "b07.html",
- "html_sha256": "af489eb4c39c2365d3bf02c052921e1db0c2f6bdf5362f6e7af7894a9460360f",
- "fingerprint": "85b4ef7e3fe801996874",
+ "html_sha256": "afa998ee4d826b5714102864ef6f655ce37b92ca1af50610f9d0ace57c062a85",
+ "fingerprint": "32c38d6894e1222903bb",
  "privacy_policy_url": "https://auto-maintenance-notes-kr.blogspot.com/p/blog-page_02.html",
  "images": [
   {

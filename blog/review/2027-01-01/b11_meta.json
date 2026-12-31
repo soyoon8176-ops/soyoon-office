@@ -9,16 +9,16 @@
  "blog_host": "daily-healthy-habits-kr.blogspot.com",
  "blog_url": "https://daily-healthy-habits-kr.blogspot.com",
  "lang": "ko",
- "title": "2027년 새해 습관, 1월 1일부터 3주 루틴으로 굳히는 법",
- "title_len": 34,
- "slug": "2027-saehae-seupgwan-3ju-rutin",
- "labels": "새해습관,3주루틴,습관만들기,신체활동,질병관리청",
- "search_description": "2027년 새해 습관은 1월 1일부터 작게 시작해 3주 동안 반복하는 것이 핵심이에요. 3주면 습관이 된다는 말보다 실제 연구에서 확인된 기간과, 질병관리청이 권하는 신체활동 권장량, 3주 루틴 짜는 법을 정리했어요.",
- "search_description_len": 121,
- "chars_no_space": 2491,
+ "title": "2027년 새해 작은 습관, 시작하고 오래 유지하는 법",
+ "title_len": 30,
+ "slug": "2027-saehae-jageun-seupgwan-sijak-yuji",
+ "labels": "새해습관,작은습관,습관만들기,신체활동,질병관리청",
+ "search_description": "2027년 새해에는 작은 습관 하나부터 시작해 보세요. 3주는 습관이 굳는 기한이 아니라는 연구 결과와, 질병관리청 국가건강정보포털이 권하는 신체활동 권장량, 작은 습관을 1월 1일부터 시작해 오래 유지하는 방법을 정리했어요.",
+ "search_description_len": 126,
+ "chars_no_space": 2497,
  "html_file": "b11.html",
- "html_sha256": "50a01a1c3a037db5a6af4e60d36f171473070553450b4c5da8ea0cdacab24589",
- "fingerprint": "96f2a138764e1fe39193",
+ "html_sha256": "c46ced6c4046615aeacbd74e7e02e1d3d4cb7d37f149d9851adbec0a7ffdc8e7",
+ "fingerprint": "e7714373043e263b41fb",
  "privacy_policy_url": "https://daily-healthy-habits-kr.blogspot.com/p/blog-page_03.html",
  "images": [
   {
@@ -26,11 +26,11 @@
    "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b11-1.jpg",
    "width": 1200,
    "height": 675,
-   "bytes": 168837,
-   "sha256": "5c6bdea2b36aaa256ace1f384635ff639509071211d9efcd5852c736ce79cebb",
+   "bytes": 173582,
+   "sha256": "c9a59d34350b472aa9cfc83615db58113896f28d5ac46d5372b06bbebfe0394e",
    "hook": [
     "2027년 새해 습관",
-    "1월 1일부터 3주 루틴"
+    "작은 습관 시작하고 유지하기"
    ]
   },
   {
