@@ -1,0 +1,155 @@
+{
+ "schema": "soyoon-kc-assets-manifest/v1",
+ "date": "2026-12-31",
+ "account": "kculturenote",
+ "slot_source": "maya 14:31:31 #윤니크-전체 thread 1798540258.934429 ts=1798695091.470349",
+ "source_drafts": {
+  "repo": "hyungwook3/pickle-publish-queue",
+  "path": "queue/review/kculturenote-2026-12-31/maya-05-draft.json",
+  "commit": "960ece99",
+  "blob_sha": "96f9926077ad50afd3cad455e47b4073ef96991e",
+  "sha256_local": "f58806baeffdbf11a196b6ce646fcd58b8bd191d79c302627a20e7ad1b11e120",
+  "note": "마야 원고 재작성·수정 0. 이미지만 제작. 제목 33자 · 본문 1,469자 · 태그 5. publish_at 2026-12-31T21:00:00+09:00 후보, review_only."
+ },
+ "spec": "대표 A/B 1080×1080 JPEG · 본문 2~5장 1080×1350 JPEG (2026-12-30 KC 규격 · KC31-03 동일) · 전 장 우하단 AI 활용 배지",
+ "visual_check": "6장 + 비교 시트 2장 전부 read_file 육안 검수: 한글 오탈자 0, 숫자 오기 0, 2027 미확정 수치 혼입 0, 잘림·겹침 0, 워터마크 0. 실사풍 AI 생성 배경(공식 이미지 복제 0) + Pretendard 로컬 타이포(텍스트는 이미지 생성모델이 아닌 로컬 렌더).",
+ "ai_disclosure": "전 장 이미지 생성모델로 생성한 실사풍 배경 + 텍스트 합성 → 본문·발행 시 AI 활용 표기 필요.",
+ "law_scope": "2026년 귀속 현행 법령 한정(조세특례제한법 제95조의2·시행령, 국세청 2026-12-31 안내 기준). 2027년 개정(안) 한도 1,400만원·청년 17% 확대 등 미확정 수치 일절 미사용.",
+ "status": "review_only",
+ "approval": null,
+ "queue_loaded": false,
+ "published": false,
+ "official_topic": {
+  "category_no": 1,
+  "category_label": "생활·가전 꿀팁",
+  "topic_no": null,
+  "topic_label": null,
+  "note": "원고 요청 topic_no null. 발행 전 실제 발행패널에서 공식 주제 선택·readback 필요. topic 33 임의 적용 안 함."
+ },
+ "datalab": {
+  "file": "tmp-1231-kc/datalab-1231b.xlsx (Slack F0D17RJUWHY와 동일 바이트)",
+  "sha256": "12777a9b67a61987aa81057de0ca911ec5d7a15b265c007b77a80dd24f43943f",
+  "source_url": "http://datalab.naver.com/keyword/trendResult.naver?hashKey=N_87aefdced9be2c23155679de28a8dba4",
+  "period": "일간 2026-12-01 ~ 2026-12-30 · 전체 · 합계 · 통합검색",
+  "column": "09_월세세액공제 (값 셀 H31:H37, 날짜 셀 G31:G37)",
+  "cells_12_24_to_12_30": {
+   "2026-12-24": "3.41045",
+   "2026-12-25": "2.74878",
+   "2026-12-26": "2.95306",
+   "2026-12-27": "3.55699",
+   "2026-12-28": "5.49313",
+   "2026-12-29": "4.90252",
+   "2026-12-30": "6.07042"
+  },
+  "sum_7d": "29.13535",
+  "mean_7d": "4.16219 -> 4.16 (w4.16)",
+  "last_1230": "6.07042 -> 6.07 (d6.07)",
+  "peak_in_7d": "6.07042 @2026-12-30 (30일 전체 최고이기도 함)",
+  "note": "DataLab 상대지수(배치 내 최고 100). 절대 검색량·배치 간 비교 아님. '월세' 단독 열은 XLSX에 없고 09_월세세액공제 열 값이 마야 제시 d6.07/w4.16과 정확히 일치."
+ },
+ "duplicate_check": {
+  "window": "2026-12-24 ~ 2026-12-30",
+  "published_rss": "blog.naver.com/kculturenote RSS 12/24~12/30 게시 24건(12/24 5, 12/27 5, 12/28 5, 12/29 5, 12/30 4; 12/25·12/26 0). 최신 12/30 17:35, 12/31 공개 0건.",
+  "match": 0,
+  "near_matches_reviewed": [
+   "12/24 연금저축 12월 31일 마감, 세액공제 전에 확인할 세 가지 (연금저축 세액공제 — 다른 제도)",
+   "12/28 2026년 연말정산 연금저축 IRP, 12월 31일 마감 세 가지 (연금저축 — 다른 주제)",
+   "12/30 연말정산 1월 15일 개통, 19일 동의와 22일 자료 차이 (연말정산 일정 — 월세 세액공제 아님)"
+  ],
+  "reserved_1231": "KC31-01 기초연금(held)·KC31-02 청년미래적금(held)·KC31-05 본 원고(21:00 후보, review_only) — 월세 관련 중복 0"
+ },
+ "items": [
+  {
+   "item": "KC31-05",
+   "role": "cover_A",
+   "file": "naver-2026-12-31-2100-01-thumb.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-2100-01-thumb.jpg",
+   "bytes": 211332,
+   "sha256": "aa83d7a92d645589ad92c87819b2e771aac154e3f128909f9d874e8b8308b294",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 A · 2026 월세 세액공제 / 조건·공제율·서류 정리 (사진풍 서류·계산기·열쇠·찻잔, 개인정보·기관 로고 0)"
+  },
+  {
+   "item": "KC31-05",
+   "role": "cover_B",
+   "file": "naver-2026-12-31-2100-01-thumb-alt.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-2100-01-thumb-alt.jpg",
+   "bytes": 198190,
+   "sha256": "76c3ca51aad29f17811f7991aaea6afff137c94b408dc55f7c8331ed80009aed",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 B · 2026 귀속 연말정산 · 월세 세액공제 15%·17% / 적용 조건부터 확인 / 연간 월세 한도 1천만원"
+  },
+  {
+   "item": "KC31-05",
+   "role": "body_2",
+   "file": "naver-2026-12-31-2100-02-eligibility.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-2100-02-eligibility.jpg",
+   "bytes": 300997,
+   "sha256": "9754caeeacccc91defad949b6933deb4fc99cc56d7b7d34c4c5adb4976261f5f",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "공제 대상인지 먼저 확인 — 무주택 세대·총급여 8천만원 이하 근로자, 종합소득금액 7천만원 초과 제외, 세대원 요건, 별거 배우자 추가 조건"
+  },
+  {
+   "item": "KC31-05",
+   "role": "body_3",
+   "file": "naver-2026-12-31-2100-03-housing.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-2100-03-housing.jpg",
+   "bytes": 305981,
+   "sha256": "c5330cc5f13ceb73c8554f73834c6fe18772b4bc47dbb4a60508fdceadbdeb41",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "집의 면적과 주소도 확인하세요 — 국민주택규모 또는 기준시가 4억원 이하, 자녀·손자녀 3명 이상 100㎡ 이하 또는 4억원 이하, 오피스텔·고시원, 명의·주소 일치"
+  },
+  {
+   "item": "KC31-05",
+   "role": "body_4",
+   "file": "naver-2026-12-31-2100-04-rate.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-2100-04-rate.jpg",
+   "bytes": 311969,
+   "sha256": "caceaac9e937223de60b24c931c60fb5c85eb299854cb1beb0268a1dd210251a",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "공제율 15%·17% 소득 조건이 달라요 — 17% 조건(총급여 5,500만원·종합소득 4,500만원 이하), 15% 조건, 연간 한도 1천만원, 예시 600만원→90/102만원(공제 계산액)"
+  },
+  {
+   "item": "KC31-05",
+   "role": "body_5",
+   "file": "naver-2026-12-31-2100-05-docs.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-2100-05-docs.jpg",
+   "bytes": 284036,
+   "sha256": "b1671af927f600385dbc61e98a521617f69a515a9550a93139d7e8b99ed1dc57",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "서류 세 가지부터 모아 두세요 — 주민등록표 등본·임대차계약서 사본·월세 지급 증빙, 회사 제출 절차·국세청 126"
+  }
+ ],
+ "comparison_sheets": [
+  {
+   "for": "KC31-05 대표 A (cover_A)",
+   "file": "kc31-compare-05A-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2026-12-31/kc31-05-assets/kc31-compare-05A-110-180-360.png",
+   "bytes": 250137,
+   "sha256": "0c07fd0fc6158543d7200936748a45a7f0c0bcfb29fdfa3aa131d88ce63b357e",
+   "width": 860,
+   "height": 600
+  },
+  {
+   "for": "KC31-05 대표 B (cover_B)",
+   "file": "kc31-compare-05B-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2026-12-31/kc31-05-assets/kc31-compare-05B-110-180-360.png",
+   "bytes": 216351,
+   "sha256": "5b34e13d1c38f7516d3a9bc69869052cc99e28c79be160b4a8507e2f98c3fbbb",
+   "width": 860,
+   "height": 600
+  }
+ ]
+}
