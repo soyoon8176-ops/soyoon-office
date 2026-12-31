@@ -1,0 +1,54 @@
+{
+  "schema": "ig-carousel-rev2-pages-manifest/v1",
+  "account": "soyoon8176",
+  "platform": "instagram",
+  "set": "2026-12-31 IG rev1 SOYOON(5c8be20) 최소수정 rev2 — 2027-01-01 회수분(1/1 정규 중복 집계 아님)",
+  "review_branch_commit": "9a24dca72ca5f65f430bdf0ff3e15d853e906b52",
+  "rev1_commit": "5c8be2098fc78336f6ef18c171d45288c428bbf5",
+  "status": "review_only",
+  "changes": [
+    "card1.jpg 서브 문구: 연말 고정비·자동이체 점검 순서 → 새해 고정비·자동이체 점검 순서 (변경 픽셀 영역 x58~132·y969~1009, 1080x1350 JPEG q92 4:2:0)",
+    "manuscript.md 캡션: 연말에 한 번만 점검해도 → 새해에 한 번만 점검해도",
+    "manuscript.md 해시태그: #연말정리 → #새해정리"
+  ],
+  "unchanged": [
+    "card2.jpg",
+    "card3.jpg",
+    "card4.jpg",
+    "그 외 승인 문구 전체"
+  ],
+  "files": {
+    "card1.jpg": {
+      "bytes": 288605,
+      "sha256": "b047e7fca8083edc60278fc935c9d0901b1ebf013f7843ce0787098e29745130"
+    },
+    "card2.jpg": {
+      "bytes": 385868,
+      "sha256": "b0c3220cd36c518bd9ca217ad866240abc81a90de08623543c41c58beb3db1ed"
+    },
+    "card3.jpg": {
+      "bytes": 368537,
+      "sha256": "ba257dd989a6a49e608b916cddc636bbda2bc8c76362dfd739dc66c094f640c9"
+    },
+    "card4.jpg": {
+      "bytes": 346873,
+      "sha256": "fee572c2362cde6a15b53327c3fb11c750b1367e67eb8e16ecc7375dd024680b"
+    },
+    "contact-sheet.jpg": {
+      "bytes": 451871,
+      "sha256": "71cb52ea95a46784c6149b0ea846a5c1edf909f5eb081098a46cb45e34f0faee"
+    },
+    "manuscript.md": {
+      "bytes": 1099,
+      "sha256": "52c40325cc67f362c0e9bd142dc3c58eeaeb75871feadd34c67e617c5a025ff0"
+    }
+  },
+  "urls": {
+    "card1.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-31/ig-fixedcost-soyoon8176-rev2/card1.jpg",
+    "card2.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-31/ig-fixedcost-soyoon8176-rev2/card2.jpg",
+    "card3.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-31/ig-fixedcost-soyoon8176-rev2/card3.jpg",
+    "card4.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-31/ig-fixedcost-soyoon8176-rev2/card4.jpg",
+    "contact-sheet.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-31/ig-fixedcost-soyoon8176-rev2/contact-sheet.jpg",
+    "manuscript.md": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2026-12-31/ig-fixedcost-soyoon8176-rev2/manuscript.md"
+  }
+}
