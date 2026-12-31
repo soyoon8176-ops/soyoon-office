@@ -1,0 +1,163 @@
+{
+  "date": "2027-01-01",
+  "account": "home.curate.kr",
+  "platform": "instagram",
+  "kind": "carousel",
+  "slides": [
+    {
+      "page": "1/4",
+      "title": "전자레인지 안쪽, / 언제 닦았나요?",
+      "sub": "기름때가 쌓이면 냄새·불꽃 원인",
+      "bullets": [
+        "문 안쪽·천장에 튄 기름",
+        "회전접시·링 아래 찌꺼기",
+        "회색 운모판에 낀 찌꺼기"
+      ]
+    },
+    {
+      "page": "2/4",
+      "title": "청소 전에 / 플러그부터 빼세요",
+      "sub": "열이 식은 뒤 중성세제로 닦아요",
+      "bullets": [
+        "물기 없는 손으로 플러그 빼기",
+        "중성세제 묻힌 행주로 안쪽 닦기",
+        "마른행주로 한 번 더 닦기"
+      ]
+    },
+    {
+      "page": "3/4",
+      "title": "이것만은 / 쓰지 마세요",
+      "sub": "수세미·시너는 손상과 냄새의 원인",
+      "bullets": [
+        "철·거친 수세미 쓰지 않기",
+        "벤젠·시너·알코올로 닦지 않기",
+        "식초·구연산은 닦은 뒤 마른행주로"
+      ]
+    },
+    {
+      "page": "4/4",
+      "title": "접시와 회전링까지 / 같이 씻어 주세요",
+      "sub": "접시·링·운모판, 빠뜨리지 마세요",
+      "bullets": [
+        "회전접시는 식힌 뒤 중성세제로",
+        "회전링·회전축 찌꺼기 제거",
+        "운모판은 떼지 말고 행주로"
+      ],
+      "footer": [
+        "정기 청소로 불꽃·화재 예방",
+        "저장해 두고 다음 청소 때 보기"
+      ]
+    }
+  ],
+  "status": "review_only",
+  "reservation": null,
+  "queue_inserted": false,
+  "affiliate_links": false,
+  "topic": "전자레인지 안쪽 청소 — 전원 차단·중성세제·금지 도구·접시/운모판",
+  "hook": "전자레인지 안쪽, 언제 닦았나요?",
+  "character": {
+    "name": "채원",
+    "type": "AI 인플루언서",
+    "reference": "soyoon-office social/img/2026-12-31/ig-home-curate-e7f6dc6 (2026-12-31 승인본, 동일 인물)"
+  },
+  "spec": {
+    "width": 1080,
+    "height": 1350,
+    "format": "JPEG",
+    "quality": 95,
+    "subsampling": "4:4:4",
+    "color": "RGB/sRGB",
+    "margins": {
+      "side": 60,
+      "top": 80,
+      "bottom": 80
+    },
+    "badge": "top-right 1/4~4/4 pill, right edge x=1016, top y=46",
+    "ai_label": "bottom-right \"AI 활용\", right edge x=1016, bottom y=1318",
+    "text_left": 60,
+    "text_bottom": 1262
+  },
+  "sources": [
+    {
+      "name": "LG전자 FAQ — 전자레인지",
+      "url": "https://www.lge.co.kr/story/faq/microwaves-faq",
+      "http": 200
+    },
+    {
+      "name": "LG전자 전자레인지 사용설명서 MW250PAS·MW250PES",
+      "url": "https://www.lge.co.kr/upload/PDF/CVZ/21589/1011221504_MFL30378979_Final.pdf",
+      "http": 200
+    },
+    {
+      "name": "삼성전자서비스 — 레인지(오븐) 사용 후 청소",
+      "url": "https://www.samsungsvc.co.kr/solution/28299",
+      "http": 200
+    },
+    {
+      "name": "식약처 카드뉴스 — 조리용 기구 안전하게 사용하세요",
+      "url": "https://www.mfds.go.kr/brd/m_580/view.do?seq=177",
+      "http": 200
+    }
+  ],
+  "datalab": {
+    "daily": {
+      "file": "datalab-home-microwave-daily-20261201-20261231.xlsx",
+      "sha256": "f651ebb766e80d057516906e20c664ad5fbcab1fcfb47ab34f6a0ec2b6b6c357",
+      "bytes": 5281,
+      "range": "2026-12-01~2026-12-30 (12/31 row all-zero 미반영 제외)",
+      "hashKey": "N_a72b7485340af0fa52eaa3174f9369c8"
+    },
+    "weekly": {
+      "file": "datalab-home-microwave-weekly-202610-202612.xlsx",
+      "sha256": "b11c7447e004eb803a44e667b43b28604a73b2171bdaa394da7c3a8dc79c15bc",
+      "bytes": 4439,
+      "range": "2026-10~2026-12 (latest confirmed week 12/21)",
+      "hashKey": "N_d4b31a2bfd9bf2d562791c32161d7db8"
+    }
+  },
+  "dedupe": {
+    "ledger_7d": "12/25~12/31 248건 대조 — 전자레인지 내부 청소 0건",
+    "published": "home.curate.kr 7일 공개 21건(IG 5·Threads 16) — 0건",
+    "reserved_1_1": [
+      "IG e7f6dc6 수건 쉰내 08:40",
+      "Threads HOME-01 냉동실 성에 12:45",
+      "Threads HOME-02 종이팩 분리배출 08:45"
+    ]
+  },
+  "files": {
+    "card1.jpg": {
+      "sha256": "97f0968417edffecbf622061a45bccb197072034a8124fb5d93af8dd2687689a",
+      "bytes": 596295,
+      "width": 1080,
+      "height": 1350,
+      "page": "1/4"
+    },
+    "card2.jpg": {
+      "sha256": "eebe278964ceb29102eb446c775e45dc809c43f8e785c865797c0290bf35cdc7",
+      "bytes": 540920,
+      "width": 1080,
+      "height": 1350,
+      "page": "2/4"
+    },
+    "card3.jpg": {
+      "sha256": "264a247adedd2f1d816bb4b0fd296c35e1d957ebb4acefffccb6e8889d41fa3d",
+      "bytes": 629774,
+      "width": 1080,
+      "height": 1350,
+      "page": "3/4"
+    },
+    "card4.jpg": {
+      "sha256": "5cd012108f2c78c469d89e2805d2ea2a7d95a589f07cf3c4cef4294fedcb1f51",
+      "bytes": 609214,
+      "width": 1080,
+      "height": 1350,
+      "page": "4/4"
+    },
+    "contact-sheet.jpg": {
+      "sha256": "22cb7abc51f754c60f2d584aba78cbfe34b2919946507cec50b7c405fb6b2169",
+      "bytes": 285362,
+      "width": 1440,
+      "height": 450
+    }
+  }
+}
