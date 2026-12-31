@@ -1,0 +1,301 @@
+{
+ "schema": "soyoon-kc-assets-manifest/v1",
+ "date": "2027-01-01",
+ "account": "kculturenote",
+ "item": "KC270101-01",
+ "kind": "replacement_independent_topic",
+ "replacement_reason": "기존 KC270101-01(자동차세 연납 약 4.57%, 1월 16일~2월 1일 지역별 공고)이 윤니크 12/27 공개글 https://blog.naver.com/yooniquesalon/224532602724 「자동차세 연납 신청 2027년 기간과 공제율 확인 기준 3가지」와 같은 검색 의도로 중복 확정(마야 2027-01-01 07:07:43 ts=1798754863.476329). 기존 draft·packet·네이버 예약 224538861184 무변경, 교체 실물만 별도 파일 제출(review_only·HOLD·예약/큐 0)",
+ "title": "2027 국가장학금 1차 신청 1월 7일 마감, 달라진 5구간 금액",
+ "title_len": 37,
+ "title_candidates": [
+  "2027 국가장학금 1차 신청 1월 7일 마감, 달라진 5구간 금액",
+  "국가장학금 1차 신청 1월 7일 마감, 2027년 달라진 5구간",
+  "2027 국가장학금 1차 신청, 1월 7일 마감 전 확인할 3가지"
+ ],
+ "body_chars_incl_nl": 1351,
+ "body_chars_excl_nl": 1321,
+ "paragraphs": 31,
+ "tags": [
+  "국가장학금",
+  "국가장학금1차신청",
+  "2027국가장학금",
+  "지방국립대전액장학금",
+  "학자금지원구간"
+ ],
+ "category_no": 1,
+ "topic_no": null,
+ "status": "review_only",
+ "approval": null,
+ "source_drafts": {
+  "repo": "hyungwook3/pickle-publish-queue",
+  "commit": "a29652cabd34fc136d8b8ab4000fe3219938a73b",
+  "commit_short": "a29652c",
+  "files": [
+   {
+    "path": "queue/review/kculturenote-2027-01-01/kc01-01-replacement-20270101-draft.json",
+    "blob_sha": "5bfd394f7ef6ec50ac8483685fbc4510bc09433e",
+    "bytes": 10751,
+    "sha256_local": "45140e12585a27d02a04194b3f0d29a286bf21b6af5d35c69733d2236f10b9dc",
+    "note": "KC270101-01 10:30 교체 원고 · 제목 37자 「2027 국가장학금 1차 신청 1월 7일 마감, 달라진 5구간 금액」 · 본문 1,351자(줄바꿈 포함)/1,321자(제외) 31문단 · 출처 8 · 태그 5"
+   }
+  ]
+ },
+ "spec": "대표 A 1080×1080 JPEG · 본문 2~5장 1080×1350 JPEG · 전 장 우하단 'AI 활용' 배지 · 실사풍 AI 배경 + Pretendard 로컬 타이포",
+ "images": [
+  {
+   "order": 1,
+   "slot": "대표 A",
+   "role": "cover_A",
+   "file": "naver-2027-01-01-1030-gsk-01-thumb.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1030-gsk-01-thumb.jpg",
+   "sha256": "535315d3bf4e8c709383fbf66b29a3ca3a4e58a44aa0dcfcf657b3facdab3bfd",
+   "bytes": 217238,
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "겨울 아침 책상(노트북·머그·휴대폰) + 상단 '2027년 1학기 국가장학금' 라벨 + 큰 제목 '국가장학금 1차 신청 / 1월 7일 마감'",
+   "adopted": true
+  },
+  {
+   "order": 2,
+   "slot": "본문 2",
+   "role": "body_2",
+   "file": "naver-2027-01-01-1030-gsk-02-schedule.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1030-gsk-02-schedule.jpg",
+   "sha256": "985dee604fc94b5b93b179ae857289d9c5cbf3135170a2349aaabf44312cfd41",
+   "bytes": 257109,
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "신청 기간과 서류 마감 — 1차 11/24 9시~1/7(목) 18시, 서류·가구원 동의 1/14(목) 18시, 2차 2/2~3/16(신입·복학생)",
+   "adopted": true
+  },
+  {
+   "order": 3,
+   "slot": "본문 3",
+   "role": "body_3",
+   "file": "naver-2027-01-01-1030-gsk-03-who.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1030-gsk-03-who.jpg",
+   "sha256": "f26373a3ab65dd3c563ec6f52f04a72928c6526ca237b36460a5bac39f6426b7",
+   "bytes": 356977,
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "누가 신청할 수 있나요 — 신입생(고3·재수생)·재학생·복학생·편입·재입학생, 예비 신입생 합격 전 신청, 재학생 1차 원칙·2회 구제신청",
+   "adopted": true
+  },
+  {
+   "order": 4,
+   "slot": "본문 4",
+   "role": "body_4",
+   "file": "naver-2027-01-01-1030-gsk-04-money.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1030-gsk-04-money.jpg",
+   "sha256": "361714fa6923feefde948d8238db70fb5603289263f6a85324cd18a47abbe12c",
+   "bytes": 285995,
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "2027년 5구간 금액 — Ⅰ유형 가 600·나 440·다 360·라 100만 원, 마 미지원, 기초·차상위 전액, 다자녀 첫째·둘째 610·505·465·135만 원, 셋째 이상 다 구간까지 전액·라 200만 원",
+   "adopted": true
+  },
+  {
+   "order": 5,
+   "slot": "본문 5",
+   "role": "body_5",
+   "file": "naver-2027-01-01-1030-gsk-05-apply.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1030-gsk-05-apply.jpg",
+   "sha256": "372b69aab38e992c4e5d01ecaa3b75fba6490ca50e064f92ff6e0f8fdf632122",
+   "bytes": 273532,
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "지방 국립대·신청 방법 — 지방 국립대 30개교 신입생 등록금 전액, 의약학·수도권 등 제외, 추가 지원 약정 동의, kosaf.go.kr·앱 본인 신청, 재학생 12학점·80점 이상, 상담 1599-2000",
+   "adopted": true
+  }
+ ],
+ "visual_check": "5장 read_file 육안 검수: 한글 오탈자 0, 숫자 오기 0, 잘림·겹침 0, 배지 5/5. AI 원본 배경에 글자·인물·로고 0.",
+ "sources": [
+  {
+   "name": "교육부 보도자료 2026-11-23 「신청은 미리! 등록금 걱정은 멀리! 2027학년도 1학기 국가장학금 신청하세요」",
+   "url": "https://www.moe.go.kr/boardCnts/viewRenew.do?boardID=294&boardSeq=107785&lev=0",
+   "http": 200,
+   "bytes": 163947,
+   "attachment": "boardCnts/fileDown.do fileSeq=dd101aead50de924c131859fe9c0b92c (hwpx 380,555B, HTTP 200, 원문 직접 확인)"
+  },
+  {
+   "name": "정책브리핑 보도자료 전재(교육부 2026-11-23)",
+   "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790348",
+   "http": 200,
+   "bytes": 147322
+  },
+  {
+   "name": "정책브리핑 카드뉴스 2026-11-24 「국가장학금 지원, 오늘부터 신청하세요!」",
+   "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148976349",
+   "http": 200,
+   "bytes": 164091
+  },
+  {
+   "name": "국민콜110 FAQ 2026-11-23 「2027년 1학기 1차 국가장학금 신청」",
+   "url": "https://110.go.kr/data/counselView.do?curPage=1&num=A01_721202",
+   "http": 200,
+   "bytes": 33716
+  },
+  {
+   "name": "정책브리핑 정책기자단 2026-12-30 「새내기 대학생 주목!…2027학년도 1학기 국가장학금 1차 신청하세요」",
+   "url": "https://www.korea.kr/news/reporterView.do?newsId=148977406",
+   "http": 200,
+   "bytes": 168749
+  },
+  {
+   "name": "한국장학재단 누리집",
+   "url": "https://www.kosaf.go.kr/ko/main.do",
+   "http": 200,
+   "bytes": 39770
+  },
+  {
+   "name": "국립창원대 2027년 지방국립대학 전액 장학금 제도 안내",
+   "url": "http://app.changwon.ac.kr/board/detail.do?bno=5849&cateno=null&midx=104&pageIndex=1&postno=1444683",
+   "http": 200,
+   "bytes": 96274
+  },
+  {
+   "name": "방송대 2027년 1학기 국가장학금 1차 신청 안내",
+   "url": "https://cs.knou.ac.kr/bbs/knou/51/823354/artclView.do",
+   "http": 200,
+   "bytes": 135753
+  },
+  {
+   "name": "국립군산대 2027학년도 1학기 국가장학금 1차 신청 안내",
+   "url": "https://www.kunsan.ac.kr/board/view.kunsan?boardId=BBS_0000009&dataSid=1389952&menuCd=DOM_000000105001002000",
+   "http": 200,
+   "bytes": 134542
+  }
+ ],
+ "datalab": {
+  "collected_at": "2027-01-01 07:42~07:50 KST (12/31 미반영, 전일 12/30까지)",
+  "daily": {
+   "hashKey": "N_6a7cc8dd07b7de1efcfea882504876d4",
+   "range": "2026-12-01~2026-12-30",
+   "unit": "date",
+   "xlsx": "datalab-2027-01-01-gsk-daily-20261201-20261230.xlsx",
+   "xlsx_sha256": "ea40cd721e42370f36897fdf5dc90a8b690869b3bbbe3054df0fb3caa98647d8",
+   "xlsx_bytes": 5723,
+   "url": "http://datalab.naver.com/keyword/trendResult.naver?hashKey=N_6a7cc8dd07b7de1efcfea882504876d4",
+   "stats": {
+    "01_국가장학금": {
+     "last": 97.36184,
+     "last_date": "2026-12-30",
+     "avg_7d": 69.89,
+     "avg_14d": 54.35,
+     "peak": [
+      "2026-12-29",
+      100.0
+     ],
+     "series_1224_1230": {
+      "2026-12-24": 50.89258,
+      "2026-12-25": 41.25388,
+      "2026-12-26": 48.07774,
+      "2026-12-27": 54.44464,
+      "2026-12-28": 97.20952,
+      "2026-12-29": 100.0,
+      "2026-12-30": 97.36184
+     }
+    },
+    "02_국가장학금신청": {
+     "last": 49.1135,
+     "last_date": "2026-12-30",
+     "avg_7d": 38.01,
+     "avg_14d": 41.99,
+     "peak": [
+      "2026-12-21",
+      71.3276
+     ],
+     "series_1224_1230": {
+      "2026-12-24": 39.82209,
+      "2026-12-25": 21.97038,
+      "2026-12-26": 24.26734,
+      "2026-12-27": 29.96405,
+      "2026-12-28": 48.74185,
+      "2026-12-29": 52.19642,
+      "2026-12-30": 49.1135
+     }
+    },
+    "03_국가장학금1차": {
+     "last": 0.50569,
+     "last_date": "2026-12-30",
+     "avg_7d": 0.38,
+     "avg_14d": 0.34,
+     "peak": [
+      "2026-12-01",
+      0.53616
+     ],
+     "series_1224_1230": {
+      "2026-12-24": 0.37165,
+      "2026-12-25": 0.28026,
+      "2026-12-26": 0.14013,
+      "2026-12-27": 0.35947,
+      "2026-12-28": 0.51788,
+      "2026-12-29": 0.46304,
+      "2026-12-30": 0.50569
+     }
+    },
+    "04_국가장학금소득분위": {
+     "last": 6.98227,
+     "last_date": "2026-12-30",
+     "avg_7d": 5.45,
+     "avg_14d": 5.12,
+     "peak": [
+      "2026-12-29",
+      7.69511
+     ],
+     "series_1224_1230": {
+      "2026-12-24": 5.12398,
+      "2026-12-25": 3.68,
+      "2026-12-26": 3.80186,
+      "2026-12-27": 4.22835,
+      "2026-12-28": 6.66544,
+      "2026-12-29": 7.69511,
+      "2026-12-30": 6.98227
+     }
+    },
+    "05_지방국립대장학금": {
+     "last": 0.34119,
+     "last_date": "2026-12-30",
+     "avg_7d": 0.25,
+     "avg_14d": 0.21,
+     "peak": [
+      "2026-12-29",
+      0.46304
+     ],
+     "series_1224_1230": {
+      "2026-12-24": 0.22543,
+      "2026-12-25": 0.0792,
+      "2026-12-26": 0.14013,
+      "2026-12-27": 0.14013,
+      "2026-12-28": 0.38993,
+      "2026-12-29": 0.46304,
+      "2026-12-30": 0.34119
+     }
+    }
+   }
+  },
+  "weekly": {
+   "hashKey": "N_3986086e8281ca809bbb2e758295d7ec",
+   "range": "2026-10~2026-12 (주간 시작일 기준 10-05~12-21)",
+   "unit": "week",
+   "xlsx": "datalab-2027-01-01-gsk-weekly-202610-202612.xlsx",
+   "xlsx_sha256": "a3888d1731594b54421e3a70ff6e0b14408860033ca707d1e87157095e36fc03",
+   "xlsx_bytes": 4544,
+   "url": "http://datalab.naver.com/keyword/trendResult.naver?hashKey=N_3986086e8281ca809bbb2e758295d7ec",
+   "note": "01_국가장학금: 11-23주 100(배치 최고) → 11-30 42.63 → 12-07 30.50 → 12-14 28.29 → 12-21 39.97 / 12-21주 02_국가장학금신청 33.94·04 3.86·03 0.25·05 0.15"
+  },
+  "unit_note": "통검 합계·배치 내 최고=100 상대지수(절대 검색량 아님)"
+ },
+ "duplicate_check": {
+  "window": "2026-12-24 ~ 2027-01-01",
+  "rss": "kculturenote·yooniquesalon·hyungwook3 RSS 각 50건(2027-01-01 07:35 KST 200) 제목 전수 — 장학·학자금·등록금·소득분위·한국장학재단 0건",
+  "scheduled_1_1": "KC270101-02 설 기차표 / 03 정부24 내 지갑 / 04 심근경색·뇌졸중 / 05 임플란트 2개, 윤니크 11편(앞머리·패딩·근로장려금·세탁기건조기·굴·운전면허갱신·여수·차량배터리·홈트·티빙·공휴일), hyungwook3 K컬처, WP 머리, Threads·IG·Blogger 11곳, X 정규 후보와 중복 0건"
+ },
+ "created_by": "소윤짱피클",
+ "created_at": "2027-01-01T07:55:00+09:00"
+}
