@@ -1,0 +1,91 @@
+{
+  "schema": "ig-carousel-review-manifest/v1",
+  "account": "tripbudgetnote",
+  "handle": "@tripbudgetnote",
+  "platform": "instagram",
+  "title": "2027-01-01 TRIP 교체 1안 rev2 — 면세 한도 800달러·면세점 구매 합산·가족 1개 물품 합산 불가 (4장, card2·card4·캡션 최소 수정)",
+  "status": "review_only",
+  "approval": null,
+  "queue_written": false,
+  "reserved": false,
+  "published": false,
+  "affiliate_links": 0,
+  "content_type": "info_no_affiliate",
+  "created_at_kst": "2027-01-01T04:25:00+09:00",
+  "brief": "handoffs/✏️-trip-면세-rev2-최소-수정-card2-4-캡션-재제출/plan.md (마야 2027-01-01 04:11:25 Slack #윤니크-전체 thread_ts=1798540258.934429 ts=1798744285.540019)",
+  "character": {
+    "name": "다인",
+    "anchor": "work/ig-1228-trip-dain/ref-face.jpg (tripbudgetnote 기존 승인 캐릭터)"
+  },
+  "spec": {
+    "canvas": "1080x1350",
+    "aspect": "4:5",
+    "format": "JPEG",
+    "slides": 4,
+    "page_badge": "우상단 1/4~4/4 (우측 x=1016, y=46, pill 58px)",
+    "ai_badge": "우하단 AI 활용 pill (우측 x=1016, 하단 y=1318)",
+    "safe_margin": {
+      "x0": 60,
+      "x1": 1016,
+      "y0": 80,
+      "y1": 1262
+    },
+    "font": "Noto Sans KR (Black/Bold/SemiBold/Medium)",
+    "single_color_text_card": false,
+    "real_photo_all_slides": true
+  },
+  "files": {
+    "card1.jpg": {
+      "bytes": 594581,
+      "sha256": "4b16ba1c49e084d94c8100580e34870c3563a5e5bfe97097aeb648e58b92654d"
+    },
+    "card2.jpg": {
+      "bytes": 583740,
+      "sha256": "5a8c47de8861dde47c086e04aa0b73935546d7f0d4882f4af659101a6fb8e739"
+    },
+    "card3.jpg": {
+      "bytes": 670358,
+      "sha256": "a915cd3af56a5576ee0a80b6866922d9520ae90e9f133e149c8a1b054cfd6596"
+    },
+    "card4.jpg": {
+      "bytes": 622727,
+      "sha256": "12b65941eb857bb0891f9be4e8497f53a26c76e7ff17f6a603b119867f0f0b7e"
+    },
+    "contact-sheet.jpg": {
+      "bytes": 333021,
+      "sha256": "5495151104559f263b43a386475b8493396a90a249d559cf968f4e9cbd3ddc66"
+    },
+    "manuscript.md": {
+      "bytes": 10717,
+      "sha256": "f1ab2278b037e49d82223f3bf02627df016ad6cc11e04a23ac143fd2d6d610db"
+    }
+  },
+  "urls": {
+    "card1.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev2/card1.jpg",
+    "card2.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev2/card2.jpg",
+    "card3.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev2/card3.jpg",
+    "card4.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev2/card4.jpg",
+    "contact-sheet.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev2/contact-sheet.jpg",
+    "manuscript.md": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev2/manuscript.md",
+    "manifest.json": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-trip-dutyfree-rev2/manifest.json"
+  },
+  "revision": {
+    "rev": "rev2",
+    "based_on": "rev1 (soyoon8176-ops/soyoon-office main b943f98, review branch a48453c)",
+    "changed": [
+      "card2.jpg",
+      "card4.jpg",
+      "contact-sheet.jpg",
+      "manuscript.md"
+    ],
+    "unchanged_bytes_identical": [
+      "card1.jpg",
+      "card3.jpg"
+    ],
+    "changes": {
+      "card2.jpg": "불릿3 '입국장 인도장·국내 면세점 물품 먼저 공제' → '입국장 인도장·보세판매장 내국물품 우선 공제' (관세청고시 제2026-16호 제18조② 조건 명시)",
+      "card4.jpg": "제목2 '미신고 40%, 2년 내 2회 60%' → '미신고 40%, 반복 시 60%' / 불릿2 '19세 미만은 술·담배 면세 없어요' → '입국일 기준 소급 2년 내 가산세 징수 2회 이상 60%' / 하단 안내 '별도 한도 세부 요건(연령 등)은 관세청 안내 확인' 추가",
+      "manuscript.md": "캡션 공제 순서(보세판매장·입국장 인도장 내국물품 우선), 반복 미신고 60%(입국일 기준 소급 2년 내 가산세 징수 2회 이상), 19세 미만 예외(19세 되는 해 1/1 맞이한 사람 제외, 시행규칙 제48조③), 공식 링크 2개 추가"
+    }
+  }
+}
