@@ -1,0 +1,121 @@
+{
+ "schema": "soyoon-kc-assets-manifest/v1",
+ "date": "2026-12-31",
+ "account": "kculturenote",
+ "slot_source": "maya 12:01:01 #윤니크-전체 thread 1798540258.934429",
+ "source_drafts": {
+  "repo": "hyungwook3/pickle-publish-queue",
+  "path": "queue/review/kculturenote-2026-12-31/maya-03-draft.json",
+  "commit": "6bc48845",
+  "blob_sha": "311385875ebd5b6dad7235c96ef0b36b2dc6419b",
+  "note": "마야 원고 재작성·수정 0. 이미지만 제작. publish_at 2026-12-31T18:00:00+09:00 후보, review_only."
+ },
+ "spec": "대표 A/B 1080×1080 JPEG · 본문 2~5장 1080×1350 JPEG (2026-12-30 KC 규격 동일) · 전 장 우하단 AI 활용 배지",
+ "visual_check": "6장 전부 육안 검수: 한글 오탈자 0, 숫자 오기 0, 잘림·겹침 0, 워터마크 0. 실사풍 AI 생성 배경(공식 이미지 복제 0) + Pretendard 타이포그래피(텍스트는 이미지 생성모델이 아닌 로컬 렌더).",
+ "ai_disclosure": "전 장 이미지 생성모델로 생성한 실사풍 배경 + 텍스트 합성 → 본문·발행 시 AI 활용 표기 필요.",
+ "status": "review_only",
+ "approval": null,
+ "queue_loaded": false,
+ "published": false,
+ "official_topic": {
+  "category_no": 1,
+  "category_label": "생활·가전 꿀팁",
+  "topic_no": null,
+  "topic_label": null,
+  "note": "원고 요청 topic_no null. 공식 생활 주제 번호는 저장소·문서·과거 큐에서 cat1 단일 확정값 미확인 — topic 33 임의 적용 안 함. 발행 전 실제 발행패널에서 공식 주제 선택·readback 필요."
+ },
+ "items": [
+  {
+   "item": "KC31-03",
+   "role": "cover_A",
+   "file": "naver-2026-12-31-1800-01-thumb.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-1800-01-thumb.jpg",
+   "bytes": 227255,
+   "sha256": "1b118fda49759507788f0c4a4ac5af6a652f4d3ff80a7d3de1b6a51172b8ac50",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 A · 수도계량기 동파 예방 / 한파 전 확인할 것 (AI 설명용 보호함·담요)"
+  },
+  {
+   "item": "KC31-03",
+   "role": "cover_B",
+   "file": "naver-2026-12-31-1800-01-thumb-alt.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-1800-01-thumb-alt.jpg",
+   "bytes": 223493,
+   "sha256": "587fd1687fd9d5bcfffcecc808a83b84a0cb7fa058806f0a132fe725984511f5",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 B · 얼었다면 뜨거운 물 금지 · 50도 이상 피하기 / 미지근한 물부터 서서히"
+  },
+  {
+   "item": "KC31-03",
+   "role": "body_2",
+   "file": "naver-2026-12-31-1800-02-box.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-1800-02-box.jpg",
+   "bytes": 413352,
+   "sha256": "76a1c46127899f2ec5e798065fb1ab3823ba7e92e656825e56c0bc630415c30f",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "보호함·노출 수도관 먼저 확인 — 보온재·뚜껑·베란다 외부관·관리사무소 문의"
+  },
+  {
+   "item": "KC31-03",
+   "role": "body_3",
+   "file": "naver-2026-12-31-1800-03-stages.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-1800-03-stages.jpg",
+   "bytes": 352293,
+   "sha256": "a7ce8de14cb8de3f3d03d2373a5479c7d5636f4415bab33213dcb97fc9e1bd28",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "서울 기준 동파 위험 4단계 — 영하 5/10/15도, 경계·심각 이틀 이상 지속 조건과 물 조금씩 흐르게"
+  },
+  {
+   "item": "KC31-03",
+   "role": "body_4",
+   "file": "naver-2026-12-31-1800-04-frozen.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-1800-04-frozen.jpg",
+   "bytes": 340820,
+   "sha256": "aa6ce15f4198a0a7c7b851ad662c017ca4c1730c059b0b5b6d7be1dc33da356d",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "이미 얼었다면 — 다른 수도꼭지·관리실 확인, 따뜻한 수건, 50도 이상 피하기, 파손 의심 시 수도기관"
+  },
+  {
+   "item": "KC31-03",
+   "role": "body_5",
+   "file": "naver-2026-12-31-1800-05-outing.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2026-12-31/naver-2026-12-31-1800-05-outing.jpg",
+   "bytes": 308494,
+   "sha256": "94546b722b65a6202ef1cbd0f67c3e54de9da9760a0e54430c3e8cfbe3d8a23c",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "외출 전 마지막 확인 체크리스트 — 보온재·뚜껑·노출관·기온 예보·서울 120/타지역 관할 수도기관"
+  }
+ ],
+ "comparison_sheets": [
+  {
+   "for": "KC31-03 대표 A (cover_A)",
+   "file": "kc31-compare-03A-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2026-12-31/kc31-03-assets/kc31-compare-03A-110-180-360.png",
+   "bytes": 260393,
+   "sha256": "eb38cbd6c5be4416b6e16eff1d01c9a0e7193b48019408f8b4b366d164ab5bb2",
+   "width": 860,
+   "height": 600
+  },
+  {
+   "for": "KC31-03 대표 B (cover_B)",
+   "file": "kc31-compare-03B-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2026-12-31/kc31-03-assets/kc31-compare-03B-110-180-360.png",
+   "bytes": 234089,
+   "sha256": "735e58082a226a8bf8d88d609df1af8a6478eefc6b2ea9d661b572c5eab4fc78",
+   "width": 860,
+   "height": 600
+  }
+ ]
+}
