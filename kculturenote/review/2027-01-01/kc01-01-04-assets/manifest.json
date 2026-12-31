@@ -1,0 +1,304 @@
+{
+ "schema": "soyoon-kc-assets-manifest/v1",
+ "date": "2027-01-01",
+ "account": "kculturenote",
+ "item": "KC270101-01·04",
+ "slot_source": "마야 15:12 판정 #윤니크-전체 thread 1798540258.934429 ts=1798697610.366259 (1/1 후보 5개 선제 준비 가능·실측 보강·공식 원문 첨부)",
+ "source_drafts": {
+  "repo": "hyungwook3/pickle-publish-queue",
+  "commit": "3920832b6f59150de0b5bf6646c6178e9bba8a58",
+  "commit_short": "3920832",
+  "files": [
+   {
+    "path": "queue/review/kculturenote-2027-01-01/kc01-01-draft.json",
+    "blob_sha": "59c7c256b474398006aae35ff2948b933fb3cd09",
+    "bytes": 7694,
+    "sha256_local": "d09a1bfeeaf3a4a978cabc35ef1633e6fff01a10ff518606a59915d62ebf4d1b",
+    "note": "KC270101-01 자동차세 연납 · 제목 36자 · 본문 1,366자(줄바꿈 포함)/1,342자(제외) 25문단 · 출처 4 · 태그 5 · publish_at 2027-01-01T10:30:00+09:00 후보 · review_only"
+   },
+   {
+    "path": "queue/review/kculturenote-2027-01-01/kc01-04-draft.json",
+    "blob_sha": "30222a1866a86cdd0577e99165a2bf17d9141f68",
+    "bytes": 8472,
+    "sha256_local": "83f6104c9a9afdf0f952b9a4409699e17bd73825473c33f5892175121c5398f7",
+    "note": "KC270101-04 심근경색·뇌졸중 · 제목 34자 · 본문 1,338자(줄바꿈 포함)/1,307자(제외) 32문단 · 출처 3 · 태그 5 · publish_at 2027-01-01T17:30:00+09:00 후보 · review_only"
+   }
+  ]
+ },
+ "spec": "대표 A/B 1080×1080 JPEG · 본문 2~5장 1080×1350 JPEG (KC31-03·04·05 동일 규격) · 전 장 우하단 AI 활용 배지 · 편당 대표 A/B+본문 4장=6장, 2편 12장",
+ "visual_check": "12장 + 비교 시트 4장 전부 read_file 육안 검수: 한글 오탈자 0, 숫자 오기 0, 잘림·겹침 0, 워터마크 0, 우하단 'AI 활용' 배지 12/12 확인. 01: 110px에서 대표 A '자동차세 연납 / 4.57% 공제' 판독, 대표 B '1월 16일~2월 1일' 판독. 04: 110px에서 대표 A '심근경색·뇌졸중 / 갑자기 나타나면 119' 판독, 대표 B '갑자기 나타나면' 판독. 실사풍 AI 생성 배경(공식 이미지 복제 0) + Pretendard 로컬 타이포(텍스트는 이미지 생성모델이 아닌 로컬 렌더).",
+ "ai_disclosure": "전 장 이미지 생성모델로 생성한 실사풍 배경 + 텍스트 합성 → 본문·발행 시 AI 활용 표기 필요. 두 원고 말미에 '이 글의 사진은 AI로 만든 이미지예요.' 고지 포함.",
+ "safety_scope": "01: 2027년 수치는 세종특별자치시(2026-12-28)·영동군(2026-12-21) 공고 원문 그대로(1.16~2.1·약 4.57%·3월 3.76%·6월 2.52%·9월 1.25%). 서울시 2027년 안내 공고는 확인 시점 미게시로 기간·공제율 단정 금지, 이용 경로(이택스·STAX)만 서울시 안내 기준. 04: 질병관리청 2026-02-10 보도참고자료의 조기증상(뇌졸중 5·심근경색 4)·대응 요령 6가지·지체 없이 119·직접 운전 금지 원문 기준, 2025 지역사회건강조사 인지율 60.7/51.5는 출처 표기와 함께만 사용, 진단·건강 상담 대체 아님 단서 본문·이미지 포함. 두 편 모두 '수요 실측'은 DataLab 상대지수만 표기, 절대 검색량·급상승 단정 금지.",
+ "status": "review_only",
+ "approval": null,
+ "queue_loaded": false,
+ "scheduled": false,
+ "published": false,
+ "official_topic": {
+  "category_no": 1,
+  "category_label": "생활·가전 꿀팁",
+  "topic_no": null,
+  "topic_label": null,
+  "note": "두 원고 모두 topic_no null. 실제 발행 패널에서 공식 주제 확인 전까지 미확정 HOLD. topic 33 등 임의 적용 금지."
+ },
+ "datalab": {
+  "file": "tmp-1231-kc/k0101/datalab-0101-0104.xlsx",
+  "sha256": "46a5b1ea1b81186029a789936fe8fc5ae0231153c5715409e2d0fee9cead5fe8",
+  "source_url": "http://datalab.naver.com/keyword/trendResult.naver?hashKey=N_a44079445d89ae4f2dced2ae62fac685",
+  "period": "일간 2026-12-01 ~ 2026-12-30 · 통검 · 합계",
+  "batch_max_100": "02_자동차세 2026-12-12 = 100 (배치 내 상대지수)",
+  "groups": {
+   "01_자동차세연납": {
+    "daily_12_24_to_12_30": {
+     "2026-12-24": "19.11",
+     "2026-12-25": "11.61",
+     "2026-12-26": "11.90",
+     "2026-12-27": "14.55",
+     "2026-12-28": "27.38",
+     "2026-12-29": "29.34",
+     "2026-12-30": "26.93"
+    },
+    "mean_7d": "20.1174 -> 20.12",
+    "last_1230": "26.93422 -> 26.93",
+    "peak_7d": "29.33932 @2026-12-29",
+    "classification": "연말·연초 세금 검색형 (상대지수)"
+   },
+   "03_심근경색": {
+    "daily_12_24_to_12_30": {
+     "2026-12-24": "9.07",
+     "2026-12-25": "7.37",
+     "2026-12-26": "8.05",
+     "2026-12-27": "7.61",
+     "2026-12-28": "11.70",
+     "2026-12-29": "10.49",
+     "2026-12-30": "10.58"
+    },
+    "mean_7d": "9.2665 -> 9.27",
+    "last_1230": "10.58388 -> 10.58",
+    "classification": "겨울철 건강 계절 검색형 (상대지수)"
+   },
+   "04_뇌졸중": {
+    "daily_12_24_to_12_30": {
+     "2026-12-24": "6.69",
+     "2026-12-25": "6.83",
+     "2026-12-26": "6.33",
+     "2026-12-27": "6.09",
+     "2026-12-28": "8.32",
+     "2026-12-29": "7.78",
+     "2026-12-30": "7.84"
+    },
+    "mean_7d": "7.1263 -> 7.13",
+    "last_1230": "7.8383 -> 7.84",
+    "classification": "겨울철 건강 계절 검색형 (상대지수)"
+   },
+   "02_자동차세": {
+    "mean_7d": "63.0428 -> 63.04",
+    "last_1230": "94.84207 -> 94.84",
+    "classification": "참고(배치 최고 100 기준)"
+   },
+   "05_심근경색증": {
+    "mean_7d": "0.1697 -> 0.17",
+    "last_1230": "0.1811 -> 0.18",
+    "classification": "참고(표기 빈도 낮음)"
+   }
+  },
+  "note": "네이버 DataLab 공개 엔드포인트(qcHash→qcExcel)로 2026-12-31 17:5x KST 직접 수집. 값은 배치 내 최고=100 상대지수이며 절대 검색량이 아님. 급상승·최대 단정 금지."
+ },
+ "duplicate_check": {
+  "window": "2026-12-23 ~ 2026-12-30",
+  "published_rss": "blog.naver.com/kculturenote RSS 12/23~12/30 게시 24건(12/23 5, 12/24 5, 12/27 5, 12/28 5, 12/29 5, 12/30 4; 12/25·12/26 0), 최신 12/30 17:35 (2026-12-31 17:55 KST 수집 HTTP 200, 102,541B)",
+  "match": "자동차세 0건 · 심근경색 0건 · 뇌졸중 0건",
+  "near_matches_reviewed": [
+   "12/28 겨울철 한파 저체온증 동상 (응급처치·예방 — 다른 질환·키워드)",
+   "12/28 2026년 연말정산 연금저축 IRP (연말정산 — 자동차세와 무관)",
+   "12/27 2027년 공휴일 72일 (1/1 인접 — 주제 다름)"
+  ]
+ },
+ "items": [
+  {
+   "item": "KC270101-01",
+   "role": "cover_A",
+   "file": "naver-2027-01-01-1030-01-thumb.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1030-01-thumb.jpg",
+   "bytes": 205015,
+   "sha256": "f39c588ce5d662b22eb082d5590aa4268702354077e306bcddf5bd513e4f083d",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 A · 상단 '2027년 1월 자동차세' + 큰 제목 '자동차세 연납 / 4.57% 공제' (실사풍 AI 배경: 데스크·빈 캘린더·머그·열쇠)"
+  },
+  {
+   "item": "KC270101-01",
+   "role": "cover_B",
+   "file": "naver-2027-01-01-1030-01-thumb-alt.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1030-01-thumb-alt.jpg",
+   "bytes": 197272,
+   "sha256": "ffa085266d2ff9165f98f447ec18f7280dcaa5f4eb406bbc83d527c288e9b6ca",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 B · 상단 '자동차세 연납 / 2027년 1월 신청' + 네이비 하단 '1월 16일~2월 1일 / 연세액 약 4.57% 세액공제' (실사풍 AI 배경: 스마트폰·지갑)"
+  },
+  {
+   "item": "KC270101-01",
+   "role": "body_2",
+   "file": "naver-2027-01-01-1030-02-period.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1030-02-period.jpg",
+   "bytes": 281475,
+   "sha256": "9c4e2d08165bc66130fdf5ebb0bff56d218177569011e15e5d0c9f0fab99bafc",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "본문 2 · 신청·납부 기간은 1월 16일~2월 1일 — 1월 31일 일요일→2월 1일, 4.57%·3월 3.76%·6월 2.52%·9월 1.25%, 지자체별 전화·방문 먼저 열림"
+  },
+  {
+   "item": "KC270101-01",
+   "role": "body_3",
+   "file": "naver-2027-01-01-1030-03-where.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1030-03-where.jpg",
+   "bytes": 251785,
+   "sha256": "15c3f377d43e1fc7101c8201620cb47981f6343fefca41194fd85326a8962dc8",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "본문 3 · 어디서 신청하나요 — 서울 외 등록 위택스·스마트위택스, 서울 등록 서울시 이택스·STAX 앱, 방문·전화 관할 세정·세무과·읍면동, 영동군 1월 4일부터"
+  },
+  {
+   "item": "KC270101-01",
+   "role": "body_4",
+   "file": "naver-2027-01-01-1030-04-pay.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1030-04-pay.jpg",
+   "bytes": 281958,
+   "sha256": "7bb9246345f5440f06875080533b95def0b7bd8be42ddf9668428fba083158f6",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "본문 4 · 납부 방법과 주의사항 — 위택스·은행 홈페이지·ARS 142211(세종), 간편결제, CD/ATM·가상계좌, 자동이체 안 됨, 미납 시 6월·12월 부과"
+  },
+  {
+   "item": "KC270101-01",
+   "role": "body_5",
+   "file": "naver-2027-01-01-1030-05-check.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1030-05-check.jpg",
+   "bytes": 269531,
+   "sha256": "37b719b72061d25b685e4c0c46557a7a2e4640c660033636c0eeab6011270947",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "본문 5 · 신청 전 확인할 세 가지 — 전년도 연납 차량 납부서 발송, 신규·이전 등록 재신청, 매매·폐차 일할 환급, 지자체 공고·화면 공제 금액 최종 확인"
+  },
+  {
+   "item": "KC270101-04",
+   "role": "cover_A",
+   "file": "naver-2027-01-01-1730-01-thumb.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1730-01-thumb.jpg",
+   "bytes": 242122,
+   "sha256": "df2ebaa9cc1fad8186b12f3ba3e89e4ba096ee4707aed29bf20aa096aeddda2d",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 A · 상단 '겨울철 조기증상' + 큰 제목 '심근경색·뇌졸중 / 갑자기 나타나면 119' (실사풍 AI 배경: 서리 낀 겨울 창가·담요·머그·스탠드)"
+  },
+  {
+   "item": "KC270101-04",
+   "role": "cover_B",
+   "file": "naver-2027-01-01-1730-01-thumb-alt.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1730-01-thumb-alt.jpg",
+   "bytes": 203652,
+   "sha256": "d9253a645958078c8a43b3636be283b7a322dabe891a79c0a9ffa5dcf3908a80",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 B · 상단 '겨울철 조기증상 / 심근경색·뇌졸중' + 네이비 하단 '갑자기 나타나면 / 지체 없이 119 · 직접 운전 금지' (실사풍 AI 배경: 머플러·장갑·스마트폰)"
+  },
+  {
+   "item": "KC270101-04",
+   "role": "body_2",
+   "file": "naver-2027-01-01-1730-02-stroke.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1730-02-stroke.jpg",
+   "bytes": 256676,
+   "sha256": "b9a478fd44d9920405ab8a41d5eb01778ff07425ac366c1a3b5d1bca04a6999c",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "본문 2 · 뇌졸중 조기증상 5가지 (질병관리청 2026.2.10 보도참고자료)"
+  },
+  {
+   "item": "KC270101-04",
+   "role": "body_3",
+   "file": "naver-2027-01-01-1730-03-heart.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1730-03-heart.jpg",
+   "bytes": 244132,
+   "sha256": "d573c45987cc377ef10151b848e503ecfc3bdf3e31c62b13a5811897cfc4c3d0",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "본문 3 · 심근경색 조기증상 4가지 (질병관리청 2026.2.10 보도참고자료)"
+  },
+  {
+   "item": "KC270101-04",
+   "role": "body_4",
+   "file": "naver-2027-01-01-1730-04-119.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1730-04-119.jpg",
+   "bytes": 273432,
+   "sha256": "e87d08d9f45fe52b076226278d83de3d517e53954b4539b6443a4dbf49598f02",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "본문 4 · 증상이 나타나면 이렇게 6가지 — 지체 없이 119·급성기 치료 가능 병원·직접 운전 위험·가족 기다리지 않기·야간·주말 외래 진료 기다리지 않기 + 진단·상담 대신 아님 단서"
+  },
+  {
+   "item": "KC270101-04",
+   "role": "body_5",
+   "file": "naver-2027-01-01-1730-05-winter.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1730-05-winter.jpg",
+   "bytes": 343514,
+   "sha256": "40ede91f6874028c3cdeb6dd51a994af6dce22c0cae5d71f688422cafcbfd121",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "본문 5 · 겨울철 예방·확인 — 적정 실내온도 18~20℃, 하루 3번 10~30분 환기, 무리한 야외활동 삼가, 조기증상 인지율 뇌졸중 60.7%·심근경색증 51.5%(2025 지역사회건강조사), 의심되면 즉시 119"
+  }
+ ],
+ "comparison_sheets": [
+  {
+   "for": "KC270101-01 대표 A (cover_A)",
+   "file": "kc27-compare-01A-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2027-01-01/kc01-01-04-assets/kc27-compare-01A-110-180-360.png",
+   "bytes": 246918,
+   "sha256": "338e954ca357eacfecfc083ec97852acfa118f45c37ba84c8baf979bba0d62b2",
+   "width": 860,
+   "height": 600
+  },
+  {
+   "for": "KC270101-01 대표 B (cover_B)",
+   "file": "kc27-compare-01B-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2027-01-01/kc01-01-04-assets/kc27-compare-01B-110-180-360.png",
+   "bytes": 210279,
+   "sha256": "9087f99bcef7534d09682004cbe7075c4d7a1303c22d0848bd3f2c9ee6bd7a6d",
+   "width": 860,
+   "height": 600
+  },
+  {
+   "for": "KC270101-04 대표 A (cover_A)",
+   "file": "kc27-compare-04A-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2027-01-01/kc01-01-04-assets/kc27-compare-04A-110-180-360.png",
+   "bytes": 265178,
+   "sha256": "6bd796e62cfd2e688b412138fb10111116746f8df70777a252c0260e9fe64a13",
+   "width": 860,
+   "height": 600
+  },
+  {
+   "for": "KC270101-04 대표 B (cover_B)",
+   "file": "kc27-compare-04B-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2027-01-01/kc01-01-04-assets/kc27-compare-04B-110-180-360.png",
+   "bytes": 211150,
+   "sha256": "7c3eba5ca059098427662f17dc614a4ed8aa9d57de250ee00d03488fa30d2853",
+   "width": 860,
+   "height": 600
+  }
+ ],
+ "hold_policy": "review_only / HOLD — 중앙 큐(queue/naver) 적재·예약·발행 금지. status 'review_only' 유지, approval null. 일간·주간 실측(DataLab) 보강 및 마야 최종 승인·실제 발행 패널에서 공식 topic 확인 전까지 변경 금지.",
+ "created_by": "소윤짱피클",
+ "created_at": "2026-12-31T18:00:44+09:00"
+}
