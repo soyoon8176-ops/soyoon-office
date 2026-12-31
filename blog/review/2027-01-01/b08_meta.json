@@ -1,0 +1,59 @@
+{
+ "id": "2027-01-01-blogger-b08",
+ "date": "2027-01-01 (금, 홀수일 정규 회차)",
+ "seq": "08",
+ "slot_kst": "11:45",
+ "publish_at_kst": "2027-01-01T11:45:00+09:00",
+ "blog_id": "2321119432325648181",
+ "blog_name": "K-Beauty & Korean Hair",
+ "blog_host": "k-beauty-korean-hair.blogspot.com",
+ "blog_url": "https://k-beauty-korean-hair.blogspot.com",
+ "lang": "en",
+ "title": "Winter Dandruff in Korea: Why It Flares and What Dandruff Shampoos Contain",
+ "title_len": 74,
+ "slug": "winter-dandruff-korea-why-it-flares-dandruff-shampoo-ingredients",
+ "labels": "Winter Dandruff,Dandruff Shampoo,Scalp Care",
+ "search_description": "Winter dandruff often flares with cold weather and stress. See what NHS guidance says about dandruff shampoo ingredients and when to see a GP.",
+ "search_description_len": 142,
+ "chars_no_space": 6172,
+ "words": 1399,
+ "html_file": "b08.html",
+ "html_sha256": "2151f2baddb347284a37567071e5d9a8d4aeeeb2f7df5993db1c0afbd0e3be94",
+ "fingerprint": "715b3731df12d1af24e5",
+ "privacy_policy_url": "https://k-beauty-korean-hair.blogspot.com/p/privacy-policy.html",
+ "images": [
+  {
+   "file": "b08-1.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b08-1.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 147914,
+   "sha256": "af9a25ea8f8ef2adcd066fe390abc1a68bb15bbde045b2f5000791571f996c5a",
+   "hook": [
+    "Winter dandruff",
+    "4 weeks, then see a GP"
+   ]
+  },
+  {
+   "file": "b08-2.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b08-2.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 139735,
+   "sha256": "e899a6d1ab164356fafa1d54b144bbe5ab7d9a36ac180083d097c8b6bd9efd2a",
+   "hook": null
+  }
+ ],
+ "affiliate_links": 0,
+ "api_reserved": false,
+ "status": "review_only",
+ "wikimedia_evidence": {
+  "source": "Wikimedia Pageviews REST API (en.wikipedia all-access user, daily, UTC 2026-12-24 to 2026-12-30)",
+  "article": "Dandruff",
+  "seven_day_total": 2063,
+  "daily_average": 294.7,
+  "daily_max": 316,
+  "note": "Page views, not search volume. Counted on en.wikipedia only."
+ },
+ "note": "제작·검수 제출용. Blogger API 예약·발행 0 (마야 검수 PASS 후 진행). Wikimedia page views are not search volume."
+}

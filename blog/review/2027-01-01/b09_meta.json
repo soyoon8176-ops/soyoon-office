@@ -1,0 +1,59 @@
+{
+ "id": "2027-01-01-blogger-b09",
+ "date": "2027-01-01 (금, 홀수일 정규 회차)",
+ "seq": "09",
+ "slot_kst": "12:00",
+ "publish_at_kst": "2027-01-01T12:00:00+09:00",
+ "blog_id": "5643111973571669124",
+ "blog_name": "Korea Travel & Local Tips",
+ "blog_host": "korea-travel-local-tips.blogspot.com",
+ "blog_url": "https://korea-travel-local-tips.blogspot.com",
+ "lang": "en",
+ "title": "Jeju Island in Winter: Weather, Camellias and 2027 Travel Tips",
+ "title_len": 62,
+ "slug": "jeju-island-winter-weather-camellias-2027-travel-tips",
+ "labels": "Jeju Island,Jeju in Winter,Korea Travel 2027",
+ "search_description": "Winter in Jeju is milder than the mainland, with camellias, tangerine picking and snow on the 1100 Highland road. What to check before you go.",
+ "search_description_len": 142,
+ "chars_no_space": 7024,
+ "words": 1373,
+ "html_file": "b09.html",
+ "html_sha256": "a32d4ec983a289068f6d5266b58b5108dcc5dbc6fcf0e7e6983037fbd0f89cd2",
+ "fingerprint": "c01bb88aea061527dc4b",
+ "privacy_policy_url": "https://korea-travel-local-tips.blogspot.com/p/privacy-policy.html",
+ "images": [
+  {
+   "file": "b09-1.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b09-1.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 270831,
+   "sha256": "626d516a8d3e8297436a3e0fec672ae357caac394eff0ba8f2665476d769e013",
+   "hook": [
+    "Jeju in winter",
+    "Camellias, snow and wind"
+   ]
+  },
+  {
+   "file": "b09-2.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b09-2.jpg",
+   "width": 1200,
+   "height": 675,
+   "bytes": 336107,
+   "sha256": "0e715ca9a74a4cf87ee82deac9a9dc6d3766672dc50607cb3daa3a1283c61183",
+   "hook": null
+  }
+ ],
+ "affiliate_links": 0,
+ "api_reserved": false,
+ "status": "review_only",
+ "wikimedia_evidence": {
+  "source": "Wikimedia Pageviews REST API (en.wikipedia all-access user, daily, UTC 2026-12-24 to 2026-12-30)",
+  "article": "Jeju_Island",
+  "seven_day_total": 5128,
+  "daily_average": 732.6,
+  "daily_max": 885,
+  "note": "Page views, not search volume. Counted on en.wikipedia only."
+ },
+ "note": "제작·검수 제출용. Blogger API 예약·발행 0 (마야 검수 PASS 후 진행). Wikimedia page views are not search volume."
+}
