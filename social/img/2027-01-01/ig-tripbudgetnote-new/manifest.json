@@ -1,0 +1,78 @@
+{
+  "schema": "ig-carousel-review-manifest/v1",
+  "account": "tripbudgetnote",
+  "handle": "@tripbudgetnote",
+  "platform": "instagram",
+  "title": "2027-01-01 TRIP 신규 대체 — 보조배터리 기내 반입 규정(1인당 2개·160Wh 이하·위탁 불가·기내 충전·사용 금지, 2026-04-20 시행 ICAO 기준) 4장",
+  "status": "review_only",
+  "approval": null,
+  "queue_written": false,
+  "reserved": false,
+  "published": false,
+  "affiliate_links": 0,
+  "content_type": "info_no_affiliate",
+  "created_at_kst": "2027-01-01T07:05:00+09:00",
+  "brief": "handoffs/🎨-1-1-ig-trip-신규-4장-캐러셀-대체-제작/plan.md (마야 2027-01-01 06:37:39 Slack #윤니크-전체 thread_ts=1798540258.934429 ts=1798753059.608619)",
+  "character": {
+    "name": "다인",
+    "anchor": "work/ig-1228-trip-dain/ref-face.jpg (tripbudgetnote 기존 승인 캐릭터)"
+  },
+  "spec": {
+    "canvas": "1080x1350",
+    "aspect": "4:5",
+    "format": "JPEG",
+    "slides": 4,
+    "page_badge": "우상단 1/4~4/4 (우측 x=1016, y=46, pill 58px)",
+    "ai_badge": "우하단 AI 활용 pill (우측 x=1016, 하단 y=1318)",
+    "safe_margin": {
+      "x0": 60,
+      "x1": 1016,
+      "y0": 80,
+      "y1": 1262
+    },
+    "font": "Noto Sans KR (Black/Bold/SemiBold/Medium)",
+    "single_color_text_card": false,
+    "real_photo_all_slides": true
+  },
+  "files": {
+    "card1.jpg": {
+      "bytes": 629175,
+      "sha256": "ea7f256f455e2e0f4d5be048018d5705e9cc6874d871f67d2ca204be13222b39"
+    },
+    "card2.jpg": {
+      "bytes": 580101,
+      "sha256": "0f19f50abe4c61cac5c1a2f839c83c9ec9b1b511c16dc5236d091a15e239b3be"
+    },
+    "card3.jpg": {
+      "bytes": 618443,
+      "sha256": "90c770a4871ed39a2b9b1d78806f769cd1c0fb4fdeca19b2683b3b6842ed73ee"
+    },
+    "card4.jpg": {
+      "bytes": 653609,
+      "sha256": "3b4cbce7e5db36507e097f5d3a495af624d38c13c90f78b382d39c4e9674c14c"
+    },
+    "contact-sheet.jpg": {
+      "bytes": 321839,
+      "sha256": "d6ae4aaeb8e33f207fc29b86809946e35dc4dfe4f2213043d07f073eb784437f"
+    },
+    "manuscript.md": {
+      "bytes": 14459,
+      "sha256": "9e33904de458c0d9bdc3f7cef39e4e775d053c9c307922461851dcb1b4ecfeaa"
+    },
+    "evidence.md": {
+      "bytes": 8229,
+      "sha256": "7dee16bdfea1482a81cb499b57f9035c51cb189fd30c2cf2a21e1916cb53d85f"
+    }
+  },
+  "urls": {
+    "card1.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-new/card1.jpg",
+    "card2.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-new/card2.jpg",
+    "card3.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-new/card3.jpg",
+    "card4.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-new/card4.jpg",
+    "contact-sheet.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-new/contact-sheet.jpg",
+    "manuscript.md": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-new/manuscript.md",
+    "evidence.md": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-new/evidence.md",
+    "manifest.json": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-new/manifest.json"
+  },
+  "overlap_note": "최근 7일(12/25~12/31) 원장 248건 중 동일 소재 1건 — 2026-12-26 blog.naver.com/yooniquesalon 「기내 반입 금지 물품 보조배터리와 액체류…」(타 채널·네이버 블로그). @tripbudgetnote IG/Threads 및 4계정 IG·Threads 7일 내 0건. 1/1 예약분과 0건. 상세 manuscript.md·evidence.md."
+}
