@@ -1,0 +1,90 @@
+{
+  "schema": "ig-carousel-review-manifest/v1",
+  "account": "salonbeautynote",
+  "handle": "@salonbeautynote",
+  "platform": "instagram",
+  "title": "2027-01-01 SALON 신규 대체 — 새치(흰머리): 뽑으면 더 많이 나는지·하얘지는 이유·스트레스·새치 염색 전 확인 4장",
+  "status": "review_only",
+  "approval": null,
+  "queue_written": false,
+  "reserved": false,
+  "published": false,
+  "affiliate_links": 0,
+  "content_type": "info_no_affiliate",
+  "created_at_kst": "2027-01-01T07:08:00+09:00",
+  "brief": "handoffs/🎨-1-1-ig-salon-신규-4장-캐러셀-대체-제작-07-00/plan.md (마야 2027-01-01 06:37:39 Slack #윤니크-전체 thread_ts=1798540258.934429 ts=1798753059.608619)",
+  "character": {
+    "name": "하린",
+    "anchor": "tmp-office/shorts-handoff-1226/extracted/salonbeautynote-harin-character-sheet-v3.webp (상단 좌측 패널 crop → work/ig-0101-salon-harin/ref-face.jpg)"
+  },
+  "spec": {
+    "canvas": "1080x1350",
+    "aspect": "4:5",
+    "format": "JPEG",
+    "slides": 4,
+    "page_badge": "우상단 1/4~4/4 (우측 x=1016, y=46, pill 58px)",
+    "ai_badge": "우하단 AI 활용 pill (우측 x=1016, 하단 y=1318)",
+    "safe_margin": {
+      "x0": 60,
+      "x1": 1016,
+      "y0": 80,
+      "y1": 1262
+    },
+    "font": "Noto Sans KR (Black/Bold/SemiBold/Medium)",
+    "single_color_text_card": false,
+    "real_photo_all_slides": true
+  },
+  "files": {
+    "card1.jpg": {
+      "bytes": 620665,
+      "sha256": "89c9b90dd31937805e25024137e8c75b483cd48d9df809120a4ce2e72b718973"
+    },
+    "card2.jpg": {
+      "bytes": 636403,
+      "sha256": "4edfe72a0130628950a06963ec461299ebeb3fe0115e8a598f8015c4022ed38b"
+    },
+    "card3.jpg": {
+      "bytes": 608708,
+      "sha256": "d706b05315d3d0a49cff80a6dcc0a727bdb28507f073418f60a92ea87160da47"
+    },
+    "card4.jpg": {
+      "bytes": 606314,
+      "sha256": "7d76e19f0d05977ecf645c35d4fe3a74572fdb76a89268b33f9c971ceb6bc545"
+    },
+    "contact-sheet.jpg": {
+      "bytes": 326813,
+      "sha256": "06ed5e62853452befecf23690b7faf56943afafe7bebd52acac2854f323b129c"
+    },
+    "manuscript.md": {
+      "bytes": 12666,
+      "sha256": "ea1291a215d26b224f13fc9d42ab4f64dca04bcaa52de3453c8751db447ccbbd"
+    },
+    "evidence.md": {
+      "bytes": 6253,
+      "sha256": "dc360a2884f497960795f758a47e1ad0361b7633e056e606f86c7e74b44721d5"
+    }
+  },
+  "urls": {
+    "card1.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-salonbeautynote-new/card1.jpg",
+    "card2.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-salonbeautynote-new/card2.jpg",
+    "card3.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-salonbeautynote-new/card3.jpg",
+    "card4.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-salonbeautynote-new/card4.jpg",
+    "contact-sheet.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-salonbeautynote-new/contact-sheet.jpg",
+    "manuscript.md": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-salonbeautynote-new/manuscript.md",
+    "evidence.md": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-salonbeautynote-new/evidence.md",
+    "manifest.json": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-salonbeautynote-new/manifest.json"
+  },
+  "overlap_note": "최근 7일(12/25~12/31) 원장 248건 + 실제 공개(IG/Threads/Naver) + 1/1 예약 목록 3중 대조 — 새치·흰머리·멜라닌 0건. 대안 후보(두피 각질·정전기·드라이 열·젖은 머리·수건/빗질)는 원장/예약과 중복·인접해 제외. 상세 manuscript.md·evidence.md.",
+  "sources": {
+    "official": [
+      "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/gray-hair-causes (HTTP 200, 2027-01-01 07:02 KST)",
+      "https://www.aad.org/news/national-healthy-skin-dermatologists-provide-tips-on-skin-hair-nails (HTTP 200, 참고만)"
+    ],
+    "datalab": {
+      "daily_single": "datalab/saek_chi-single-daily.xlsx",
+      "daily_variants": "datalab/saek_chi-variants-daily.xlsx",
+      "weekly": "datalab/saek_chi-weekly.xlsx",
+      "note": "12/31 전 항목 0.00(미반영) 제외 · 호출 내 상대지수"
+    }
+  }
+}
