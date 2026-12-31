@@ -1,0 +1,332 @@
+{
+ "schema": "soyoon-kc-assets-manifest/v1",
+ "date": "2027-01-01",
+ "account": "kculturenote",
+ "items_covered": [
+  "KC270101-03",
+  "KC270101-05"
+ ],
+ "slot_source": "소윤짱피클 2차 배치(17:48 KST) — 2027-01-01 정규 실물 선행 제작 03(15:00 후보)·05(19:30 후보). DataLab D-1 후보표(행안부 보도자료 2026-12-31 / 복지부 보도자료 2026-12-30) 기반.",
+ "source_drafts": {
+  "KC270101-03": {
+   "repo": "hyungwook3/pickle-publish-queue",
+   "path": "queue/review/kculturenote-2027-01-01/kc01-03-draft.json",
+   "commit": "385b6969067aadca313720e4f4b51ec3638214c0",
+   "commit_short": "385b696",
+   "blob_sha": "38cc6c9d7109fbbd71b21a6ccbd2258b18c29b66",
+   "sha256_local": "86f1b68b134dbe50d8906d704f42464cd77fcfb0056b4ff8e0c88c96397e4f56",
+   "note": "제목 36자(30~37자) 「정부24 앱 '내 지갑' 60종, 전자증명서·모바일 신분증 활용법」 · 본문 1,464자(줄바꿈 포함)/1,439자(제외) 26문단 · 출처 3 · 태그 5 · publish_at 2027-01-01T15:00:00+09:00 후보, review_only/HOLD."
+  },
+  "KC270101-05": {
+   "repo": "hyungwook3/pickle-publish-queue",
+   "path": "queue/review/kculturenote-2027-01-01/kc01-05-draft.json",
+   "commit": "385b6969067aadca313720e4f4b51ec3638214c0",
+   "commit_short": "385b696",
+   "blob_sha": "4954c50fe8ec8b6df6f1e95c0a6bd63b67224de7",
+   "sha256_local": "c77384c2fa970d065b1689d77442eaaa6e16bfe58fbd40643c2679895d54c4a8",
+   "note": "제목 37자(30~37자) 「65세 이상 임플란트 2개, 2027년 치아 없는 어르신도 건강보험」 · 본문 1,399자(줄바꿈 포함)/1,375자(제외) 25문단 · 출처 3 · 태그 5 · publish_at 2027-01-01T19:30:00+09:00 후보, review_only/HOLD."
+  }
+ },
+ "spec": "대표 A/B 1080×1080 JPEG · 본문 2~5장 1080×1350 JPEG (KC31-04 동일 규격) · 전 장 우하단 AI 활용 배지 · Pretendard 로컬 타이포",
+ "visual_check": "12장 전부 read_file 육안 검수(17:56~17:58 KST): 한글 오탈자 0, 숫자 오기 0, 잘림·겹침 0, 자동 생성 문자·로고·워터마크 0, 전 장 우하단 AI 활용 배지 확인. 대표 A 110px 축소에서 「정부24 내 지갑」(03) · 「65세 이상 임플란트 2개」(05) 판독 가능(비교시트 4장 확인). 실사풍 AI 생성 배경(공식 이미지 복제 0) + 텍스트는 로컬 렌더.",
+ "ai_disclosure": "전 장 이미지 생성모델로 생성한 실사풍 배경 + 텍스트 합성 → 본문·발행 시 AI 활용 표기 필요. 원고 말미에 '이 글의 사진은 AI로 만든 이미지예요.' 고지 포함.",
+ "safety_scope": "03: 60종 수치는 행안부 보도자료 참고1 목록(4+31+4+7+14=60)만 사용, 상훈은 2008년 이후 우선·원본 증서 재발급 불가 명시, 모바일 신분증 보안 기능은 mobileid.go.kr·mois.go.kr 공식 안내만 기술. 05: 기존(2026-12-31 현재 NHIS 안내) 부분무치악만 급여·완전무치악 제외임을 「기존」으로 명시하고 2027-01-01부터 완전 무치악 편입(복지부 2026-12-30 보도자료·붙임 Q&A) — 부정확한 \"치아 없는 65세 이상\" 표현을 공식 기준으로 바로잡음. 본인부담률 30%(가입자·피부양자)/차상위 10·20%/의료급여 1종 10%·2종 20%, 본인부담상한제 제외, 비급여(부가수술·비귀금속/지르코니아 외 보철·일체형·관골)·3개월 이후 유지관리 비급여, 2027-01-01 전 비급여 시술은 급여 불가, 사전등록 필수.",
+ "status": "review_only",
+ "approval": null,
+ "queue_loaded": false,
+ "scheduled": false,
+ "published": false,
+ "official_topic": {
+  "category_no": 1,
+  "category_label": "생활·가전 꿀팁",
+  "topic_no": null,
+  "topic_label": null,
+  "note": "원고 요청 topic_no null. 실제 발행 패널에서 공식 주제 확인 전까지 미확정 HOLD. 임의 topic 적용 금지."
+ },
+ "official_sources": {
+  "KC270101-03": [
+   {
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796240",
+    "http": 200,
+    "bytes": 150844,
+    "what": "행정안전부 보도자료 「흩어진 정부 서비스를 내 손안에, 정부24(앱) 내 지갑」(2026.12.31) + 첨부 PDF 200(647,782B, 5쪽) 참고1 서비스 목록 60종·참고2 화면"
+   },
+   {
+    "url": "https://www.mobileid.go.kr/mip/hps/svcIntrcn/svcIntrcnUser.do",
+    "http": 200,
+    "bytes": 30404,
+    "what": "모바일 신분증 공식 안내 — 생체인증/PIN, QR 30초 초기화, 캡처 방지, 분실·도난 신고 즉시 잠금, 콜센터 1688-0990"
+   },
+   {
+    "url": "https://www.mois.go.kr/frt/sub/a06/b06/IDCard_6/screen.do",
+    "http": 200,
+    "bytes": 161984,
+    "what": "행정안전부 주민등록증 분실/습득/훼손 — 모바일 주민등록증 분실신고는 mobileid.go.kr 또는 주민센터, 분실신고 처리 시 실물·모바일 효력 정지, 철회 시 재사용"
+   }
+  ],
+  "KC270101-05": [
+   {
+    "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796006",
+    "http": 200,
+    "bytes": 151340,
+    "what": "보건복지부 보도자료 「2027년부터 치아 없는 어르신에게도 임플란트 2개 지원」(2026.12.30) + 첨부 PDF 200(329,285B, 3쪽) 붙임 Q&A 4문항"
+   },
+   {
+    "url": "https://www.nhis.or.kr/nhis/policy/wbhada13600m01.do",
+    "http": 200,
+    "bytes": 253492,
+    "what": "국민건강보험공단 치과임플란트 급여안내 — 65세 이상 부분무치악(완전무치악 제외, 2027-01-01 전 기준), 평생 2개, 본인부담률 30%/차상위 10·20%/의료급여 10·20%, 본인부담상한제 제외, 유지관리 3개월"
+   },
+   {
+    "url": "https://www.hira.or.kr/bbsDummy.do?brdBltNo=47748&brdScnBltNo=4&pgmid=HIRAA010006011100",
+    "http": 200,
+    "bytes": 159989,
+    "what": "건강보험심사평가원 급여기준 Q&A(2026-03-17) — 찬11 치과임플란트 인정기준(고시 제2025-23호, 2025-02-01 시행), 부분 무치악·2개(평생), PFM 또는 지르코니아 크라운, 완전 무치악 등 비급여, 부가수술 비급여"
+   }
+  ]
+ },
+ "datalab": {
+  "file": "tmp-1231-kc/datalab-0101-single.xlsx",
+  "sha256": "76ffd37725acea6ca72edc2c29160a0aad5c9cf63bfe0a23c43ec69ba4190147",
+  "source_url": "http://datalab.naver.com/keyword/trendResult.naver?hashKey=N_75d580f505632d6cadb781cc68431f75",
+  "period": "일간 2026-11-30 ~ 2026-12-30 · 통검 · 합계 (5개 키워드 단일 그룹, 세트 내 최고=100 상대지수)",
+  "keywords": {
+   "정부24 내 지갑": {
+    "mean_7d_1224_30": 0.02,
+    "last_1230": 0.0,
+    "peak": "0.20 @2026-12-23",
+    "class": "신규 용어·검색량 미미(실측)"
+   },
+   "모바일 신분증": {
+    "mean_7d_1224_30": 75.76,
+    "last_1230": 99.21,
+    "peak": "100.0 @2026-12-28",
+    "class": "세트 내 최고 수요"
+   },
+   "임플란트 건강보험": {
+    "mean_7d_1224_30": 0.22,
+    "last_1230": 0.63,
+    "peak": "0.63 @2026-12-30",
+    "class": "12/30 최고(상승 초입)"
+   },
+   "노인 임플란트": {
+    "mean_7d_1224_30": 0.07,
+    "last_1230": 0.0,
+    "peak": "0.24 @2026-12-19",
+    "class": "미미"
+   },
+   "임플란트": {
+    "mean_7d_1224_30": 12.73,
+    "last_1230": 16.51,
+    "peak": "16.55 @2026-12-09",
+    "class": "상시 수요"
+   }
+  },
+  "note": "DataLab 상대지수(세트 내 최고 100). 절대 검색량·세트 간 비교 아님. 12/31 값 미포함(전일까지). 그룹 합산본(datalab-0101.xlsx)도 tmp-1231-kc에 보관."
+ },
+ "duplicate_check": {
+  "window": "2026-12-25 ~ 2026-12-31 (RSS 최신 게시 2026-12-30 17:35, 피드 50건 중 최근 7일 19건)",
+  "rss_file": "tmp-1231-kc/rss-1231-1800.xml",
+  "matches": {
+   "정부24": 0,
+   "내 지갑": 0,
+   "전자증명서": 0,
+   "모바일 신분증": 0,
+   "임플란트": 0,
+   "틀니": 0,
+   "65세": 0
+  },
+  "near_matches_reviewed": [
+   "2026-12-27 2027년 건강보험료율 7.19% 동결(보험료율 주제 — 임플란트 급여와 무관)",
+   "2026-12-27 2026년 국가건강검진 12월 31일 마감(검진 주제)"
+  ],
+  "note": "12/31 게시분은 RSS 피드 미반영(캐시) 상태. 12/31 KC31 4건(기초연금·청년미래적금·동파·난방비)·11cat 11건 제목과도 겹침 없음."
+ },
+ "hold_policy": "review_only / HOLD — 중앙 큐(queue/naver) 적재·예약·발행 금지. status review_only 유지. 실제 발행 패널에서 공식 topic 확인 및 발행 승인 전까지 변경 금지.",
+ "comparison_sheets": [
+  {
+   "for": "KC270101-03 대표 A (cover_A)",
+   "file": "kc0101-compare-03A-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2027-01-01/kc01-03-05-assets/kc0101-compare-03A-110-180-360.png",
+   "bytes": 232973,
+   "sha256": "2f0e522df695748ebfa08cc5d615c926a66e0964e4b9980915f9179c73eff654",
+   "width": 860,
+   "height": 600
+  },
+  {
+   "for": "KC270101-03 대표 B (cover_B)",
+   "file": "kc0101-compare-03B-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2027-01-01/kc01-03-05-assets/kc0101-compare-03B-110-180-360.png",
+   "bytes": 222185,
+   "sha256": "4e4c1faf0c1451129d79ed3853439bddb9114612577912104ef2322f4a7f04ce",
+   "width": 860,
+   "height": 600
+  },
+  {
+   "for": "KC270101-05 대표 A (cover_A)",
+   "file": "kc0101-compare-05A-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2027-01-01/kc01-03-05-assets/kc0101-compare-05A-110-180-360.png",
+   "bytes": 232097,
+   "sha256": "7a76079c85a03a1d97c5a3289b0526e5db364692f013996333f179ba8fc98600",
+   "width": 860,
+   "height": 600
+  },
+  {
+   "for": "KC270101-05 대표 B (cover_B)",
+   "file": "kc0101-compare-05B-110-180-360.png",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2027-01-01/kc01-03-05-assets/kc0101-compare-05B-110-180-360.png",
+   "bytes": 192372,
+   "sha256": "bfe742db415d751fb762f5de0a177954e08fe784e48d61d9d6eeddc4edb7b0c3",
+   "width": 860,
+   "height": 600
+  }
+ ],
+ "items": [
+  {
+   "item": "KC270101-03",
+   "role": "cover_B",
+   "file": "naver-2027-01-01-1500-01-thumb-alt.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1500-01-thumb-alt.jpg",
+   "bytes": 217099,
+   "sha256": "cc54c7aecda97c8f1b75bab7f1956c063c9b0d2c66623b7128114564da1253b3",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 B · 정부24 앱 내 지갑 / 신분증·증명서·혜택 / 60종 서비스 · 모바일 신분증부터 상훈까지 (짙은 하단 띠)"
+  },
+  {
+   "item": "KC270101-03",
+   "role": "cover_A",
+   "file": "naver-2027-01-01-1500-01-thumb.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1500-01-thumb.jpg",
+   "bytes": 182756,
+   "sha256": "0a4a4dcd32362140ac4ea5f06f78069d343950d7a12b64e246daba19876672c2",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 A · 2027년 1월 1일 시행 / 큰 제목 정부24 내 지갑 · 60종 한눈에 (실사풍 AI 배경: 스마트폰·카드지갑·봉투)"
+  },
+  {
+   "item": "KC270101-03",
+   "role": "body_2",
+   "file": "naver-2027-01-01-1500-02-wallet.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1500-02-wallet.jpg",
+   "bytes": 276518,
+   "sha256": "2da693fd07af38ffcfd7e8c369d3dfcaf997cd79b48df6308dda1f6218649143",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "내 지갑 60종, 이렇게 구성돼요 — 타임라인 4·신원자격 31·내 문서 4·공공예약 7·생활혜택 14(합계 60종), 모바일 주민등록증·운전면허증·국가보훈증, 국가기술자격증(Q-Net·코참패스), 세금포인트·탄소중립 포인트·고향사랑기부·농식품바우처·교육급여바우처"
+  },
+  {
+   "item": "KC270101-03",
+   "role": "body_3",
+   "file": "naver-2027-01-01-1500-03-docs.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1500-03-docs.jpg",
+   "bytes": 306793,
+   "sha256": "e6fbbfc4d101d6239702f1b7f999f2b3d0f44e1ea190df38e93c20f69202336c",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "내 문서·예약·혜택도 한곳에서 봐요 — 내 문서 4종(전자증명서·공공마이데이터·온마이데이터·내 문서 보내기), 공공예약 7종(공유누리·국립생태원·숲e랑·세종·백두대간수목원 등), 나의건강기록(PHR)"
+  },
+  {
+   "item": "KC270101-03",
+   "role": "body_4",
+   "file": "naver-2027-01-01-1500-04-award.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1500-04-award.jpg",
+   "bytes": 292397,
+   "sha256": "e23e54da9daa54e4d10c34a6ca7ee1f0598d14b6e5eb52dd8aa48e2ef85ce56e",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "대한민국 상훈, 디지털 증서로 확인 — 훈장·포장·표창(대통령·국무총리) 수여 이력, 디지털 증서, 상훈수여증명서 신청 연계, 2008년 상훈시스템 구축 이후 수여자 우선 / 단서: 상훈법상 원본 증서 재발급 불가 → 별도 증명서 제공, 이전 이력은 정보 보유 여부에 따라 조회 제한"
+  },
+  {
+   "item": "KC270101-03",
+   "role": "body_5",
+   "file": "naver-2027-01-01-1500-05-security.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1500-05-security.jpg",
+   "bytes": 325123,
+   "sha256": "b1deb6cd29ee438051ce41634e4cc7d64d99f9cb128bebd65ffcebd4b7024ce5",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "이용 방법과 분실 대비 수칙 — 정부24 앱 실행→본인 계정 로그인→내 지갑, 생체인증 또는 PIN, QR 30초 후 초기화·캡처 방지, 분실 시 mobileid.go.kr·1688-0990·주민센터, 신고 즉시 잠금·주민등록증 효력 정지"
+  },
+  {
+   "item": "KC270101-05",
+   "role": "cover_B",
+   "file": "naver-2027-01-01-1930-01-thumb-alt.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1930-01-thumb-alt.jpg",
+   "bytes": 168397,
+   "sha256": "005f9afd040f414e18fa443ea0067ca6dc0d2378a592252673ada1b94d15acf0",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 B · 건강보험 치과 지원 / 치아 없는 어르신도 / 임플란트 2개 · 평생 · 본인부담률 30% (짙은 하단 띠)"
+  },
+  {
+   "item": "KC270101-05",
+   "role": "cover_A",
+   "file": "naver-2027-01-01-1930-01-thumb.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1930-01-thumb.jpg",
+   "bytes": 179545,
+   "sha256": "73bc0768dc427e2fd88257239a915510fccba403efd81e30483a099135bf27f8",
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "caption": "대표 A · 2027년 1월 1일부터 / 큰 제목 65세 이상 · 임플란트 2개 (실사풍 AI 배경: 치과 모형·수건·컵)"
+  },
+  {
+   "item": "KC270101-05",
+   "role": "body_2",
+   "file": "naver-2027-01-01-1930-02-eligible.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1930-02-eligible.jpg",
+   "bytes": 274768,
+   "sha256": "126514c60a7033ad834a6550fe8614f9656d414c99083c63b7e6b6130c71b806",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "2027년 달라지는 대상 기준 — 65세 이상 가입자·피부양자, 기존 부분 무치악만 급여, 2027-01-01부터 완전 무치악도 임플란트 급여, 임플란트 2개 후 부분틀니까지, 완전틀니 후 원칙적으로 7년 뒤 가능"
+  },
+  {
+   "item": "KC270101-05",
+   "role": "body_3",
+   "file": "naver-2027-01-01-1930-03-cost.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1930-03-cost.jpg",
+   "bytes": 297586,
+   "sha256": "bbcb3caa8603ca8b88100e3a6e799d0e419affd6cc711b1559de1b1e7286a2f1",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "평생 2개, 본인부담률은 30% — 1인당 평생 2개, 추가 급여 불가, 가입자·피부양자 총액의 30%, 차상위 희귀난치 10%·만성질환 등 20%, 의료급여 1종 10%·2종 20%, 본인부담상한제 제외"
+  },
+  {
+   "item": "KC270101-05",
+   "role": "body_4",
+   "file": "naver-2027-01-01-1930-04-noncovered.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1930-04-noncovered.jpg",
+   "bytes": 319533,
+   "sha256": "8f6dd6e27da6cfc9aa5df6e606eb036f41c44f735eadbccc70be2fd6562fa723",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "비급여로 따로 내는 항목도 있어요 — 골이식술·상악동 거상술 등 부가수술, PFM·지르코니아 외 보철 재료, 일체형 식립재료·관골 식립, 보철 3개월 이후 유지관리, 3개월 이내 진찰료만"
+  },
+  {
+   "item": "KC270101-05",
+   "role": "body_5",
+   "file": "naver-2027-01-01-1930-05-register.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-01/naver-2027-01-01-1930-05-register.jpg",
+   "bytes": 319741,
+   "sha256": "e83425a43b720f6017e012d1d97031aca4f33984558f0f0ecad63dbf3cd03bb1",
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "caption": "시술 전 사전등록이 먼저예요 — 대상자 판정→사전등록, 완전 무치악은 2027-01-01부터 사전등록, 사전등록 후 시술 시작 시 급여, 2027-01-01 전 비급여 시술은 급여 불가, 타 병원 1단계 재실시 전액 본인부담(1회) / 단서: 매년 7만 명·1인당 약 230만 원 혜택 예상"
+  }
+ ],
+ "created_by": "소윤짱피클",
+ "created_at": "2026-12-31T18:00:00+09:00"
+}
