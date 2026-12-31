@@ -15,11 +15,11 @@
  "labels": "Winter Dandruff,Dandruff Shampoo,Scalp Care",
  "search_description": "Winter dandruff often flares with cold weather and stress. See what NHS guidance says about dandruff shampoo ingredients and when to see a GP.",
  "search_description_len": 142,
- "chars_no_space": 6172,
- "words": 1399,
+ "chars_no_space": 6659,
+ "words": 1507,
  "html_file": "b08.html",
- "html_sha256": "2151f2baddb347284a37567071e5d9a8d4aeeeb2f7df5993db1c0afbd0e3be94",
- "fingerprint": "715b3731df12d1af24e5",
+ "html_sha256": "aa10e354a8b4c3b955bcec8c0078500d8c08bd7d3e1744f21d4763d6987f3b31",
+ "fingerprint": "2a118ada816e6bd8d764",
  "privacy_policy_url": "https://k-beauty-korean-hair.blogspot.com/p/privacy-policy.html",
  "images": [
   {
@@ -27,11 +27,11 @@
    "url": "https://soyoon8176-ops.github.io/soyoon-office/blog/img/2027-01-01/b08-1.jpg",
    "width": 1200,
    "height": 675,
-   "bytes": 147914,
-   "sha256": "af9a25ea8f8ef2adcd066fe390abc1a68bb15bbde045b2f5000791571f996c5a",
+   "bytes": 146555,
+   "sha256": "078cb14f926a98bfa0cde50a6da59d4027c850652985ade189c1e9d5980336a8",
    "hook": [
     "Winter dandruff",
-    "4 weeks, then see a GP"
+    "When to see a doctor"
    ]
   },
   {

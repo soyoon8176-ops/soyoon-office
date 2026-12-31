@@ -13,13 +13,13 @@
  "title_len": 58,
  "slug": "korean-japchae-new-year-veggie-prep-cooking-order",
  "labels": "Korean Japchae,New Year Recipe,Glass Noodles",
- "search_description": "A Korean japchae guide for New Year: how to prep the vegetables, cook glass noodles and mix a soy-sesame sauce, with amounts from Korean recipes.",
- "search_description_len": 145,
- "chars_no_space": 8236,
- "words": 1746,
+ "search_description": "A Korean japchae guide for New Year: how to prep the vegetables, the cooking order for each part, and how to store and reheat leftovers safely.",
+ "search_description_len": 143,
+ "chars_no_space": 8241,
+ "words": 1716,
  "html_file": "b10.html",
- "html_sha256": "3f6fd72199237fa0f66b418b0c52e51f2e109086720a2df721701021f59b7a41",
- "fingerprint": "f3f0dbfcbbe44e18bc0f",
+ "html_sha256": "8d153a7c228ff36c37b4cdfa2531a8064a79a06c7882d6fd3b84b022dc8a7845",
+ "fingerprint": "40bafb23dcc5c5ddaaf4",
  "privacy_policy_url": "https://k-food-home-cooking.blogspot.com/p/privacy-policy.html",
  "images": [
   {
@@ -56,5 +56,5 @@
   "note": "Page views, not search volume. Counted on en.wikipedia only."
  },
  "note": "제작·검수 제출용. Blogger API 예약·발행 0 (마야 검수 PASS 후 진행). Wikimedia page views are not search volume.",
- "duplicate_note": "최근 7일(12/25~12/31) 공개분 중복 0. 같은 블로그 2026-12-19 공개 'Japchae at Home: Sweet Potato Noodles, Blanching and Sauce'가 7일 창 밖(13일 전)에 있어, 이 글은 4인분 조리 순서·채소 손질·한팬 간이법 중심으로 각도를 분리하고 관련 글에 내부링크했습니다."
+ "duplicate_note": "v2: 최근 7일(12/25~12/31) 공개분 중복 0. 같은 블로그 2026-12-19 공개 'Japchae at Home: Sweet Potato Noodles, Blanching and Sauce'와 겹치던 2인분 한팬(W Table)·소스 정량·조리법을 삭제하고, 신년 명절 준비 순서·채소 손질(4인분)·고기 안전 조리(완전 익힘·내부 온도)·남은 음식 보관(WHO 기준)에 초점을 맞췄습니다. 관련 글에 12/19 글 내부링크."
 }
