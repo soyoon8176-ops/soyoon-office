@@ -1,0 +1,120 @@
+{
+  "schema": "ig-carousel-review-manifest/v1",
+  "account": "tripbudgetnote",
+  "handle": "@tripbudgetnote",
+  "platform": "instagram",
+  "title": "2027-01-01 TRIP 독립 여행비/교통 소재 — 인천공항 주차장 요금·예약·감면·환불 (보조배터리 cffab08 HOLD 대체, 4장)",
+  "status": "review_only",
+  "approval": null,
+  "queue_written": false,
+  "reserved": false,
+  "published": false,
+  "affiliate_links": 0,
+  "content_type": "info_no_affiliate",
+  "created_at_kst": "2027-01-01T07:35:00+09:00",
+  "brief": "handoffs/🎨-1-1-ig-trip-독립-여행비-교통-소재-신규-제작-보조배터리-대/plan.md (마야 2027-01-01 07:06:52 KST Slack #윤니크-전체 thread_ts=1798540258.934429 ts=1798754812.557519 HOLD 판정)",
+  "replaces": {
+    "hold": "cffab08 (2027-01-01 TRIP 보조배터리 기내 반입 — yooniquesalon 12/26 LIVE 224531639362 중복 HOLD, 보존)",
+    "preserved_reserved": "3b496a1 (2027-01-01 TRIP IG 휴대품 면세 한도 rev2, 09:40 예약 — 무변경)",
+    "preserved_other": "f860470 HOLD 무변경"
+  },
+  "theme": "인천공항 주차장 요금·예약주차장·요금 감면·취소·환불",
+  "character": {
+    "name": "다인",
+    "anchor": "work/ig-1228-trip-dain/ref-face.jpg + ref-dain-1.jpg (tripbudgetnote 기존 승인 캐릭터)"
+  },
+  "spec": {
+    "canvas": "1080x1350",
+    "aspect": "4:5",
+    "format": "JPEG",
+    "slides": 4,
+    "page_badge": "우상단 1/4~4/4 (우측 x=1016, y=46, pill 58px)",
+    "ai_badge": "우하단 AI 활용 pill (우측 x=1016, 하단 y=1318)",
+    "safe_margin": {
+      "x0": 60,
+      "x1": 1016,
+      "y0": 80,
+      "y1": 1262
+    },
+    "font": "Noto Sans KR (Black/Bold/SemiBold/Medium)",
+    "single_color_text_card": false,
+    "real_photo_all_slides": true
+  },
+  "files": {
+    "card1.jpg": {
+      "bytes": 571904,
+      "sha256": "71b943059f72ab4976bced3840f55c0e13428393fe6f0a8c3b8f8a7b24d3b87d"
+    },
+    "card2.jpg": {
+      "bytes": 551219,
+      "sha256": "9ce137333897d4f267196d653a140eb7feb53f7fd3c9c602e0fc88d76ee06611"
+    },
+    "card3.jpg": {
+      "bytes": 555263,
+      "sha256": "b65b194106feba3720a2a88186319ae4e43c2b1da69401821b00abd811de8d3d"
+    },
+    "card4.jpg": {
+      "bytes": 573419,
+      "sha256": "96bbe50fc0cb5a8a629c424da677b3467f6433000cf8c2fb8779aec09531c699"
+    },
+    "contact-sheet.jpg": {
+      "bytes": 290979,
+      "sha256": "ac2c2857eb29ce90340b95323aa3d6384c6b32fdee45aa488c4c5e6550772f26"
+    },
+    "manuscript.md": {
+      "bytes": 17514,
+      "sha256": "2d6047c72e39f285604f93761f3e4604fd3534cbd4d8ce86a684b2996d0ba892"
+    }
+  },
+  "urls": {
+    "card1.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2/card1.jpg",
+    "card2.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2/card2.jpg",
+    "card3.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2/card3.jpg",
+    "card4.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2/card4.jpg",
+    "contact-sheet.jpg": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2/contact-sheet.jpg",
+    "manuscript.md": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2/manuscript.md",
+    "manifest.json": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/ig-tripbudgetnote-v2/manifest.json"
+  },
+  "official_sources": [
+    {
+      "name": "인천국제공항공사 주차요금 (요금·감면)",
+      "url": "https://www.airport.kr/ap_ko/969/subview.do?gubun=m",
+      "http": 200
+    },
+    {
+      "name": "인천국제공항 주차 예약 이용안내",
+      "url": "https://parking.airport.kr/reserve/6330_01",
+      "http": 200
+    },
+    {
+      "name": "인천국제공항 주차 예약 Q&A",
+      "url": "https://parking.airport.kr/reserve/6320_01",
+      "http": 200
+    },
+    {
+      "name": "인천국제공항 주차장 이용약관 (시행 2026.07.31. 제정)",
+      "url": "https://www.airport.kr/sites/ap_ko/down/ParkingLot_TOU.pdf",
+      "http": 200
+    },
+    {
+      "name": "인천국제공항 정기권 관리 시스템 사후감면 환불 이용안내",
+      "url": "https://parking.airport.kr/wp/6110_01",
+      "http": 200
+    }
+  ],
+  "datalab": {
+    "daily_xlsx": "dl/datalab/datalab-icnparking-daily-20261201-20261231.xlsx",
+    "daily_sha256": "4c3b8e0967d804677577a19df548ed9da3958b81e020085ef66a27911bff6f7c",
+    "weekly_xlsx": "dl/datalab/datalab-icnparking-weekly-202610-202612.xlsx",
+    "weekly_sha256": "6352fe0138218f4b9c4fd8839cd5038ba00c989eaf7a09251eb5289d9c6e6174",
+    "note": "12/31 행은 전 그룹 0.00(미반영) 제외, 최신 확정일 12/30"
+  },
+  "duplicate_check": {
+    "window": "2026-12-25~2026-12-31",
+    "ledger_items": 248,
+    "keyword_hits": 7,
+    "same_topic": 0,
+    "live_rss_checked": "yooniquesalon·kculturenote·hyungwook3 (2027-01-01 07:20 KST 새 글 3건 확인) → 0건",
+    "reserved_0101_checked": "TRIP IG 3b496a1(면세) · TRIP Threads 반값여행·유후인노모리 · Blogger 03 여행자보험·09 제주 겨울 · KC 자동차세 · HOME 전자레인지 · SALON 새치 · X 1/1 · trip 14:30/17:00 보호분 · f860470 HOLD → 0건"
+  }
+}
