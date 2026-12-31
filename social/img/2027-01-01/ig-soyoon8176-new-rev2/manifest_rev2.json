@@ -1,0 +1,192 @@
+{
+  "date": "2027-01-01",
+  "account": "soyoon8176",
+  "platform": "instagram",
+  "kind": "carousel",
+  "revision": {
+    "rev": "rev2",
+    "at_kst": "2027-01-01 08:21",
+    "instruction": "Maya #윤니크-전체 ts=1798758922.789969 (2027-01-01 08:15:22 KST)",
+    "previous": "rev1 commit b01ffca social/img/2027-01-01/ig-soyoon8176-new/ (무변경 보존)"
+  },
+  "slides": [
+    {
+      "page": "1/4",
+      "tag": "숨은보험금",
+      "title": "안 찾아간 보험금, / 10조 3천억원이래요",
+      "sub": "2025년 말 잔액 · 2025년 청구 1건 평균 404만원",
+      "bullets": [
+        "지급 확정 후에도 안 찾은 보험금",
+        "중도보험금 7조 7,667억원",
+        "만기 1조 9,235억원 · 휴면 6,237억원"
+      ],
+      "changed_in_rev2": "sub만 변경: '2025년 말 기준 · 청구 1건당 평균 404만원' → '2025년 말 잔액 · 2025년 청구 1건 평균 404만원' (배경·제목·불릿 동일)"
+    },
+    {
+      "page": "2/4",
+      "tag": "숨은보험금",
+      "title": "내보험찾아줌에서 / 한 번에 조회해요",
+      "sub": "생명·손해보험 가입내역까지 함께 나와요",
+      "bullets": [
+        "공식 주소 cont.insure.or.kr",
+        "365일 24시간, 본인인증 후 조회",
+        "생존자 숨은보험금은 간편청구까지"
+      ],
+      "changed_in_rev2": "무변경 (rev1과 동일 바이트, SHA-256 984995f8bed5eaa9e1921687c343a629d10e3c211daf278b5ce1b12a91534d81)"
+    },
+    {
+      "page": "3/4",
+      "tag": "숨은보험금",
+      "title": "바로 찾기 전에 / 이자부터 확인하세요",
+      "sub": "생명보험 표준약관 예시 · 가입 상품 약관에 따라 다름",
+      "bullets": [
+        "중도·만기보험금은 이자가 붙을 수 있어요",
+        "만기 후 1년까지 평균공시이율 50%",
+        "1년 지난 뒤 2년간은 40%",
+        "만기 후 3년 지나면 0% 예시",
+        "휴면보험금은 이자 없어요, 바로 찾기"
+      ],
+      "changed_in_rev2": "sub '중도·만기보험금은 이자가 붙을 수 있어요' → '생명보험 표준약관 예시 · 가입 상품 약관에 따라 다름', 기존 sub 문장은 첫 불릿으로, '만기 후 3년 지나면 0% 예시' 불릿 추가"
+    },
+    {
+      "page": "4/4",
+      "tag": "숨은보험금",
+      "title": "돌아가신 가족의 / 숨은보험금은 / 먼저 신청이 필요해요",
+      "sub": "안심상속·상속인 금융거래조회는 조회만 가능",
+      "bullets": [
+        "안심상속: 사망일 속 달 말일부터 1년 이내",
+        "접수번호 넣고 본인인증 후 조회",
+        "청구는 해당 보험회사에 직접 하세요"
+      ],
+      "footer": [
+        "조회 후 보험권유 전화는 유사 사이트를 의심하세요",
+        "출처: 금융위원회·금융감독원·내보험찾아줌 / 2027년 1월 기준"
+      ],
+      "changed_in_rev2": "제목 '가족 숨은보험금은 / 먼저 신청이 필요해요' → '돌아가신 가족의 / 숨은보험금은 / 먼저 신청이 필요해요', sub '…신청 후 조회' → '…는 조회만 가능', 불릿 '직접 문의' → '직접 하세요'"
+    }
+  ],
+  "status": "review_only",
+  "reservation": null,
+  "queue_inserted": false,
+  "affiliate_links": false,
+  "topic": "숨은보험금 — 규모·종류, 내보험찾아줌 조회·간편청구, 이자 조건(표준약관 예시), 돌아가신 가족(상속인) 조회·직접 청구·유사 사이트 주의",
+  "hook": "안 찾아간 보험금, 10조 3천억원이래요",
+  "character": {
+    "name": "유나",
+    "type": "AI 인플루언서",
+    "reference": "2026-12-30 공개 승인본 work/ig-1230-soyoon-yuna-humid/src/c1.jpg·c3.jpg (동일 인물)"
+  },
+  "background": {
+    "regenerated": false,
+    "base": "rev1 clean/clean-1~4.jpg (동일)",
+    "note": "card2는 rev1 산출물 out/card2.jpg 바이트 그대로 복사"
+  },
+  "spec": {
+    "width": 1080,
+    "height": 1350,
+    "format": "JPEG",
+    "quality": 95,
+    "subsampling": "4:4:4",
+    "color": "RGB/sRGB",
+    "margins": {
+      "side": 60,
+      "top": 80,
+      "bottom": 80
+    },
+    "badge": "top-right 1/4~4/4 pill, right edge x=1016, top y=46",
+    "tag": "top-left \"숨은보험금\" pill, left edge x=60, top y=46",
+    "ai_label": "bottom-right \"AI 활용\" pill, right edge x=1016, bottom y=1318",
+    "text_left": 60,
+    "text_bottom": 1262
+  },
+  "build_report": {
+    "card1": {
+      "title_size": 78,
+      "sub_size": 44,
+      "bullet_size": 40,
+      "text_top": 832
+    },
+    "card3": {
+      "title_size": 78,
+      "sub_size": 44,
+      "bullet_size": 40,
+      "text_top": 720
+    },
+    "card4": {
+      "title_size": 78,
+      "sub_size": 44,
+      "bullet_size": 40,
+      "footer_size": 25,
+      "text_top": 662
+    }
+  },
+  "sources": [
+    {
+      "name": "금융위원회 보도자료 (2026-07-07) 잠자고 있는 보험금 10조 3천억원",
+      "url": "https://www.fsc.go.kr/no010101/87270"
+    },
+    {
+      "name": "금융위원회 숨은보험금 조회·청구 FAQ (2025-06-30)",
+      "url": "https://fsc.go.kr/po020201/84836"
+    },
+    {
+      "name": "금융감독원 내보험 찾아줌 안내",
+      "url": "https://www.fss.or.kr/main/prc/is/sub/is006.jsp?menuNo=900395"
+    },
+    {
+      "name": "생명보험협회 내보험찾아줌",
+      "url": "https://cont.insure.or.kr/"
+    }
+  ],
+  "files": {
+    "card1.jpg": {
+      "sha256": "da9efbfcf6dc5eadc0aa1b923f40556b76969b8e5ad19aa887fb857deba86eb2",
+      "bytes": 564702,
+      "width": 1080,
+      "height": 1350,
+      "page": "1/4",
+      "changed_from_rev1": true
+    },
+    "card2.jpg": {
+      "sha256": "984995f8bed5eaa9e1921687c343a629d10e3c211daf278b5ce1b12a91534d81",
+      "bytes": 516209,
+      "width": 1080,
+      "height": 1350,
+      "page": "2/4",
+      "changed_from_rev1": false
+    },
+    "card3.jpg": {
+      "sha256": "917dd2b2cb7cc3a029bdcfb371627fbf05b6a028ddd4f38eff93e6da468af31d",
+      "bytes": 577976,
+      "width": 1080,
+      "height": 1350,
+      "page": "3/4",
+      "changed_from_rev1": true
+    },
+    "card4.jpg": {
+      "sha256": "c4d4de61cfa4cbbc5603ce4127457760524fb796b2d2825aea572af9d00197c7",
+      "bytes": 584909,
+      "width": 1080,
+      "height": 1350,
+      "page": "4/4",
+      "changed_from_rev1": true
+    },
+    "contact-sheet_rev2.jpg": {
+      "sha256": "2302f7aa7793ad1bb2954697f3863618a4fa683a9961b1a679f7a66caef7176c",
+      "bytes": 286642,
+      "width": 1440,
+      "height": 450
+    }
+  },
+  "dedupe": "rev1(b01ffca)과 동일 소재·동일 배경, 오버레이 3장+캡션만 최소 수정. 신규 예약·큐 0 (review_only), 기존 SOYOON 08:00 LIVE 및 1/1 예약분 보호.",
+  "checked_kst": "2027-01-01 08:20~08:24",
+  "claim_checks": {
+    "deleted_word": {
+      "count_in_manuscript_rev2": 0,
+      "grep_verified": true,
+      "note": "금지 표현 삭제 확인 — manuscript_rev2.md 전체 0건"
+    },
+    "interest_basis": "생명보험 표준약관 예시 · 가입 상품 약관에 따라 다름 (만기 후 3년 지나면 0% 예시)",
+    "inheritance": "안심상속·상속인 금융거래조회는 조회만 가능, 실제 청구는 해당 보험회사에 직접"
+  }
+}
