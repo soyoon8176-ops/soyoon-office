@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-01",
+  "folder": "carryover-ig-salon-eye-jpg",
+  "account": "salonbeautynote",
+  "platform": "instagram",
+  "kind": "carousel carryover (12/30 → 2027-01-01)",
+  "manuscript_id": "IG261230-CO-SALON-01-eye-fine-lines",
+  "title": "눈가 잔주름, 크림보다 먼저 챙길 3가지",
+  "status": "review_only",
+  "reservation": null,
+  "queue_inserted": false,
+  "published": false,
+  "note": "마야 지시(2027-01-01 15:42:40 / 16:07:06 KST)에 따른 1080×1350 JPG q93 4:4:4 규격 변환 전용. 원문·텍스트·이미지 내용 변경 0, 크롭 0.",
+  "spec": {
+    "width": 1080,
+    "height": 1350,
+    "format": "JPEG",
+    "quality": 93,
+    "subsampling": "4:4:4 (Pillow subsampling=0)",
+    "progressive": false,
+    "resample": "LANCZOS",
+    "crop": "none — 1122×1402 전체 프레임을 1080×1350으로 리샘플(가로세로비 차이 0.036%, 잘라낸 픽셀 없음)",
+    "content_changed": false
+  },
+  "source": {
+    "branch": "review/2027-01-01-maya-ig-salon-eye-carryover",
+    "commit": "b7326caf5d694579a63ed86868032296f12a85f8",
+    "dir": "queue/review/2027-01-01-carryover-ig-salon-eye-assets"
+  },
+  "items": [
+    {
+      "file": "card_01.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 352748,
+      "sha256": "49912aad1b388bb12540e6e87cad3dfd2f11811decee55d74640ee51643ed247",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-salon-eye-jpg/card_01.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-salon-eye-assets/card_01.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 1958016,
+        "sha256": "31469bc4a5adcf45a582e60458116c53a8a8b31f64c53b920b7fbec7e8f798ad"
+      }
+    },
+    {
+      "file": "card_02.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 278785,
+      "sha256": "d6da30572cb5903ae9d7bd5d9dbcdaf6e257b2ae847ef16bc52e2a262bea1676",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-salon-eye-jpg/card_02.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-salon-eye-assets/card_02.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 1677685,
+        "sha256": "56509907fdaca4a72b47b1f40d4cc99ffe49d2a58735579bf2ef37f2c3ab7300"
+      }
+    },
+    {
+      "file": "card_03.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 297044,
+      "sha256": "c62bdaf3eda0eddd9ec4c4d2962a2cc0036ff564cb2957615b3ab63220dab81f",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-salon-eye-jpg/card_03.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-salon-eye-assets/card_03.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 1667813,
+        "sha256": "f3ff52301672c77eaddb385c6a8f540c74f20d3a97223c726316d26603430cd4"
+      }
+    },
+    {
+      "file": "card_04.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 262718,
+      "sha256": "cea68c0913159c87c1361c910c35c53374852c366cb9b9cf7ce8302e8d457ec4",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-salon-eye-jpg/card_04.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-salon-eye-assets/card_04.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 1666369,
+        "sha256": "68d59343c96d656b27727e61005ab3926cfec374ae7aa1e6a27f4748072ceaa1"
+      }
+    }
+  ],
+  "pq_review": {
+    "branch": "review/2027-01-01-ig-carryover-jpg-8",
+    "commit": "fa7f188d8aafaba66ae16a66cd5149e18cdb987c",
+    "dir": "queue/review/2027-01-01-ig-carryover-jpg-8/salon-eye"
+  }
+}

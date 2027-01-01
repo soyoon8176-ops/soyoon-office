@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-01",
+  "folder": "carryover-ig-soyoon-ev-jpg",
+  "account": "soyoon8176",
+  "platform": "instagram",
+  "kind": "carousel carryover (12/30 → 2027-01-01)",
+  "manuscript_id": "IG261230-CO-SOYOON-01-ev-subsidy-check",
+  "title": "2027 전기차 보조금 신청 전 3가지 먼저 확인",
+  "status": "review_only",
+  "reservation": null,
+  "queue_inserted": false,
+  "published": false,
+  "note": "마야 지시(2027-01-01 15:42:40 / 16:07:06 KST)에 따른 1080×1350 JPG q93 4:4:4 규격 변환 전용. 원문·텍스트·이미지 내용 변경 0, 크롭 0.",
+  "spec": {
+    "width": 1080,
+    "height": 1350,
+    "format": "JPEG",
+    "quality": 93,
+    "subsampling": "4:4:4 (Pillow subsampling=0)",
+    "progressive": false,
+    "resample": "LANCZOS",
+    "crop": "none — 1122×1402 전체 프레임을 1080×1350으로 리샘플(가로세로비 차이 0.036%, 잘라낸 픽셀 없음)",
+    "content_changed": false
+  },
+  "source": {
+    "branch": "review/2027-01-01-maya-ig-soyoon-ev-carryover",
+    "commit": "471094377412e9a6dc916b047b92f97b9fd95578",
+    "dir": "queue/review/2027-01-01-carryover-ig-soyoon-ev-assets"
+  },
+  "items": [
+    {
+      "file": "card_01.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 414276,
+      "sha256": "2b4bb454bc7a689404f3e95713637528173a5170962087e0ee1013ca01e44225",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-soyoon-ev-jpg/card_01.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-soyoon-ev-assets/card_01.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 2040589,
+        "sha256": "ea13904f93816766513ab2b844d50ce1f5289c22f60eb7af1408dd1d72cc5167"
+      }
+    },
+    {
+      "file": "card_02.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 317615,
+      "sha256": "c6d0b405860a0247b9ca07c6754875d29e09463329586ff525aa0277d5bb3d05",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-soyoon-ev-jpg/card_02.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-soyoon-ev-assets/card_02.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 1727312,
+        "sha256": "82b868b40e246704e1bc9d9b16afc6948842074c89088040bad1b9eca1534bc1"
+      }
+    },
+    {
+      "file": "card_03.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 323235,
+      "sha256": "fa60c32b6f06126ea7513f1c7d48488736ac6932d17f4176a85e10ceccad2afd",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-soyoon-ev-jpg/card_03.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-soyoon-ev-assets/card_03.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 1829259,
+        "sha256": "ae0e4904bb1bc88968cd8ec5f95970b02553f69f526bddbac62091d75213212b"
+      }
+    },
+    {
+      "file": "card_04.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 308439,
+      "sha256": "ea8b70eeda7f38320adaf45a5ec1c0bca3689305850a984054e065d9c0a274b9",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-soyoon-ev-jpg/card_04.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-soyoon-ev-assets/card_04.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 1776585,
+        "sha256": "21f9f1faec3371da07c31ee88d15d465067d48533082e775a5b9b261f521d541"
+      }
+    }
+  ],
+  "pq_review": {
+    "branch": "review/2027-01-01-ig-carryover-jpg-8",
+    "commit": "fa7f188d8aafaba66ae16a66cd5149e18cdb987c",
+    "dir": "queue/review/2027-01-01-ig-carryover-jpg-8/soyoon-ev"
+  }
+}
