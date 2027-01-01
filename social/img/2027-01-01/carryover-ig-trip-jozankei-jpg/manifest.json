@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-01",
+  "folder": "carryover-ig-trip-jozankei-jpg",
+  "account": "tripbudgetnote",
+  "platform": "instagram",
+  "kind": "carousel carryover (12/30 → 2027-01-01)",
+  "manuscript_id": "IG261230-CO-TRIP-01-jozankei-daytrip",
+  "title": "삿포로 근교 조잔케이 온천, 숙박 없이 당일치기",
+  "status": "review_only",
+  "reservation": null,
+  "queue_inserted": false,
+  "published": false,
+  "note": "마야 지시(2027-01-01 16:17:35 KST, ts 1798787855.773439)에 따른 1080×1350 JPG q93 4:4:4 규격 변환 전용. 원문·텍스트·이미지 내용 변경 0, 크롭 0.",
+  "spec": {
+    "width": 1080,
+    "height": 1350,
+    "format": "JPEG",
+    "quality": 93,
+    "subsampling": "4:4:4 (Pillow subsampling=0)",
+    "progressive": false,
+    "resample": "LANCZOS",
+    "crop": "none — 1122×1402 전체 프레임을 1080×1350으로 리샘플(가로세로비 차이 0.036%, 잘라낸 픽셀 없음)",
+    "content_changed": false
+  },
+  "source": {
+    "branch": "review/2027-01-01-maya-ig-trip-jozankei-carryover",
+    "commit": "8712aeb07a6918c0323efda8bc0439f0ef62ebc8",
+    "dir": "queue/review/2027-01-01-carryover-ig-trip-jozankei-assets"
+  },
+  "items": [
+    {
+      "file": "card_01.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 609219,
+      "sha256": "299e25c2cb1d0d7128db61a993272bfd723e2ca1c63678a97a2f5e3eee82e7a9",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-trip-jozankei-jpg/card_01.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-trip-jozankei-assets/card_01.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 2777210,
+        "sha256": "52466264ac68a5b248d76475ac6779dce7f683a4a2d66808879f6dc993e13b14"
+      }
+    },
+    {
+      "file": "card_02.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 487841,
+      "sha256": "d4f97623850bdf910393f88d59c51dd56a125ddb17fc93a8f034e69f92400552",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-trip-jozankei-jpg/card_02.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-trip-jozankei-assets/card_02.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 2228878,
+        "sha256": "4835f6720779ea8cb290f8bf30e20db5cbcdcb0981968e52bf43bf42171d4fc0"
+      }
+    },
+    {
+      "file": "card_03.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 540411,
+      "sha256": "b0752db6eb706578c785844fb09934487c2eaa79efa26f12b484f3eefa9be2d9",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-trip-jozankei-jpg/card_03.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-trip-jozankei-assets/card_03.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 2538111,
+        "sha256": "15da5b860c09399f5408009248a4eec4dd7663d85bb3f387803a41a5986b4e7f"
+      }
+    },
+    {
+      "file": "card_04.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 528171,
+      "sha256": "c3d6f2989ec207b6185039357cd7390051544530acda845fafa7ab2a62073e2a",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-trip-jozankei-jpg/card_04.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-trip-jozankei-assets/card_04.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 2299070,
+        "sha256": "49ad4cdae45cbacd7b451cd98233f4dee89cb27bc39e0cd8c334290008170e4b"
+      }
+    }
+  ],
+  "pq_review": {
+    "branch": "review/2027-01-01-ig-carryover-trip-jozankei-jpg",
+    "commit": "c12b21fc7ce7ee9190606efc384774c0abfd69e3",
+    "dir": "queue/review/2027-01-01-ig-carryover-trip-jozankei-jpg/trip-jozankei"
+  }
+}
