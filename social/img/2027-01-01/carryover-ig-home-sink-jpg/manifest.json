@@ -1,0 +1,113 @@
+{
+  "date": "2027-01-01",
+  "folder": "carryover-ig-home-sink-jpg",
+  "account": "home.curate.kr",
+  "platform": "instagram",
+  "kind": "carousel carryover (12/30 → 2027-01-01)",
+  "manuscript_id": "IG261230-CO-HOME-01-sink-drain",
+  "title": "세면대 물이 잘 안 내려갈 때, 세정제 붓기 전에 확인할 3가지",
+  "status": "review_only",
+  "reservation": null,
+  "queue_inserted": false,
+  "published": false,
+  "note": "마야 지시(2027-01-01 16:13:36 KST, ts 1798787616.044469 — 3세트 12장)에 따른 1080×1350 JPG q93 4:4:4 규격 변환 전용. 원문·텍스트·이미지 내용 변경 0, 크롭 0.",
+  "spec": {
+    "width": 1080,
+    "height": 1350,
+    "format": "JPEG",
+    "quality": 93,
+    "subsampling": "4:4:4 (Pillow subsampling=0)",
+    "progressive": false,
+    "resample": "LANCZOS",
+    "crop": "none — 1122×1402 전체 프레임을 1080×1350으로 리샘플(가로세로비 차이 0.036%, 잘라낸 픽셀 없음)",
+    "content_changed": false
+  },
+  "source": {
+    "branch": "review/2027-01-01-maya-ig-home-sink-carryover",
+    "commit": "e5efe8446b268420d9f41ad8d0eab8a81e95c3f3",
+    "dir": "queue/review/2027-01-01-carryover-ig-home-sink-assets"
+  },
+  "items": [
+    {
+      "file": "card_01.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 282974,
+      "sha256": "cc092d97c003b25c806b068fcaa19ee4eb31dff3d7b790b26aeb9ebadbff7252",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-home-sink-jpg/card_01.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-home-sink-assets/card_01.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 1680089,
+        "sha256": "9bbd203056754c6b8cf0225cf17b94649539e3dca36f71940635fd4eff3cf2a3"
+      }
+    },
+    {
+      "file": "card_02.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 262106,
+      "sha256": "d53170d625e5db39765a171680d1ef0d1eeeecfb3da0b704ac71b0c00cb1c217",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-home-sink-jpg/card_02.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-home-sink-assets/card_02.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 1622896,
+        "sha256": "2dd5238e069b8089f8ee8b68f976f43cdf704cf89584eeb4b6fbb2880ab6ac14"
+      }
+    },
+    {
+      "file": "card_03.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 277885,
+      "sha256": "6fc07f77bc30ba637b5a103473786985a4dad7d37bc007ed96f791f64d2fc8a3",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-home-sink-jpg/card_03.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-home-sink-assets/card_03.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 1647563,
+        "sha256": "21ca90c6519ccae0ded255e08e386c2a075d3fdcf410cbcee9ef87960e7bcc79"
+      }
+    },
+    {
+      "file": "card_04.jpg",
+      "size": [
+        1080,
+        1350
+      ],
+      "bytes": 292245,
+      "sha256": "1218428533843e2dd4658f4cb4b3e87568d34e94514bd4b4aed3609c1e505904",
+      "public_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-01/carryover-ig-home-sink-jpg/card_04.jpg",
+      "source_png": {
+        "path": "queue/review/2027-01-01-carryover-ig-home-sink-assets/card_04.png",
+        "size": [
+          1122,
+          1402
+        ],
+        "bytes": 1722935,
+        "sha256": "460e430fef27e834e18ac7f5657d45f35cd512f1cf1381ba38e0761154289998"
+      }
+    }
+  ],
+  "pq_review": {
+    "branch": "review/2027-01-01-ig-carryover-home-sink-jpg",
+    "commit": "09a2c4822497b5537b9c49a6bea219c29f5a2d0f",
+    "dir": "queue/review/2027-01-01-ig-carryover-home-sink-jpg/home-sink"
+  }
+}
