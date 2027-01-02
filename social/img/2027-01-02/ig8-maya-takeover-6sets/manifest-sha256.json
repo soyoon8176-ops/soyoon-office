@@ -1,0 +1,242 @@
+{
+  "title": "IG8 마야 인수 6세트(24장) 통합 ZIP manifest",
+  "created_at": "2027-01-02T12:40:00+09:00",
+  "source_repo": "soyoon8176-ops/soyoon-office",
+  "source_commit": "20dc4c962ba0e8b8fe89c9ce66fd3b024a298d73",
+  "source_path": "social/img/2027-01-02/ig8-maya-takeover-6sets/",
+  "source_reference": "fb3d7ee7 승인본(원본 바이트 무변경, 재인코딩 0)",
+  "pages_base_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/",
+  "zip": {
+    "name": "ig8-maya-takeover-6sets-24imgs.zip",
+    "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/ig8-maya-takeover-6sets-24imgs.zip",
+    "bytes": 6726347,
+    "sha256": "39d0ae2f3dcdd190206958371297f677293ed9d0ade24ba325f6b5e6b521d320",
+    "entry_count": 24,
+    "compression": "store (ZIP_STORED, 재압축 없음 — 내부 파일 바이트 = 원본 바이트)",
+    "entry_path_root": "세트 폴더명/01.jpg~04.jpg (6세트 x 4장)"
+  },
+  "verification": {
+    "checked": 24,
+    "matched": 24,
+    "method": "ZIP 해제 후 SHA-256 == 저장소 원본 == manifest-sha256.txt 24/24 일치",
+    "original_manifest_txt_url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/manifest-sha256.txt"
+  },
+  "sets": [
+    {
+      "set": "02-trip-onsen",
+      "channel": "tripbudgetnote",
+      "count": 4,
+      "total_bytes": 1146583,
+      "files": [
+        {
+          "path": "02-trip-onsen/01.jpg",
+          "zip_entry": "02-trip-onsen/01.jpg",
+          "bytes": 304974,
+          "sha256": "cc727bcb92eea685ccbd77bfab342e53a0737167d6a3c05ff458bdb5ab4d106d",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/02-trip-onsen/01.jpg"
+        },
+        {
+          "path": "02-trip-onsen/02.jpg",
+          "zip_entry": "02-trip-onsen/02.jpg",
+          "bytes": 304615,
+          "sha256": "d5d8f3f4fd1c10bf7f778f7bcabcd0e662f4e2d9dd114ac509e43d5af2d989e1",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/02-trip-onsen/02.jpg"
+        },
+        {
+          "path": "02-trip-onsen/03.jpg",
+          "zip_entry": "02-trip-onsen/03.jpg",
+          "bytes": 258017,
+          "sha256": "52536f6b343488979a9b47c0e343dd7ccfe29251bc856d883c640958b260ef7f",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/02-trip-onsen/03.jpg"
+        },
+        {
+          "path": "02-trip-onsen/04.jpg",
+          "zip_entry": "02-trip-onsen/04.jpg",
+          "bytes": 278977,
+          "sha256": "9d066b61c9c1e9aa051ad4c840f8e3f5e257216cfe786b9ee1defc11338b5803",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/02-trip-onsen/04.jpg"
+        }
+      ]
+    },
+    {
+      "set": "03-soyoon-energy-voucher",
+      "channel": "soyoon8176",
+      "count": 4,
+      "total_bytes": 1253483,
+      "files": [
+        {
+          "path": "03-soyoon-energy-voucher/01.jpg",
+          "zip_entry": "03-soyoon-energy-voucher/01.jpg",
+          "bytes": 313962,
+          "sha256": "6dc5fbd8d19be892935d8973e6a29c4885cf1bbad5edddedbc04f88f3192eaca",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/03-soyoon-energy-voucher/01.jpg"
+        },
+        {
+          "path": "03-soyoon-energy-voucher/02.jpg",
+          "zip_entry": "03-soyoon-energy-voucher/02.jpg",
+          "bytes": 243829,
+          "sha256": "f6e8b0c4b72ea703318e37539b014d8f6925956dcc26d16a9299168b869c4dd5",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/03-soyoon-energy-voucher/02.jpg"
+        },
+        {
+          "path": "03-soyoon-energy-voucher/03.jpg",
+          "zip_entry": "03-soyoon-energy-voucher/03.jpg",
+          "bytes": 326455,
+          "sha256": "7eeeba3354484088833c7eeb6bc37b515192cf0520998f7fd7a706e8e5ae951e",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/03-soyoon-energy-voucher/03.jpg"
+        },
+        {
+          "path": "03-soyoon-energy-voucher/04.jpg",
+          "zip_entry": "03-soyoon-energy-voucher/04.jpg",
+          "bytes": 369237,
+          "sha256": "cda8f1f37bdf3af4889cfdad2c6875035db52dc45645733bb2469f5f49acc3f4",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/03-soyoon-energy-voucher/04.jpg"
+        }
+      ]
+    },
+    {
+      "set": "04-soyoon-policy-fund",
+      "channel": "soyoon8176",
+      "count": 4,
+      "total_bytes": 1037754,
+      "files": [
+        {
+          "path": "04-soyoon-policy-fund/01.jpg",
+          "zip_entry": "04-soyoon-policy-fund/01.jpg",
+          "bytes": 242364,
+          "sha256": "851c42f55cb684104f235cbab227f9410c38f80c5a0db22e8b3aef6c50aad2cd",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/04-soyoon-policy-fund/01.jpg"
+        },
+        {
+          "path": "04-soyoon-policy-fund/02.jpg",
+          "zip_entry": "04-soyoon-policy-fund/02.jpg",
+          "bytes": 293479,
+          "sha256": "d7a4f1c5130048bffeebe3f59273150d44c83f874f8f31c07a471f76726f8999",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/04-soyoon-policy-fund/02.jpg"
+        },
+        {
+          "path": "04-soyoon-policy-fund/03.jpg",
+          "zip_entry": "04-soyoon-policy-fund/03.jpg",
+          "bytes": 259357,
+          "sha256": "84d5598760f3da5535bcb7242295d75acd30de8c60434027b3aa38aef5155f16",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/04-soyoon-policy-fund/03.jpg"
+        },
+        {
+          "path": "04-soyoon-policy-fund/04.jpg",
+          "zip_entry": "04-soyoon-policy-fund/04.jpg",
+          "bytes": 242554,
+          "sha256": "06267197fca09be906d9952a02e480c470f5ec78799645933e2e9345b8099062",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/04-soyoon-policy-fund/04.jpg"
+        }
+      ]
+    },
+    {
+      "set": "05-home-blanket-wash",
+      "channel": "home.curate.kr",
+      "count": 4,
+      "total_bytes": 1098860,
+      "files": [
+        {
+          "path": "05-home-blanket-wash/01.jpg",
+          "zip_entry": "05-home-blanket-wash/01.jpg",
+          "bytes": 298990,
+          "sha256": "c2b08b2d9c715c35379bd5e6e20c7874c3999837eee76dbd8564a25aa1a533dd",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/05-home-blanket-wash/01.jpg"
+        },
+        {
+          "path": "05-home-blanket-wash/02.jpg",
+          "zip_entry": "05-home-blanket-wash/02.jpg",
+          "bytes": 285387,
+          "sha256": "e8ccfa7907b9f566ee088d1963fdd66149e37573d9e8c2ec3ae10d022a8e83b6",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/05-home-blanket-wash/02.jpg"
+        },
+        {
+          "path": "05-home-blanket-wash/03.jpg",
+          "zip_entry": "05-home-blanket-wash/03.jpg",
+          "bytes": 255768,
+          "sha256": "d0cc4f1c20f1af098bc51d411760c71befc47bcfcdbab8d81e09dbf4057b8a92",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/05-home-blanket-wash/03.jpg"
+        },
+        {
+          "path": "05-home-blanket-wash/04.jpg",
+          "zip_entry": "05-home-blanket-wash/04.jpg",
+          "bytes": 258715,
+          "sha256": "a10b56493746aa373c0ce439b7b879a349b049347f8c53aa7c349ecdb8519bb8",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/05-home-blanket-wash/04.jpg"
+        }
+      ]
+    },
+    {
+      "set": "07-salon-gray-hair",
+      "channel": "salonbeautynote",
+      "count": 4,
+      "total_bytes": 1116720,
+      "files": [
+        {
+          "path": "07-salon-gray-hair/01.jpg",
+          "zip_entry": "07-salon-gray-hair/01.jpg",
+          "bytes": 293779,
+          "sha256": "9b07035834aef5b07b16cad585bb64a28840c10535f01ad263010350d60a71ec",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/07-salon-gray-hair/01.jpg"
+        },
+        {
+          "path": "07-salon-gray-hair/02.jpg",
+          "zip_entry": "07-salon-gray-hair/02.jpg",
+          "bytes": 264024,
+          "sha256": "3ab736796b95d77fe54950e27c20f4c365d9610b206de280d030ce289b2cbbaa",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/07-salon-gray-hair/02.jpg"
+        },
+        {
+          "path": "07-salon-gray-hair/03.jpg",
+          "zip_entry": "07-salon-gray-hair/03.jpg",
+          "bytes": 280258,
+          "sha256": "29ad595772f2dce8d28f8f35bf8eea6def1ebcac1e8a30b0a4c573d66eddffda",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/07-salon-gray-hair/03.jpg"
+        },
+        {
+          "path": "07-salon-gray-hair/04.jpg",
+          "zip_entry": "07-salon-gray-hair/04.jpg",
+          "bytes": 278659,
+          "sha256": "5b8dfd011f762992e70ebe574534e56b3bf285affcaa9be02cb1d15c3949e5d5",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/07-salon-gray-hair/04.jpg"
+        }
+      ]
+    },
+    {
+      "set": "08-trip-new-chitose-sapporo",
+      "channel": "tripbudgetnote",
+      "count": 4,
+      "total_bytes": 1069781,
+      "files": [
+        {
+          "path": "08-trip-new-chitose-sapporo/01.jpg",
+          "zip_entry": "08-trip-new-chitose-sapporo/01.jpg",
+          "bytes": 230607,
+          "sha256": "1e10936bc602be13fa3328f9ebcd1528b61ba34109e2072090f172fe5587cadc",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/08-trip-new-chitose-sapporo/01.jpg"
+        },
+        {
+          "path": "08-trip-new-chitose-sapporo/02.jpg",
+          "zip_entry": "08-trip-new-chitose-sapporo/02.jpg",
+          "bytes": 280911,
+          "sha256": "8c66884592fea87d955fd993ae17daf7e7247c4aa25caafe0b4c665d512b2f6a",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/08-trip-new-chitose-sapporo/02.jpg"
+        },
+        {
+          "path": "08-trip-new-chitose-sapporo/03.jpg",
+          "zip_entry": "08-trip-new-chitose-sapporo/03.jpg",
+          "bytes": 264967,
+          "sha256": "487f4e6419018ef631b400264df4bf4cae83bdcee1742cbd2a46ee2f1d15bd8a",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/08-trip-new-chitose-sapporo/03.jpg"
+        },
+        {
+          "path": "08-trip-new-chitose-sapporo/04.jpg",
+          "zip_entry": "08-trip-new-chitose-sapporo/04.jpg",
+          "bytes": 293296,
+          "sha256": "5fef4aa0291f2f94107f457cdc88dce66033b4e2e14680de156f45a9cfcea550",
+          "url": "https://soyoon8176-ops.github.io/soyoon-office/social/img/2027-01-02/ig8-maya-takeover-6sets/08-trip-new-chitose-sapporo/04.jpg"
+        }
+      ]
+    }
+  ]
+}
