@@ -10,11 +10,11 @@
   "KC270103-05"
  ],
  "slot_source": "마야 2027-01-02 11:05:44 B0 판정 #윤니크-전체 thread 1798540258.934429 ts 1798855544.004269 — KC01~05 채택(D-1 후보표 c76fd10). 최종 발행 PASS 아님.",
- "spec": "대표 A 1080x1080 JPEG 1장 + 본문 1080x1350 JPEG 4장 = 편당 5장, 총 25장 · 전 장 우하단 'AI 활용' 배지 · 텍스트는 Pretendard 로컬 합성 · 제휴 0 · 순수 정보형",
+ "spec": "대표 A 1080x1080 JPEG 1장 + 본문 1080x1350 JPEG 4장 = 편당 5장, 총 25장 · 전 장 우하단 'AI 활용' 배지 · 텍스트는 Pretendard 로컬 합성 · 제휴 0 · 순수 정보형. 대안 alt 2장 별도",
  "image_generation": {
   "priority": "2027-01-01 소윤짱 님 확정 — 원글·이미지·검수 모두 ChatGPT 일반 Chat 모드 1순위",
-  "method": "chatgpt.com 일반 Chat 모드에서 편당 실사 배경 5장씩(1:1 정사각형 1 + 4:5 세로 4) 생성 요청 → 다운로드(PNG) → 텍스트·배지 로컬 합성 → JPEG 저장",
-  "result": "ChatGPT 성공 — 5편 전편(25장 배경) ChatGPT 일반 Chat 생성, 내장 images 스킬 대체 0건",
+  "method": "chatgpt.com 일반 Chat 모드에서 편당 실사 배경 5장씩(1:1 정사각형 1 + 4:5 세로 4) 생성 요청 → 다운로드(PNG) → 텍스트·배지 로컬 합성 → JPEG 저장. rev3에서 KC04 카드05 배경 1회 추가 생성(2안).",
+  "result": "ChatGPT 성공 — 5편 전편(25장 배경)+rev3 교체 배경 2장 모두 ChatGPT 일반 Chat 생성, 내장 images 스킬 대체 0건",
   "chats": [
    {
     "item": "KC270103-01",
@@ -45,13 +45,19 @@
     "url": "https://chatgpt.com/c/6b38630c-adb4-83ec-9cb3-83bba415a4e3",
     "took": "약 2분",
     "note": "1회 요청으로 5장 순차 생성(완료 순서로 표시) → 파일명으로 내용 구분·시리즈 다운로드"
+   },
+   {
+    "item": "KC270103-04 (rev3 교체)",
+    "url": "https://chatgpt.com/c/6b386a60-7ba4-83ec-a7f3-0ca652f37c9d",
+    "took": "약 2분(생성 1m 1s)",
+    "note": "rev3: 카드 05 배경 교체용 ChatGPT 일반 Chat 1회 요청 → 4:5 세로 2장 생성(① 조절식 침대 상체 전체 완만한 경사 = 본 이미지 1730-05-habit.jpg, ② 저녁 식사 후 주방 정리 = 대안 optB). 다운로드: downloads/경사진 침대에서의 편안한 수면-1.png(1,916,265B), downloads/저녁 식사 후 주방 정리-2.png(1,843,029B)"
    }
   ],
   "prompt_rules": "모든 요청에 '글자·숫자·로고·워터마크·브랜드 금지(no text)', 인물은 '한국인만', 대표 1:1은 왼쪽 절반 여백, 본문 4:5는 아래쪽 여백, 스마트워치 화면·본체에도 글자·숫자·로고 금지 명시",
-  "raw_dir": "/workspace/tmp-0102-kc5d1/raw/ (kc01~kc05) · downloads/ ChatGPT 원본 PNG 25장"
+  "raw_dir": "/workspace/tmp-0102-kc5d1/raw/ (kc01~kc05, rev3 kc04/06_bed.png·07_kitchen.png) · downloads/ ChatGPT 원본 PNG"
  },
- "rendering": "/workspace/tmp-0102-kc5d1/render_d1.py + jobs_kc01~05.py — Pretendard Black/Bold, 크림 패널, 골드 포인트, 우하단 'AI 활용' 배지. 텍스트는 원고·공식 원문 수치만 사용",
- "visual_check": "25장 전수 read_file 육안 검수(rev1 2027-01-02 11:24~11:47 KST, rev2 변경 9장 2027-01-02 11:56~11:57 KST): 한글 오탈자 0, 숫자 오기 0, 잘림·겹침 0, 워터마크·브랜드 로고 0, 전 장 우하단 'AI 활용' 배지 확인. AI 생성 설명 이미지(실제 진료 장면·환자 사진·실제 제품 사진 아님)를 캡션과 원고 말미에 명시. 편집 마커 0",
+ "rendering": "/workspace/tmp-0102-kc5d1/render_d1.py + jobs_kc01~05.py + jobs_alt.py — Pretendard Black/Bold, 크림 패널, 골드 포인트, 우하단 'AI 활용' 배지. 텍스트는 원고·공식 원문 수치만 사용",
+ "visual_check": "25장 전수 read_file 육안 검수(rev1 2027-01-02 11:24~11:47 KST, rev2 변경 9장 11:56~11:57 KST, rev3 변경 12장+대안 2장 12:13~12:15 KST): 한글 오탈자 0, 숫자 오기 0, 잘림·겹침 0, 워터마크·브랜드 로고 0, 전 장 우하단 'AI 활용' 배지 확인. AI 생성 설명 이미지(실제 진료 장면·환자 사진·실제 제품 사진 아님)를 캡션과 원고 말미에 명시. 편집 마커 0",
  "ai_disclosure": "전 장 ChatGPT 이미지 생성 + 텍스트 합성 → 이미지 우하단 'AI 활용' 배지, 캡션 'AI 생성 설명 이미지' 명시, 원고 말미 '이 글의 사진은 AI로 만든 설명용 이미지이며 실제 진료 장면·환자 사진이 아니에요.'(05는 실제 제품 사진 아님) 고지 포함",
  "status": "review_only",
  "approval": null,
@@ -81,14 +87,15 @@
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1030-01-thumb.jpg",
    "bytes": 203004,
    "sha256": "6556380437ca1bb38539038206af683a014f5098e2ce37870834357b8d9f04f9",
-   "prev_sha256": "291c02680d653b57db09821a259e651058c7c6ce0e232ed360f82540a60f9069",
+   "prev_sha256": "6556380437ca1bb38539038206af683a014f5098e2ce37870834357b8d9f04f9",
    "prev_sha256_rev1": "291c02680d653b57db09821a259e651058c7c6ce0e232ed360f82540a60f9069",
    "width": 1080,
    "height": 1080,
    "format": "JPEG",
    "caption": "침대 가장자리에 앉아 이마를 짚고 어지러워하는 중년 여성 · AI 생성 설명 이미지(실제 진료 장면·환자 사진 아님)",
    "adopted": true,
-   "changed_in_rev2": true
+   "changed_in_rev2": true,
+   "changed_in_rev3": false
   },
   {
    "order": 2,
@@ -97,8 +104,8 @@
    "item": "KC270103-01",
    "file": "naver-2027-01-03-1030-02-cause.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1030-02-cause.jpg",
-   "bytes": 317478,
-   "sha256": "6280052b8dacd810f67db83da2b4418c40de4180410bb279576bbffa06b30107",
+   "bytes": 317033,
+   "sha256": "7c28a6891f6b64021c1cb5b880435e1b3b5bc10e749c29f22d0cb5e8b58ac7c9",
    "prev_sha256": "6280052b8dacd810f67db83da2b4418c40de4180410bb279576bbffa06b30107",
    "prev_sha256_rev1": "6280052b8dacd810f67db83da2b4418c40de4180410bb279576bbffa06b30107",
    "width": 1080,
@@ -106,7 +113,8 @@
    "format": "JPEG",
    "caption": "침대에 누워 어지러움을 느끼는 중년 여성 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": true
   },
   {
    "order": 3,
@@ -115,8 +123,8 @@
    "item": "KC270103-01",
    "file": "naver-2027-01-03-1030-03-diff.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1030-03-diff.jpg",
-   "bytes": 306523,
-   "sha256": "a582ad8fd67d4016a98238cedb6f4dd8a24a0c8699a1e51abc0cf383e0a72ced",
+   "bytes": 307565,
+   "sha256": "719b3a74d8b25670c3a0278c2463afad0501d4715974e1a8967d5b7a0f504d55",
    "prev_sha256": "a582ad8fd67d4016a98238cedb6f4dd8a24a0c8699a1e51abc0cf383e0a72ced",
    "prev_sha256_rev1": "a582ad8fd67d4016a98238cedb6f4dd8a24a0c8699a1e51abc0cf383e0a72ced",
    "width": 1080,
@@ -124,7 +132,8 @@
    "format": "JPEG",
    "caption": "일어서다 어지러움을 느껴 의자를 짚은 중년 여성 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": true
   },
   {
    "order": 4,
@@ -133,16 +142,17 @@
    "item": "KC270103-01",
    "file": "naver-2027-01-03-1030-04-119.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1030-04-119.jpg",
-   "bytes": 290258,
-   "sha256": "c5a07fd097c3806654802da0dbd8e62300e68ba130556b559bef1227764ee815",
-   "prev_sha256": "591ec8185d4c2b72b89023a11c3b97294f2d790bf6c35704245a49c95e703c09",
+   "bytes": 289905,
+   "sha256": "e03f6319e95d75205ef36064a3733fcb593f7ce58a3f03e6aec7f26334c19435",
+   "prev_sha256": "c5a07fd097c3806654802da0dbd8e62300e68ba130556b559bef1227764ee815",
    "prev_sha256_rev1": "591ec8185d4c2b72b89023a11c3b97294f2d790bf6c35704245a49c95e703c09",
    "width": 1080,
    "height": 1350,
    "format": "JPEG",
    "caption": "휴대폰을 들고 걱정스러운 표정의 중년 남성 · AI 생성 설명 이미지(실제 진료 장면·환자 사진 아님)",
    "adopted": true,
-   "changed_in_rev2": true
+   "changed_in_rev2": true,
+   "changed_in_rev3": true
   },
   {
    "order": 5,
@@ -151,8 +161,8 @@
    "item": "KC270103-01",
    "file": "naver-2027-01-03-1030-05-care.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1030-05-care.jpg",
-   "bytes": 297712,
-   "sha256": "96a7d6c596accf743681618f2e259c76bdc5489a01fa66d3d279ea31c132517a",
+   "bytes": 303450,
+   "sha256": "85e94961b9504fd0b5daaddda0704cdc238a77d564b5c0d43d0329179b9ccdc6",
    "prev_sha256": "96a7d6c596accf743681618f2e259c76bdc5489a01fa66d3d279ea31c132517a",
    "prev_sha256_rev1": "96a7d6c596accf743681618f2e259c76bdc5489a01fa66d3d279ea31c132517a",
    "width": 1080,
@@ -160,7 +170,8 @@
    "format": "JPEG",
    "caption": "진료실에서 안구운동검사를 설명하는 의사와 환자 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": true
   },
   {
    "order": 1,
@@ -178,7 +189,8 @@
    "format": "JPEG",
    "caption": "사무실에서 한쪽 어깨를 주무르는 40대 여성 · AI 생성 설명 이미지(실제 진료 장면·환자 사진 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": false
   },
   {
    "order": 2,
@@ -187,8 +199,8 @@
    "item": "KC270103-02",
    "file": "naver-2027-01-03-1230-02-cause.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1230-02-cause.jpg",
-   "bytes": 277798,
-   "sha256": "ba7848807d82d62efcbbd9486dca48331b2fb71efc20d65cb6f1c771c883893b",
+   "bytes": 278012,
+   "sha256": "00f761c56b4b7264376cd27d73cff05258c83adc02771c1a4fada72ac9a4a786",
    "prev_sha256": "ba7848807d82d62efcbbd9486dca48331b2fb71efc20d65cb6f1c771c883893b",
    "prev_sha256_rev1": "ba7848807d82d62efcbbd9486dca48331b2fb71efc20d65cb6f1c771c883893b",
    "width": 1080,
@@ -196,7 +208,8 @@
    "format": "JPEG",
    "caption": "모니터를 바라보며 컴퓨터 작업하는 중년 직장인 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": true
   },
   {
    "order": 3,
@@ -207,14 +220,15 @@
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1230-03-frozen.jpg",
    "bytes": 303882,
    "sha256": "137749ef1cd3c1bcf1a04478841e1fa657c006deedf7bda02e94618d204b2ec3",
-   "prev_sha256": "8f82289f5a621283482a57cc89f4b5e4a413a964183df2d4eb65d0b9c90de599",
+   "prev_sha256": "137749ef1cd3c1bcf1a04478841e1fa657c006deedf7bda02e94618d204b2ec3",
    "prev_sha256_rev1": "8f82289f5a621283482a57cc89f4b5e4a413a964183df2d4eb65d0b9c90de599",
    "width": 1080,
    "height": 1350,
    "format": "JPEG",
    "caption": "어깨 관절을 검사하는 의사와 환자 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": true
+   "changed_in_rev2": true,
+   "changed_in_rev3": false
   },
   {
    "order": 4,
@@ -225,14 +239,15 @@
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1230-04-signs.jpg",
    "bytes": 249130,
    "sha256": "f0eb7ec906a91342fcf2909969869cc0e89bea77f7ade5afddb1a1d960d58794",
-   "prev_sha256": "da6c249f702823c9edd11919d9cb88dd8c270945ba39ae5db64c0c0f1d052a5d",
+   "prev_sha256": "f0eb7ec906a91342fcf2909969869cc0e89bea77f7ade5afddb1a1d960d58794",
    "prev_sha256_rev1": "da6c249f702823c9edd11919d9cb88dd8c270945ba39ae5db64c0c0f1d052a5d",
    "width": 1080,
    "height": 1350,
    "format": "JPEG",
    "caption": "밤에 어깨 통증으로 잠에서 깬 중년 남성 · AI 생성 설명 이미지(실제 진료 장면·환자 사진 아님)",
    "adopted": true,
-   "changed_in_rev2": true
+   "changed_in_rev2": true,
+   "changed_in_rev3": false
   },
   {
    "order": 5,
@@ -243,14 +258,15 @@
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1230-05-stretch.jpg",
    "bytes": 263954,
    "sha256": "614f600db9c69d1e53123d406579bb9827ef2aead012c3f69229001ddbd4231a",
-   "prev_sha256": "9854e49b713f8aa1ba528d619826380e89d77ac52a0181b9b922cbd0c887047c",
+   "prev_sha256": "614f600db9c69d1e53123d406579bb9827ef2aead012c3f69229001ddbd4231a",
    "prev_sha256_rev1": "9854e49b713f8aa1ba528d619826380e89d77ac52a0181b9b922cbd0c887047c",
    "width": 1080,
    "height": 1350,
    "format": "JPEG",
    "caption": "거실에서 벽을 짚고 어깨 스트레칭하는 중년 여성 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": true
+   "changed_in_rev2": true,
+   "changed_in_rev3": false
   },
   {
    "order": 1,
@@ -259,8 +275,8 @@
    "item": "KC270103-03",
    "file": "naver-2027-01-03-1500-01-thumb.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1500-01-thumb.jpg",
-   "bytes": 268115,
-   "sha256": "434728c8b2e9f193e0ebfa467518c606903aee6fa962ec056cea94d6ebfade58",
+   "bytes": 254765,
+   "sha256": "5dde3d002e91d767606a4ca8a248181588df359a30d43a94dba62eac5a0f2939",
    "prev_sha256": "434728c8b2e9f193e0ebfa467518c606903aee6fa962ec056cea94d6ebfade58",
    "prev_sha256_rev1": "434728c8b2e9f193e0ebfa467518c606903aee6fa962ec056cea94d6ebfade58",
    "width": 1080,
@@ -268,7 +284,8 @@
    "format": "JPEG",
    "caption": "식탁에서 손끝 채혈로 혈당을 측정하는 40대 여성 · AI 생성 설명 이미지(실제 진료 장면·환자 사진 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": true
   },
   {
    "order": 2,
@@ -286,7 +303,8 @@
    "format": "JPEG",
    "caption": "병원 채혈실에서 팔뚝 채혈을 하는 장면 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": false
   },
   {
    "order": 3,
@@ -304,7 +322,8 @@
    "format": "JPEG",
    "caption": "검사실에서 포도당 용액을 마시는 중년 여성 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": false
   },
   {
    "order": 4,
@@ -313,16 +332,17 @@
    "item": "KC270103-03",
    "file": "naver-2027-01-03-1500-04-confirm.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1500-04-confirm.jpg",
-   "bytes": 311921,
-   "sha256": "cb7d3b45d6af426bc351433b394dbbceef95ee7ef7f4a791a242b40710895eb2",
-   "prev_sha256": "c594cfa7c8c19e8c6994dc6dc8498660eb0347b5483ff278936af28a6b21f50a",
+   "bytes": 320003,
+   "sha256": "0cd71caf83d3943a148b73ecbb0e0e664af7c3c6af430a474f42d666bdb49f4f",
+   "prev_sha256": "cb7d3b45d6af426bc351433b394dbbceef95ee7ef7f4a791a242b40710895eb2",
    "prev_sha256_rev1": "c594cfa7c8c19e8c6994dc6dc8498660eb0347b5483ff278936af28a6b21f50a",
    "width": 1080,
    "height": 1350,
    "format": "JPEG",
    "caption": "식탁에서 혈당 측정기 옆에 기록하는 중년 남성 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": true
+   "changed_in_rev2": true,
+   "changed_in_rev3": true
   },
   {
    "order": 5,
@@ -331,8 +351,8 @@
    "item": "KC270103-03",
    "file": "naver-2027-01-03-1500-05-prevent.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1500-05-prevent.jpg",
-   "bytes": 310184,
-   "sha256": "154628b96ad4121775ef32743c6173fe95e2d226ef9e14364e503fa0d1613626",
+   "bytes": 312227,
+   "sha256": "a33683df6d5b1a55ec8d7d1cf0bdf429849bf05a3814aabf871310b263b2fcd3",
    "prev_sha256": "154628b96ad4121775ef32743c6173fe95e2d226ef9e14364e503fa0d1613626",
    "prev_sha256_rev1": "154628b96ad4121775ef32743c6173fe95e2d226ef9e14364e503fa0d1613626",
    "width": 1080,
@@ -340,7 +360,8 @@
    "format": "JPEG",
    "caption": "진료실에서 검사 결과를 함께 보는 의사와 환자 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": true
   },
   {
    "order": 1,
@@ -358,7 +379,8 @@
    "format": "JPEG",
    "caption": "저녁 식탁에서 가슴을 짚고 속쓰림을 느끼는 40대 여성 · AI 생성 설명 이미지(실제 진료 장면·환자 사진 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": false
   },
   {
    "order": 2,
@@ -367,8 +389,8 @@
    "item": "KC270103-04",
    "file": "naver-2027-01-03-1730-02-typical.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1730-02-typical.jpg",
-   "bytes": 307172,
-   "sha256": "1b8a522fc16604cd20be35b5c336aaee8de8a7c785326936a9c95f26fae8cccc",
+   "bytes": 298890,
+   "sha256": "963d8ca7d21ff35856da16c57cfda37125125fdbb9de2f76cade796b8c1589da",
    "prev_sha256": "1b8a522fc16604cd20be35b5c336aaee8de8a7c785326936a9c95f26fae8cccc",
    "prev_sha256_rev1": "1b8a522fc16604cd20be35b5c336aaee8de8a7c785326936a9c95f26fae8cccc",
    "width": 1080,
@@ -376,7 +398,8 @@
    "format": "JPEG",
    "caption": "밤늦게 커피와 매운 음식 앞에서 가슴 쓰림을 느끼는 중년 남성 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": true
   },
   {
    "order": 3,
@@ -394,7 +417,8 @@
    "format": "JPEG",
    "caption": "목을 만지며 기침하는 중년 여성 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": false
   },
   {
    "order": 4,
@@ -403,16 +427,17 @@
    "item": "KC270103-04",
    "file": "naver-2027-01-03-1730-04-redflag.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1730-04-redflag.jpg",
-   "bytes": 297756,
-   "sha256": "39560510e639b1222f0ec14425745412b7b59dff71706b190a71a1f14fa6f4a3",
-   "prev_sha256": "66259f2c5046b2f793e679b2f040ac66ad95f14bdf758f55d9047355ed72d0fb",
+   "bytes": 301771,
+   "sha256": "bce791ab2488210e229e031b4f8051a3f3a01d965f1248477d5ed4f67b90a6e7",
+   "prev_sha256": "39560510e639b1222f0ec14425745412b7b59dff71706b190a71a1f14fa6f4a3",
    "prev_sha256_rev1": "66259f2c5046b2f793e679b2f040ac66ad95f14bdf758f55d9047355ed72d0fb",
    "width": 1080,
    "height": 1350,
    "format": "JPEG",
    "caption": "진료실에서 가슴 불편을 상담하는 환자와 의사 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": true
+   "changed_in_rev2": true,
+   "changed_in_rev3": true
   },
   {
    "order": 5,
@@ -421,16 +446,17 @@
    "item": "KC270103-04",
    "file": "naver-2027-01-03-1730-05-habit.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1730-05-habit.jpg",
-   "bytes": 262783,
-   "sha256": "0143efaff4a805a7681e8318d0a255b177ed4752c884b4d62ac67d5140411711",
-   "prev_sha256": "17c3a8c0eaf9ecf16c313d0c7f9ab8c052d8802d8fbdd5e81c154809e6c11095",
+   "bytes": 297703,
+   "sha256": "5acc3e8e0ccc0937f3b7529d13aaf6c1afe58375c9fc0ab6ee984a0a0fde655f",
+   "prev_sha256": "0143efaff4a805a7681e8318d0a255b177ed4752c884b4d62ac67d5140411711",
    "prev_sha256_rev1": "17c3a8c0eaf9ecf16c313d0c7f9ab8c052d8802d8fbdd5e81c154809e6c11095",
    "width": 1080,
    "height": 1350,
    "format": "JPEG",
-   "caption": "높은 베개를 베고 옆으로 누워 자는 중년 여성 · AI 생성 설명 이미지(실제 진료 장면 아님)",
+   "caption": "조절식 침대 등받이를 올려 상체 전체가 완만하게 경사진 자세로 누워 자는 중년 여성 · AI 생성 설명 이미지(실제 진료 장면 아님)",
    "adopted": true,
-   "changed_in_rev2": true
+   "changed_in_rev2": true,
+   "changed_in_rev3": true
   },
   {
    "order": 1,
@@ -448,7 +474,8 @@
    "format": "JPEG",
    "caption": "창가에서 손목의 스마트워치를 내려다보는 40대 여성 · AI 생성 설명 이미지(실제 제품 사진 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": false
   },
   {
    "order": 2,
@@ -466,7 +493,8 @@
    "format": "JPEG",
    "caption": "손목을 들어 스마트워치를 확인하는 중년 남성 · AI 생성 설명 이미지(실제 제품 사진 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": false
   },
   {
    "order": 3,
@@ -484,7 +512,8 @@
    "format": "JPEG",
    "caption": "침실 협탁 위에 놓인 스마트워치와 안경 · AI 생성 설명 이미지(실제 제품 사진 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": false
   },
   {
    "order": 4,
@@ -495,14 +524,15 @@
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1930-04-check.jpg",
    "bytes": 296932,
    "sha256": "e8bc327f172c09862ef6b308ab103d21d507287d13cee8b6a6116417cce5f72b",
-   "prev_sha256": "099c1cd187e41862547ade28b3ae7705af5253fccac3396db503dede03ddb6b2",
+   "prev_sha256": "e8bc327f172c09862ef6b308ab103d21d507287d13cee8b6a6116417cce5f72b",
    "prev_sha256_rev1": "099c1cd187e41862547ade28b3ae7705af5253fccac3396db503dede03ddb6b2",
    "width": 1080,
    "height": 1350,
    "format": "JPEG",
    "caption": "나무 테이블 위 스마트워치와 빈 상자 · AI 생성 설명 이미지(실제 제품 사진 아님)",
    "adopted": true,
-   "changed_in_rev2": true
+   "changed_in_rev2": true,
+   "changed_in_rev3": false
   },
   {
    "order": 5,
@@ -511,8 +541,8 @@
    "item": "KC270103-05",
    "file": "naver-2027-01-03-1930-05-consult.jpg",
    "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1930-05-consult.jpg",
-   "bytes": 306222,
-   "sha256": "6ceb662a1cb78bbd5c297bac9b49b8f18a5bc98d0507c906af28d05dfbcd5cdf",
+   "bytes": 318000,
+   "sha256": "8247502a5c3ccae4455fe3d289fd0831826cb18e748a023b359c5d28ddc8bb6e",
    "prev_sha256": "6ceb662a1cb78bbd5c297bac9b49b8f18a5bc98d0507c906af28d05dfbcd5cdf",
    "prev_sha256_rev1": "6ceb662a1cb78bbd5c297bac9b49b8f18a5bc98d0507c906af28d05dfbcd5cdf",
    "width": 1080,
@@ -520,11 +550,74 @@
    "format": "JPEG",
    "caption": "진료실에서 환자의 스마트워치를 함께 보는 의사와 환자 · AI 생성 설명 이미지(실제 진료 장면·실제 제품 사진 아님)",
    "adopted": true,
-   "changed_in_rev2": false
+   "changed_in_rev2": false,
+   "changed_in_rev3": true
   }
  ],
- "revision": 2,
- "revised_at": "2027-01-02T11:57:49+09:00",
+ "alternatives": [
+  {
+   "item": "KC270103-03",
+   "card": "1500-01",
+   "option": "A",
+   "chosen": true,
+   "file": "naver-2027-01-03-1500-01-thumb.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1500-01-thumb.jpg",
+   "sha256": "5dde3d002e91d767606a4ca8a248181588df359a30d43a94dba62eac5a0f2939",
+   "bytes": 254765,
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "desc": "2줄 짧은 문구(기존 rev3 본) — 좌측 상단 배치, 얼굴/머리 겹침 없음",
+   "caption": "공복혈당 정상 수치와 당뇨 전단계 · AI 생성 설명 이미지(실제 진료 장면 아님)"
+  },
+  {
+   "item": "KC270103-03",
+   "card": "1500-01",
+   "option": "B",
+   "chosen": false,
+   "file": "alt/naver-2027-01-03-1500-01-thumb-optB.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2027-01-03/kc5-assets/alt/naver-2027-01-03-1500-01-thumb-optB.jpg",
+   "sha256": "60931977608399e6e5d973a0d0291aa7fc9bac78afe778888f2db1843a7c60d4",
+   "bytes": 259264,
+   "width": 1080,
+   "height": 1080,
+   "format": "JPEG",
+   "desc": "3줄 구성 대안(공복혈당 / 정상 수치와 / 전단계) — 좌측 상단 배치",
+   "caption": "공복혈당 정상 수치와 당뇨 전단계 · AI 생성 설명 이미지(실제 진료 장면 아님)"
+  },
+  {
+   "item": "KC270103-04",
+   "card": "1730-05",
+   "option": "A",
+   "chosen": true,
+   "file": "naver-2027-01-03-1730-05-habit.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/img/2027-01-03/naver-2027-01-03-1730-05-habit.jpg",
+   "sha256": "5acc3e8e0ccc0937f3b7529d13aaf6c1afe58375c9fc0ab6ee984a0a0fde655f",
+   "bytes": 297703,
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "desc": "조절식 침대 등받이로 머리부터 허리까지 상체 전체가 완만하게 경사진 자세 — rev3 본 이미지",
+   "caption": "식후 바로 눕지 않고 주방을 정리하는 중년 여성 · AI 생성 설명 이미지(실제 진료 장면 아님)"
+  },
+  {
+   "item": "KC270103-04",
+   "card": "1730-05",
+   "option": "B",
+   "chosen": false,
+   "file": "alt/naver-2027-01-03-1730-05-habit-optB.jpg",
+   "url": "https://soyoon8176-ops.github.io/soyoon-office/kculturenote/review/2027-01-03/kc5-assets/alt/naver-2027-01-03-1730-05-habit-optB.jpg",
+   "sha256": "4c1fbbe45caf1ca0df57ad6204c1892330217abeafffb89c5606ad0b9f484c57",
+   "bytes": 305685,
+   "width": 1080,
+   "height": 1350,
+   "format": "JPEG",
+   "desc": "저녁 식사 후 주방 정리(식후 바로 눕지 않고 시간을 두는 식사·수면 간격 예시)",
+   "caption": "식후 바로 눕지 않고 주방을 정리하는 중년 여성 · AI 생성 설명 이미지(실제 진료 장면 아님)"
+  }
+ ],
+ "revision": 3,
+ "revised_at": "2027-01-02T12:16:05+09:00",
  "revisions": [
   {
    "revision": 1,
@@ -565,6 +658,84 @@
     "naver-2027-01-03-1930-05-consult.jpg"
    ],
    "note": "최소 안전·최신성 수정 반영: 01 제목 '원인별 특징과 응급 신호'·119 지속시간 무관·'십수 분' 삭제/카드2장(01·04) 재합성 · 02 진단·재활 상담 후 증상별 운동·강제 문구/일률 횟수/온마사지 권장 삭제·심한 통증 중단·진료·잔여 제한 가능/카드3장(03·04·05) 재합성 · 03 KDA 2025 지침 35세 이상 모든 성인·19세 이상 위험요인 선별로 수정·출처 추가/카드1장(04) 재합성 · 04 식도염·GERD 구분·갑작스러운 흉통/호흡곤란/식은땀 즉시 119·혈관조영 통계 문장 삭제·약물 기간 처방에 따라/카드2장(04·05) 재합성 · 05 의료기기 허가·인증·신고 검색과 디지털건강지원기기 목록 별도임 명확화/카드1장(04) 재합성 · 25장 캡션 공개용 설명만으로 정리(작업메모 제거). 변경 카드 9장만 재합성, 16장 바이트 그대로 보존."
+  },
+  {
+   "revision": 3,
+   "revised_at": "2027-01-02T12:15:58+09:00",
+   "basis": "마야 2027-01-02 11:54 KC5 이미지 25/25 검수(ts 1798858456.507079) + 12:03 KC rev2 재검수(ts 1798858984.982029) #윤니크-전체 thread 1798540258.934429",
+   "changed_files": [
+    "naver-2027-01-03-1030-02-cause.jpg",
+    "naver-2027-01-03-1030-03-diff.jpg",
+    "naver-2027-01-03-1030-04-119.jpg",
+    "naver-2027-01-03-1030-05-care.jpg",
+    "naver-2027-01-03-1230-02-cause.jpg",
+    "naver-2027-01-03-1500-01-thumb.jpg",
+    "naver-2027-01-03-1500-04-confirm.jpg",
+    "naver-2027-01-03-1500-05-prevent.jpg",
+    "naver-2027-01-03-1730-02-typical.jpg",
+    "naver-2027-01-03-1730-04-redflag.jpg",
+    "naver-2027-01-03-1730-05-habit.jpg",
+    "naver-2027-01-03-1930-05-consult.jpg"
+   ],
+   "unchanged_files": [
+    "naver-2027-01-03-1030-01-thumb.jpg",
+    "naver-2027-01-03-1230-01-thumb.jpg",
+    "naver-2027-01-03-1230-03-frozen.jpg",
+    "naver-2027-01-03-1230-04-signs.jpg",
+    "naver-2027-01-03-1230-05-stretch.jpg",
+    "naver-2027-01-03-1500-02-fasting.jpg",
+    "naver-2027-01-03-1500-03-ogtt.jpg",
+    "naver-2027-01-03-1730-01-thumb.jpg",
+    "naver-2027-01-03-1730-03-atypical.jpg",
+    "naver-2027-01-03-1930-01-thumb.jpg",
+    "naver-2027-01-03-1930-02-wellness.jpg",
+    "naver-2027-01-03-1930-03-device.jpg",
+    "naver-2027-01-03-1930-04-check.jpg"
+   ],
+   "alternatives_files": [
+    "alt/naver-2027-01-03-1500-01-thumb-optB.jpg",
+    "alt/naver-2027-01-03-1730-05-habit-optB.jpg"
+   ],
+   "note": "rev2 재검수 지적분만 수정: 01 카드02 '회전성 현훈: 말초성/중추성'·기립저혈압 등 다양한 원인, 카드03 '1~2분' 삭제→응급 신호 없으면 앉아 쉬고 반복 시 진료, 카드04 노트 '기다리거나 물 마시지 말고 즉시 119', 카드05 '수분 제한은 주치의 상의'(카드 4장) · 02 카드02 '목·어깨에 부담'·회전근개 통증 양상 개인차·자가진단 금지 노트(카드 1장) · 03 대표 01 짧게 좌측 2줄로 겹침 해소, 카드04 '전형 증상(다뇨·다음·체중감소)+검사실 무작위 200 이상', 카드05 운동·체중 목표 개인화 노트(카드 3장) · 04 카드02 제산제 반응 단정 금지 노트, 카드04 '급성 심한 흉통 119·심한 흉통 응급 감별 먼저·삼킴곤란은 심장질환 감별 후 내시경', 카드05 배경을 ChatGPT 재생성한 '조절식 침대 상체 전체 완만한 경사' 사진으로 교체(카드 3장) · 05 카드05 '일반 웰니스 측정값 참고·허가된 의료 기능도 제품별 범위/사용법 안에서'(카드 1장). 변경 카드 12장만 재합성, 13장 바이트 그대로 보존. 대표 대안 2안(03 대표 B, 04 카드05 식후 주방 정리 B)을 alt/에 별도 제출."
+  },
+  {
+   "revision": 3,
+   "revised_at": "2027-01-02T12:16:05+09:00",
+   "basis": "마야 2027-01-02 11:54 KC5 이미지 25/25 검수(ts 1798858456.507079) + 12:03 KC rev2 재검수(ts 1798858984.982029) #윤니크-전체 thread 1798540258.934429",
+   "changed_files": [
+    "naver-2027-01-03-1030-02-cause.jpg",
+    "naver-2027-01-03-1030-03-diff.jpg",
+    "naver-2027-01-03-1030-04-119.jpg",
+    "naver-2027-01-03-1030-05-care.jpg",
+    "naver-2027-01-03-1230-02-cause.jpg",
+    "naver-2027-01-03-1500-01-thumb.jpg",
+    "naver-2027-01-03-1500-04-confirm.jpg",
+    "naver-2027-01-03-1500-05-prevent.jpg",
+    "naver-2027-01-03-1730-02-typical.jpg",
+    "naver-2027-01-03-1730-04-redflag.jpg",
+    "naver-2027-01-03-1730-05-habit.jpg",
+    "naver-2027-01-03-1930-05-consult.jpg"
+   ],
+   "unchanged_files": [
+    "naver-2027-01-03-1030-01-thumb.jpg",
+    "naver-2027-01-03-1230-01-thumb.jpg",
+    "naver-2027-01-03-1230-03-frozen.jpg",
+    "naver-2027-01-03-1230-04-signs.jpg",
+    "naver-2027-01-03-1230-05-stretch.jpg",
+    "naver-2027-01-03-1500-02-fasting.jpg",
+    "naver-2027-01-03-1500-03-ogtt.jpg",
+    "naver-2027-01-03-1730-01-thumb.jpg",
+    "naver-2027-01-03-1730-03-atypical.jpg",
+    "naver-2027-01-03-1930-01-thumb.jpg",
+    "naver-2027-01-03-1930-02-wellness.jpg",
+    "naver-2027-01-03-1930-03-device.jpg",
+    "naver-2027-01-03-1930-04-check.jpg"
+   ],
+   "alternatives_files": [
+    "alt/naver-2027-01-03-1500-01-thumb-optB.jpg",
+    "alt/naver-2027-01-03-1730-05-habit-optB.jpg"
+   ],
+   "note": "rev2 재검수 지적분만 수정: 01 카드02 '회전성 현훈: 말초성/중추성'·기립저혈압 등 다양한 원인, 카드03 '1~2분' 삭제→응급 신호 없으면 앉아 쉬고 반복 시 진료, 카드04 노트 '기다리거나 물 마시지 말고 즉시 119', 카드05 '수분 제한은 주치의 상의'(카드 4장) · 02 카드02 '목·어깨에 부담'·회전근개 통증 양상 개인차·자가진단 금지 노트(카드 1장) · 03 대표 01 짧게 좌측 2줄로 겹침 해소, 카드04 '전형 증상(다뇨·다음·체중감소)+검사실 무작위 200 이상', 카드05 운동·체중 목표 개인화 노트(카드 3장) · 04 카드02 제산제 반응 단정 금지 노트, 카드04 '급성 심한 흉통 119·심한 흉통 응급 감별 먼저·삼킴곤란은 심장질환 감별 후 내시경', 카드05 배경을 ChatGPT 재생성한 '조절식 침대 상체 전체 완만한 경사' 사진으로 교체(카드 3장) · 05 카드05 '일반 웰니스 측정값 참고·허가된 의료 기능도 제품별 범위/사용법 안에서'(카드 1장). 변경 카드 12장만 재합성, 13장 바이트 그대로 보존. 대표 대안 2안(03 대표 B, 04 카드05 식후 주방 정리 B)을 alt/에 별도 제출."
   }
  ]
 }
